@@ -52,38 +52,17 @@ Os pacotes `bindings` contêm tipos derivados dos XSDs e as APIs `Parse`, `Marsh
 
 Além dos documentos, o pacote `cclasstrib` consulta a tabela tributária capturada, com indicadores por modelo e datas de vigência. O pacote `protocolos` oferece estruturas auxiliares.
 
-## Exemplo em Go
+## Integração e código-fonte
 
-Escolha o serviço na [matriz de schemas e serviços](docs/SCHEMAS_E_SERVICOS.md). O exemplo abaixo lê uma NF-e já preenchida e valida seu XML antes de decodificá-la:
+Escolha o documento ou evento na [matriz de schemas e serviços](docs/SCHEMAS_E_SERVICOS.md). Os SDKs usam o mesmo catálogo de XSDs e incluem modelos e funções de leitura, serialização e validação de XML. Para NF-e e NFC-e, também incluem as regras fiscais automatizadas da versão.
 
-```go
-package main
-
-import (
-    "context"
-    "log"
-    "os"
-
-    nfe "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/nfe_v4_00"
-)
-
-func main() {
-    if len(os.Args) != 2 {
-        log.Fatal("uso: go run . documento.xml")
-    }
-    dados, err := os.ReadFile(os.Args[1])
-    if err != nil {
-        log.Fatal(err)
-    }
-    var documento nfe.NFe
-    if err := nfe.Parse(context.Background(), dados, &documento); err != nil {
-        log.Fatal(err)
-    }
-    log.Print("XML validado e documento decodificado")
-}
-```
-
-Para outro documento ou evento, use o pacote e o tipo raiz informados no [manifesto dos perfis](schema-profiles-manifest.json). Os exemplos executáveis da pasta `examples` demonstram montagem, campos opcionais, tratamento de erros e serialização com os auxiliares de NF-e.
+| SDK | Onde começar |
+| --- | --- |
+| Go | [Guia de integração em Go](docs/GUIA_DE_USO.md) e [exemplos executáveis](examples/) |
+| TypeScript | [Código e testes do pacote npm](sdks/typescript/) |
+| .NET | [Código do pacote NuGet](sdks/dotnet/) e [exemplo em C#](sdks/dotnet/examples/Basic/) |
+| Python | [Código e metadados do pacote PyPI](sdks/python/) |
+| Rust | [Código e testes do crate](sdks/rust/) |
 
 ## Versões oficiais e rastreabilidade
 
@@ -105,7 +84,6 @@ A DeRE de produção e a prévia técnica são perfis separados. Uma prévia té
 
 ## Documentação
 
-- [Guia de integração](docs/GUIA_DE_USO.md).
 - [Matriz completa de schemas, serviços e imports](docs/SCHEMAS_E_SERVICOS.md).
 - [Versões e fontes oficiais](docs/VERSOES_OFICIAIS.md).
 - [Cobertura normativa verificada](docs/COBERTURA_NORMATIVA.md).
@@ -116,17 +94,10 @@ A DeRE de produção e a prévia técnica são perfis separados. Uma prévia té
 - [Perguntas frequentes](docs/FAQ.md).
 - [Política de versionamento](docs/VERSIONAMENTO.md).
 - [Notas de versão](RELEASE_NOTES.md) e [changelog](CHANGELOG.md).
-- [Documentação Go](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0).
 
-## Verificar o SDK
+## Testes e empacotamento
 
-Com `xmllint` instalado:
-
-```sh
-go test ./...
-go vet ./...
-go build ./examples/...
-```
+A [automação de publicação](.github/workflows/publish-language-sdks.yml) compila e empacota as distribuições de TypeScript, .NET, Python e Rust. Ela confere o conteúdo fiscal dos pacotes e compara os resultados das regras fiscais usando os mesmos casos de teste. A [integração contínua de Go](.github/workflows/ci.yml) executa os testes do módulo.
 
 ## Distribuição
 
