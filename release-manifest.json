@@ -1,13 +1,13 @@
 {
-  "release_version": "v0.3.1",
-  "sdk_content_hash": "2c85932f579c988f777cc551d0fff7b3e77c7aea9888e1a0ca9f2cd06871eb4e",
+  "release_version": "v0.4.0",
+  "sdk_content_hash": "e912eef560b444176a171b532ebbb7ebe4a8e57520e5873d653dea24f3486ebb",
   "fiscal_ir_hash": "c8c4332036082ad71f046f6ab8c68f9b4dca489eb16b627d6d600331635b6e4e",
   "source_set_hash": "4c1a65d5b9396daa1d286402e67ba75af40539b26c60df5b9ded1cdf5583be86",
-  "generator_version": "go-sdk-generator/v23",
-  "previous_version": "v0.3.0",
+  "generator_version": "go-sdk-generator/v27",
+  "previous_version": "v0.3.1",
   "compatibility": "patch",
   "change_type": "patch",
-  "created_at": "2026-11-30T00:49:57.266592013Z",
+  "created_at": "2026-11-30T13:46:51.048239261Z",
   "specification_references": [
     "NFe leiaute 4.00",
     "NT 2025.002 v1.53",
@@ -18,5 +18,5 @@
     "NT 2026.009 v1.00",
     "NT 2026.010 v1.00"
   ],
-  "files_count": 3767
+  "files_count": 5681
 }

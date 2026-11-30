@@ -21,20 +21,18 @@ permissions:
   contents: read
 
 jobs:
-  publish:
+  prepare:
     if: github.event_name == 'release' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      id-token: write
     strategy:
       fail-fast: false
       matrix:
         language: [typescript, dotnet, python, rust]
     env:
+      CARGO_INCREMENTAL: '0'
+      CARGO_PROFILE_DEV_DEBUG: '0'
       SDK_TAG: ${{ github.event.release.tag_name || inputs.version }}
       SDK_LANGUAGE: ${{ matrix.language }}
-      SDK_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
     steps:
       - name: Confirmar versão e release pública
         env:
@@ -92,28 +90,88 @@ jobs:
             exit 0
           fi
 
+          reference="$PWD/sdks/typescript/fiscal-coverage.zip"
+          coverage="$source_dir/fiscal-coverage.zip"
+          if [[ "$SDK_LANGUAGE" == python ]]; then
+            coverage="$source_dir/src/fiscal_tributario_brasil/fiscal-coverage.zip"
+          fi
+          verify_coverage=false
+          if [[ "$SDK_TAG" != v0.3.0 && "$SDK_TAG" != v0.3.1 ]]; then
+            verify_coverage=true
+            test -s "$reference"
+            cmp "$reference" "$coverage"
+          fi
           cd "$source_dir"
           case "$SDK_LANGUAGE" in
             typescript)
               npm version "$SDK_VERSION" --no-git-tag-version
               npm install --ignore-scripts --no-audit --no-fund
               npm test
+              if [[ "$verify_coverage" == true ]]; then
+                node --input-type=module - <<'JS'
+          import assert from "node:assert/strict";
+          import { readFileSync } from "node:fs";
+          import { validateNFe } from "./dist/index.js";
+          const fixtures = JSON.parse(readFileSync("../../testdata/fiscal-rule-vectors.json", "utf8"));
+          const rules = JSON.parse(readFileSync("src/fiscal-rules.json", "utf8")).rules;
+          for (const test of fixtures) {
+            assert.deepEqual(validateNFe(test.xml), test.expected.filter(issue => Object.hasOwn(rules, issue.rule_id)), test.name);
+          }
+          JS
+              fi
               npm pack --pack-destination "$dist"
+              if [[ "$verify_coverage" == true ]]; then
+                tar -xOf "$dist"/*.tgz package/fiscal-coverage.zip | cmp - fiscal-coverage.zip
+                tar -xOf "$dist"/*.tgz package/dist/fiscal-rules.json | cmp - src/fiscal-rules.json
+              fi
               ;;
             dotnet)
               dotnet build examples/Basic/Basic.csproj
+              if [[ "$verify_coverage" == true ]]; then
+                dotnet run --no-build --project examples/Basic/Basic.csproj -- ../../testdata/fiscal-rule-vectors.json src/fiscal-rules.json
+              fi
               dotnet pack FiscalTributarioBrasil.csproj -p:PackageVersion="$SDK_VERSION" -o "$dist"
+              if [[ "$verify_coverage" == true ]]; then
+                unzip -p "$dist"/*.nupkg contentFiles/any/any/fiscal-coverage.zip | cmp - fiscal-coverage.zip
+              fi
               ;;
             python)
               sed -i "s/^version = \"0\.0\.0\"$/version = \"$SDK_VERSION\"/" pyproject.toml
               python -m pip install build twine
               python -m build --outdir "$dist/pypi"
               python -m twine check "$dist"/pypi/*
+              if [[ "$verify_coverage" == true ]]; then
+                python -m pip install --target "$RUNNER_TEMP/fiscal-wheel" "$dist"/pypi/*.whl
+                PYTHONPATH="$RUNNER_TEMP/fiscal-wheel" python - <<'PY'
+          import json
+          from pathlib import Path
+          from fiscal_tributario_brasil import validate_nfe
+          fixtures = json.loads(Path("../../testdata/fiscal-rule-vectors.json").read_text(encoding="utf8"))
+          rules = json.loads(Path("src/fiscal_tributario_brasil/fiscal-rules.json").read_text(encoding="utf8"))["rules"]
+          for test in fixtures:
+              expected = [issue for issue in test["expected"] if issue["rule_id"] in rules]
+              assert validate_nfe(test["xml"].encode()) == expected, test["name"]
+          PY
+                unzip -p "$dist"/pypi/*.whl fiscal_tributario_brasil/fiscal-coverage.zip |
+                  cmp - src/fiscal_tributario_brasil/fiscal-coverage.zip
+                unzip -p "$dist"/pypi/*.whl fiscal_tributario_brasil/fiscal-rules.json |
+                  cmp - src/fiscal_tributario_brasil/fiscal-rules.json
+                tar -xOf "$dist"/pypi/*.tar.gz \
+                  "fiscal_tributario_brasil-$SDK_VERSION/src/fiscal_tributario_brasil/fiscal-coverage.zip" |
+                  cmp - src/fiscal_tributario_brasil/fiscal-coverage.zip
+              fi
               ;;
             rust)
               sed -i "s/^version = \"0\.0\.0\"$/version = \"$SDK_VERSION\"/" Cargo.toml
               cargo test
               cargo package --allow-dirty
+              if [[ "$verify_coverage" == true ]]; then
+                tar -xOf "target/package/fiscal-tributario-brasil-$SDK_VERSION.crate" \
+                  "fiscal-tributario-brasil-$SDK_VERSION/fiscal-coverage.zip" | cmp - fiscal-coverage.zip
+                tar -xOf "target/package/fiscal-tributario-brasil-$SDK_VERSION.crate" \
+                  "fiscal-tributario-brasil-$SDK_VERSION/src/fiscal-rules.json" | cmp - src/fiscal-rules.json
+              fi
+              cp "target/package/fiscal-tributario-brasil-$SDK_VERSION.crate" "$dist/"
               echo "CRATE_DIR=$PWD" >> "$GITHUB_ENV"
               ;;
           esac
@@ -122,8 +180,87 @@ jobs:
         if: matrix.language == 'rust'
         run: cargo publish --dry-run --allow-dirty --manifest-path "$CRATE_DIR/Cargo.toml"
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fiscal-sdk-${{ matrix.language }}
+          path: ${{ runner.temp }}/sdk-dist/
+          if-no-files-found: error
+          retention-days: 7
+
+  publication-credentials:
+    needs: prepare
+    if: ${{ github.event_name != 'workflow_dispatch' || !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Confirmar credenciais dos registries
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+          NUGET_TRUSTED_PUBLISHER: ${{ vars.NUGET_TRUSTED_PUBLISHER }}
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
+        run: |
+          set -euo pipefail
+          : "${NPM_TOKEN:?Configure o secret NPM_TOKEN}"
+          if [[ -z "${NUGET_TRUSTED_PUBLISHER:-}" ]]; then
+            : "${NUGET_API_KEY:?Configure Trusted Publishing ou o secret NUGET_API_KEY}"
+          fi
+          : "${CARGO_REGISTRY_TOKEN:?Configure o secret CARGO_REGISTRY_TOKEN}"
+      - name: Validar o vínculo com NuGet
+        if: vars.NUGET_TRUSTED_PUBLISHER != ''
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_TRUSTED_PUBLISHER }}
+
+  publish:
+    needs: [prepare, publication-credentials]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [typescript, dotnet, python, rust]
+    env:
+      SDK_TAG: ${{ github.event.release.tag_name || inputs.version }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: fiscal-sdk-${{ matrix.language }}
+          path: ${{ runner.temp }}/sdk-dist/
+
+      - name: Selecionar versão e preparar o crate testado
+        env:
+          SDK_LANGUAGE: ${{ matrix.language }}
+        run: |
+          set -euo pipefail
+          [[ "$SDK_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version="${SDK_TAG#v}"
+          echo "SDK_VERSION=$version" >> "$GITHUB_ENV"
+          if [[ "$SDK_LANGUAGE" == rust ]]; then
+            dist="$RUNNER_TEMP/sdk-dist"
+            source="$RUNNER_TEMP/crate-source"
+            mkdir -p "$source"
+            tar -xzf "$dist/fiscal-tributario-brasil-$version.crate" -C "$source" \
+              --exclude='*/Cargo.toml.orig' --exclude='*/.cargo_vcs_info.json'
+            echo "CRATE_DIR=$source/fiscal-tributario-brasil-$version" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: matrix.language == 'typescript'
+        with:
+          node-version: '24'
+
+      - uses: actions/setup-dotnet@v4
+        if: matrix.language == 'dotnet'
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Publicar no npm
-        if: matrix.language == 'typescript' && env.SDK_DRY_RUN != 'true'
+        if: matrix.language == 'typescript'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
@@ -135,10 +272,17 @@ jobs:
           npm publish "$RUNNER_TEMP/sdk-dist/gaabsdev-fiscal-tributario-brasil-$SDK_VERSION.tgz" \
             --access public --registry https://registry.npmjs.org/
 
+      - name: Obter credencial temporária do NuGet
+        if: matrix.language == 'dotnet' && vars.NUGET_TRUSTED_PUBLISHER != ''
+        id: nuget_login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_TRUSTED_PUBLISHER }}
+
       - name: Publicar no NuGet
-        if: matrix.language == 'dotnet' && env.SDK_DRY_RUN != 'true'
+        if: matrix.language == 'dotnet'
         env:
-          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+          NUGET_API_KEY: ${{ steps.nuget_login.outputs.NUGET_API_KEY || secrets.NUGET_API_KEY }}
         run: |
           set -euo pipefail
           : "${NUGET_API_KEY:?Configure o secret NUGET_API_KEY}"
@@ -146,13 +290,13 @@ jobs:
             --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json
 
       - name: Publicar no PyPI
-        if: matrix.language == 'python' && env.SDK_DRY_RUN != 'true'
+        if: matrix.language == 'python'
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: ${{ runner.temp }}/sdk-dist/pypi/
 
       - name: Publicar no crates.io
-        if: matrix.language == 'rust' && env.SDK_DRY_RUN != 'true'
+        if: matrix.language == 'rust'
         env:
           CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
         run: |

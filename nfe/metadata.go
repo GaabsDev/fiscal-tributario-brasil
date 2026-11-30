@@ -25,7 +25,7 @@ func GetSpecificationMetadata() SpecMetadata {
 		IRSchemaVersion:      "fiscal-ir/v1",
 		IRContentHash:        "c8c4332036082ad71f046f6ab8c68f9b4dca489eb16b627d6d600331635b6e4e",
 		SourceSetHash:        "4c1a65d5b9396daa1d286402e67ba75af40539b26c60df5b9ded1cdf5583be86",
-		GeneratorVersion:     "go-sdk-generator/v23",
+		GeneratorVersion:     "go-sdk-generator/v27",
 	}
 }
 

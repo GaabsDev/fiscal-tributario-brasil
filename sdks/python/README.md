@@ -2,7 +2,7 @@
 
 Biblioteca gerada por Denardo a partir do Fiscal IR canônico e das fontes oficiais auditadas por Nanda.
 
-## Cobertura desta geração
+## API FiscalDocument para NF-e
 
 - Família: `NFe`
 - Modelo: `55`
@@ -11,3 +11,13 @@ Biblioteca gerada por Denardo a partir do Fiscal IR canônico e das fontes ofici
 - Fiscal IR: `c8c4332036082ad71f046f6ab8c68f9b4dca489eb16b627d6d600331635b6e4e`
 
 Consulte `sdk-manifest.json` para proveniência e hashes. Uma versão publicada não implica que toda alteração normativa esteja em produção.
+
+## Schemas oficiais
+
+O arquivo `fiscal-coverage.zip` contém os mesmos XSDs capturados, manifestos e tabela cClassTrib da distribuição Go. O campo `schema_path` em `schema-profiles-manifest.json` aponta para o XSD de cada serviço dentro do ZIP. Preserve a estrutura de diretórios ao extrair. A cobertura dos modelos nativos deste pacote é indicada acima.
+
+## Modelos por serviço
+
+Os modelos nativos de cada documento e evento são gerados a partir do mesmo catálogo de schemas do Go. O campo `native_bindings` do manifesto registra o arquivo de cada tipo raiz. Para validar o XML, extraia os XSDs, localize o `schema_path` do serviço e use a API de validação com esse XSD. O XSD verifica a estrutura do XML. Consulte as dependências da API abaixo. A seção de NF-e acima descreve a API `FiscalDocument` original.
+
+O Python também oferece `parse_xml(schema_path, Classe, xml)` e `marshal_xml(schema_path, modelo)`. Essas funções usam lxml e operam diretamente sobre os modelos gerados. Use `validate_nfe(xml)` para as regras fiscais de NF-e e NFC-e.

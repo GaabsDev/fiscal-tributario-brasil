@@ -3,7 +3,7 @@
 Todas as alterações notáveis neste projeto são documentadas deterministicamente neste arquivo.
 O formato baseia-se no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
-## [v0.3.1] - 2026-11-30
+## [v0.4.0] - 2026-11-30
 
 ### Especificações
 

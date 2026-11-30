@@ -1,0 +1,196 @@
+#nullable enable
+namespace FiscalTributarioBrasil.Bindings.Schema_gtve__conssitcte_v4_00;
+public sealed record RawElement(string XmlName, System.Xml.XmlAttribute[] Attrs, string InnerXML);
+public readonly record struct TAmb(string Value);
+public readonly record struct TCOrgaoIBGE(string Value);
+public readonly record struct TChDFe(string Value);
+public readonly record struct TCNPJ(string Value);
+public readonly record struct TCNPJOpc(string Value);
+public readonly record struct TCodMunIBGE(string Value);
+public readonly record struct TCodUFIBGE(string Value);
+public sealed class TConsSitCTe {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required string Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte xServ")]
+    public required TServ XServ { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte chCTe")]
+    public required TChDFe ChCTe { get; init; }
+}
+public readonly record struct TCPF(string Value);
+public readonly record struct TCPFVar(string Value);
+public readonly record struct TData(string Value);
+public readonly record struct TDateTimeUTC(string Value);
+public readonly record struct TDec0302(string Value);
+public readonly record struct TDec0302Opc(string Value);
+public readonly record struct TDec03020303(string Value);
+public readonly record struct TDec0303(string Value);
+public readonly record struct TDec0803(string Value);
+public readonly record struct TDec0803Opc(string Value);
+public readonly record struct TDec0804(string Value);
+public readonly record struct TDec0804Opc(string Value);
+public readonly record struct TDec0906Opc(string Value);
+public readonly record struct TDec1104(string Value);
+public readonly record struct TDec1104Opc(string Value);
+public readonly record struct TDec1203(string Value);
+public readonly record struct TDec1203Opc(string Value);
+public readonly record struct TDec1204(string Value);
+public readonly record struct TDec1204Opc(string Value);
+public readonly record struct TDec1302(string Value);
+public readonly record struct TDec1302Opc(string Value);
+public readonly record struct TFone(string Value);
+public readonly record struct TIPv4(string Value);
+public readonly record struct TIe(string Value);
+public readonly record struct TIeDest(string Value);
+public readonly record struct TJust(string Value);
+public readonly record struct TLatitude(string Value);
+public readonly record struct TLongitude(string Value);
+public readonly record struct TMed(string Value);
+public readonly record struct TModCT(string Value);
+public readonly record struct TModCTOS(string Value);
+public readonly record struct TModCTCargaOS(string Value);
+public readonly record struct TModGTVe(string Value);
+public readonly record struct TModNF(string Value);
+public readonly record struct TMotivo(string Value);
+public readonly record struct TNF(string Value);
+public readonly record struct TPlaca(string Value);
+public readonly record struct TProt(string Value);
+public sealed class TRSAKeyValueType {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte Modulus")]
+    public required Base64Binary Modulus { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte Exponent")]
+    public required Base64Binary Exponent { get; init; }
+}
+public readonly record struct TRec(string Value);
+public sealed class TRetConsSitCTeProtCTe {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required string Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField(",any")]
+    public required RawElement[] Any { get; init; }
+}
+public sealed class TRetConsSitCTeProcEventoCTe {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required string Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField(",any")]
+    public required RawElement[] Any { get; init; }
+}
+public sealed class TRetConsSitCTe {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required TVerConsSitCTe Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte verAplic")]
+    public required TVerAplic VerAplic { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte cStat")]
+    public required TStat CStat { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte xMotivo")]
+    public required TMotivo XMotivo { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte cUF")]
+    public required TCodUFIBGE CUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte protCTe,omitempty")]
+    public TRetConsSitCTeProtCTe? ProtCTe { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte procEventoCTe,omitempty")]
+    public required TRetConsSitCTeProcEventoCTe[] ProcEventoCTe { get; init; }
+}
+public readonly record struct TSerie(string Value);
+public readonly record struct TServ(string Value);
+public readonly record struct TStat(string Value);
+public readonly record struct TString(string Value);
+public readonly record struct TUFSemEX(string Value);
+public readonly record struct TUF(string Value);
+public readonly record struct TVerAplic(string Value);
+public readonly record struct TVerConsSitCTe(string Value);
+public readonly record struct Tano(string Value);
+public readonly record struct TtipoUnidCarga(string Value);
+public readonly record struct TtipoUnidTransp(string Value);
+public readonly record struct DigestValueType(string Value);
+public sealed class KeyInfoType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# X509Data")]
+    public required X509DataType X509Data { get; init; }
+}
+public sealed class ReferenceTypeDigestMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class ReferenceType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("URI,attr")]
+    public required string URI { get; init; }
+    [FiscalTributarioBrasil.XmlField("Type,attr,omitempty")]
+    public AnyURI? TypeField { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Transforms")]
+    public required TransformsType Transforms { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# DigestMethod")]
+    public required ReferenceTypeDigestMethod DigestMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# DigestValue")]
+    public required DigestValueType DigestValue { get; init; }
+}
+public sealed class SignatureType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignedInfo")]
+    public required SignedInfoType SignedInfo { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignatureValue")]
+    public required SignatureValueType SignatureValue { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# KeyInfo")]
+    public required KeyInfoType KeyInfo { get; init; }
+}
+public sealed class SignatureValueType {
+    [FiscalTributarioBrasil.XmlField(",chardata")]
+    public required Base64Binary Value { get; init; }
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+}
+public sealed class SignedInfoTypeCanonicalizationMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class SignedInfoTypeSignatureMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class SignedInfoType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# CanonicalizationMethod")]
+    public required SignedInfoTypeCanonicalizationMethod CanonicalizationMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignatureMethod")]
+    public required SignedInfoTypeSignatureMethod SignatureMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Reference")]
+    public required ReferenceType Reference { get; init; }
+}
+public readonly record struct TTransformURI(string Value);
+public sealed class TransformType {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required TTransformURI Algorithm { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# XPath,omitempty")]
+    public required String[] XPath { get; init; }
+}
+public sealed class TransformsType {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Transform,omitempty")]
+    public required TransformType[] Transform { get; init; }
+}
+public sealed class X509DataType {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# X509Certificate")]
+    public required Base64Binary X509Certificate { get; init; }
+}
+public readonly record struct ID(string Value);
+public readonly record struct AnyURI(string Value);
+public readonly record struct Base64Binary(string Value);
+public readonly record struct String(string Value);
+public sealed class ConsSitCTe {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/cte consSitCTe")]
+    public required string XMLName { get; init; }
+    [FiscalTributarioBrasil.XmlField("")]
+    public required TConsSitCTe Content { get; init; }
+}
+public sealed class Signature {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Signature")]
+    public required string XMLName { get; init; }
+    [FiscalTributarioBrasil.XmlField("")]
+    public required SignatureType Content { get; init; }
+}

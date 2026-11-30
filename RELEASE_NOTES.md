@@ -1,4 +1,4 @@
-## Fiscal Tributário Brasil v0.3.1
+## Fiscal Tributário Brasil v0.4.0
 
 SDKs Fiscal Tributário Brasil em Go, TypeScript, .NET, Python e Rust para documentos fiscais eletrônicos.
 
@@ -6,18 +6,20 @@ A cobertura completa de documentos, eventos e serviços está na matriz do READM
 
 ### Instalação
 
+[Go (pkg.go.dev)](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil)
+
 ```bash
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0
 ```
 
 Use os comandos abaixo após a versão aparecer no registry de cada linguagem. Confira o estado da distribuição nos [jobs do GitHub Actions](https://github.com/GaabsDev/fiscal-tributario-brasil/actions/workflows/publish-language-sdks.yml).
 
 | SDK | Instalação pelo registry |
 | --- | --- |
-| TypeScript | `npm install @gaabsdev/fiscal-tributario-brasil@0.3.1` |
-| .NET | `dotnet add package FiscalTributarioBrasil --version 0.3.1` |
-| Python | `python -m pip install fiscal-tributario-brasil==0.3.1` |
-| Rust | `cargo add fiscal-tributario-brasil@0.3.1` |
+| [TypeScript (npm)](https://www.npmjs.com/package/@gaabsdev/fiscal-tributario-brasil) | `npm install @gaabsdev/fiscal-tributario-brasil@0.4.0` |
+| [.NET (NuGet)](https://www.nuget.org/packages/FiscalTributarioBrasil) | `dotnet add package FiscalTributarioBrasil --version 0.4.0` |
+| [Python (PyPI)](https://pypi.org/project/fiscal-tributario-brasil/) | `python -m pip install fiscal-tributario-brasil==0.4.0` |
+| [Rust (crates.io)](https://crates.io/crates/fiscal-tributario-brasil) | `cargo add fiscal-tributario-brasil@0.4.0` |
 
 ### Resumo de Compatibilidade e Alterações
 
@@ -68,7 +70,7 @@ Use os comandos abaixo após a versão aparecer no registry de cada linguagem. C
 
 ### Verificação do pacote
 
-Hash do SDK: `2c85932f579c988f777cc551d0fff7b3e77c7aea9888e1a0ca9f2cd06871eb4e`. Os arquivos de distribuição e os manifestos estão anexados à release.
+Hash do SDK: `e912eef560b444176a171b532ebbb7ebe4a8e57520e5873d653dea24f3486ebb`. Os arquivos de distribuição e os manifestos estão anexados à release.
 
 ## Modelos e serviços
 

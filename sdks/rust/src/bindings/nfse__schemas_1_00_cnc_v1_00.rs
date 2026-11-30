@@ -1,0 +1,1802 @@
+#![allow(non_snake_case, non_camel_case_types, clippy::box_collection)]
+#[derive(Debug, Clone, Default)]
+pub struct RawElement { pub XmlName: std::string::String, pub Attrs: std::vec::Vec<(std::string::String, std::string::String)>, pub InnerXML: std::string::String, pub Namespaces: std::vec::Vec<(std::string::String, std::string::String)> }
+impl crate::XmlValue for RawElement {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            XmlName: crate::XmlValue::read_value(&_value["XmlName"])?,
+            Attrs: crate::XmlValue::read_value(&_value["Attrs"])?,
+            InnerXML: crate::XmlValue::read_value(&_value["InnerXML"])?,
+            Namespaces: crate::XmlValue::read_value(&_value["Namespaces"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("XmlName".to_owned(), crate::XmlValue::write_value(&self.XmlName));
+        fields.insert("Attrs".to_owned(), crate::XmlValue::write_value(&self.Attrs));
+        fields.insert("InnerXML".to_owned(), crate::XmlValue::write_value(&self.InnerXML));
+        fields.insert("Namespaces".to_owned(), crate::XmlValue::write_value(&self.Namespaces));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCAtvEvento {
+    pub Desc: TSDesc255,
+    pub DtIni: Date,
+    pub DtFim: Date,
+    pub ID: std::option::Option<std::boxed::Box<TSIdeEvento>>,
+    pub End: std::option::Option<std::boxed::Box<TCEnderecoSimples>>,
+}
+impl crate::XmlValue for TCAtvEvento {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Desc: crate::XmlValue::read_value(&_value["Desc"])?,
+            DtIni: crate::XmlValue::read_value(&_value["DtIni"])?,
+            DtFim: crate::XmlValue::read_value(&_value["DtFim"])?,
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            End: crate::XmlValue::read_value(&_value["End"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Desc".to_owned(), crate::XmlValue::write_value(&self.Desc));
+        fields.insert("DtIni".to_owned(), crate::XmlValue::write_value(&self.DtIni));
+        fields.insert("DtFim".to_owned(), crate::XmlValue::write_value(&self.DtFim));
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("End".to_owned(), crate::XmlValue::write_value(&self.End));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCBeneficioMunicipal {
+    pub TpBM: TSOpTipoBM,
+    pub NBM: TSNumBeneficioMunicipal,
+    pub VRedBCBM: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub PRedBCBM: std::option::Option<std::boxed::Box<TSDec3V2>>,
+}
+impl crate::XmlValue for TCBeneficioMunicipal {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            TpBM: crate::XmlValue::read_value(&_value["TpBM"])?,
+            NBM: crate::XmlValue::read_value(&_value["NBM"])?,
+            VRedBCBM: crate::XmlValue::read_value(&_value["VRedBCBM"])?,
+            PRedBCBM: crate::XmlValue::read_value(&_value["PRedBCBM"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("TpBM".to_owned(), crate::XmlValue::write_value(&self.TpBM));
+        fields.insert("NBM".to_owned(), crate::XmlValue::write_value(&self.NBM));
+        fields.insert("VRedBCBM".to_owned(), crate::XmlValue::write_value(&self.VRedBCBM));
+        fields.insert("PRedBCBM".to_owned(), crate::XmlValue::write_value(&self.PRedBCBM));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCCServ {
+    pub CTribNac: TSCodTribNac,
+    pub CTribMun: std::option::Option<std::boxed::Box<TCCodTribMun>>,
+    pub XDescServ: TSDesc2000,
+    pub CNBS: std::option::Option<std::boxed::Box<TSCodNBS>>,
+    pub CIntContrib: std::option::Option<std::boxed::Box<TSCodigoInternoContribuinte>>,
+}
+impl crate::XmlValue for TCCServ {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CTribNac: crate::XmlValue::read_value(&_value["CTribNac"])?,
+            CTribMun: crate::XmlValue::read_value(&_value["CTribMun"])?,
+            XDescServ: crate::XmlValue::read_value(&_value["XDescServ"])?,
+            CNBS: crate::XmlValue::read_value(&_value["CNBS"])?,
+            CIntContrib: crate::XmlValue::read_value(&_value["CIntContrib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CTribNac".to_owned(), crate::XmlValue::write_value(&self.CTribNac));
+        fields.insert("CTribMun".to_owned(), crate::XmlValue::write_value(&self.CTribMun));
+        fields.insert("XDescServ".to_owned(), crate::XmlValue::write_value(&self.XDescServ));
+        fields.insert("CNBS".to_owned(), crate::XmlValue::write_value(&self.CNBS));
+        fields.insert("CIntContrib".to_owned(), crate::XmlValue::write_value(&self.CIntContrib));
+        serde_json::Value::Object(fields)
+    }
+}
+pub type TCCodTribMun = std::string::String;
+#[derive(Debug, Clone, Default)]
+pub struct TCComExterior {
+    pub MdPrestacao: TSModoPrestacao,
+    pub VincPrest: TSVincPrest,
+    pub TpMoeda: TSCodMoeda,
+    pub VServMoeda: TSDec15V2,
+    pub MecAFComexP: TSMecAFComExPrest,
+    pub MecAFComexT: TSMecAFComExToma,
+    pub MovTempBens: TSMovTempBens,
+    pub NDI: std::option::Option<std::boxed::Box<TSNumDocImport>>,
+    pub NRE: std::option::Option<std::boxed::Box<TSNumRegExport>>,
+    pub Mdic: TSEnvMDIC,
+}
+impl crate::XmlValue for TCComExterior {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            MdPrestacao: crate::XmlValue::read_value(&_value["MdPrestacao"])?,
+            VincPrest: crate::XmlValue::read_value(&_value["VincPrest"])?,
+            TpMoeda: crate::XmlValue::read_value(&_value["TpMoeda"])?,
+            VServMoeda: crate::XmlValue::read_value(&_value["VServMoeda"])?,
+            MecAFComexP: crate::XmlValue::read_value(&_value["MecAFComexP"])?,
+            MecAFComexT: crate::XmlValue::read_value(&_value["MecAFComexT"])?,
+            MovTempBens: crate::XmlValue::read_value(&_value["MovTempBens"])?,
+            NDI: crate::XmlValue::read_value(&_value["NDI"])?,
+            NRE: crate::XmlValue::read_value(&_value["NRE"])?,
+            Mdic: crate::XmlValue::read_value(&_value["Mdic"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("MdPrestacao".to_owned(), crate::XmlValue::write_value(&self.MdPrestacao));
+        fields.insert("VincPrest".to_owned(), crate::XmlValue::write_value(&self.VincPrest));
+        fields.insert("TpMoeda".to_owned(), crate::XmlValue::write_value(&self.TpMoeda));
+        fields.insert("VServMoeda".to_owned(), crate::XmlValue::write_value(&self.VServMoeda));
+        fields.insert("MecAFComexP".to_owned(), crate::XmlValue::write_value(&self.MecAFComexP));
+        fields.insert("MecAFComexT".to_owned(), crate::XmlValue::write_value(&self.MecAFComexT));
+        fields.insert("MovTempBens".to_owned(), crate::XmlValue::write_value(&self.MovTempBens));
+        fields.insert("NDI".to_owned(), crate::XmlValue::write_value(&self.NDI));
+        fields.insert("NRE".to_owned(), crate::XmlValue::write_value(&self.NRE));
+        fields.insert("Mdic".to_owned(), crate::XmlValue::write_value(&self.Mdic));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCDPS {
+    pub Versao: TVerNFSe,
+    pub InfDPS: TCInfDPS,
+    pub Signature: std::option::Option<std::boxed::Box<SignatureType>>,
+}
+impl crate::XmlValue for TCDPS {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Versao: crate::XmlValue::read_value(&_value["Versao"])?,
+            InfDPS: crate::XmlValue::read_value(&_value["InfDPS"])?,
+            Signature: crate::XmlValue::read_value(&_value["Signature"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Versao".to_owned(), crate::XmlValue::write_value(&self.Versao));
+        fields.insert("InfDPS".to_owned(), crate::XmlValue::write_value(&self.InfDPS));
+        fields.insert("Signature".to_owned(), crate::XmlValue::write_value(&self.Signature));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCDocDedRed {
+    pub ChNFSe: std::option::Option<std::boxed::Box<TSChaveNFSe>>,
+    pub ChNFe: std::option::Option<std::boxed::Box<TSChaveNFe>>,
+    pub NFSeMun: std::option::Option<std::boxed::Box<TCDocOutNFSe>>,
+    pub NFNFS: std::option::Option<std::boxed::Box<TCDocNFNFS>>,
+    pub NDocFisc: std::option::Option<std::boxed::Box<TSDesc255>>,
+    pub NDoc: std::option::Option<std::boxed::Box<TSDesc255>>,
+    pub TpDedRed: TSIdeDedRed,
+    pub XDescOutDed: std::option::Option<std::boxed::Box<TSDescOutDedRed>>,
+    pub DtEmiDoc: Date,
+    pub VDedutivelRedutivel: TSDec15V2,
+    pub VDeducaoReducao: TSDec15V2,
+    pub Fornec: std::option::Option<std::boxed::Box<TCInfoPessoa>>,
+}
+impl crate::XmlValue for TCDocDedRed {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ChNFSe: crate::XmlValue::read_value(&_value["ChNFSe"])?,
+            ChNFe: crate::XmlValue::read_value(&_value["ChNFe"])?,
+            NFSeMun: crate::XmlValue::read_value(&_value["NFSeMun"])?,
+            NFNFS: crate::XmlValue::read_value(&_value["NFNFS"])?,
+            NDocFisc: crate::XmlValue::read_value(&_value["NDocFisc"])?,
+            NDoc: crate::XmlValue::read_value(&_value["NDoc"])?,
+            TpDedRed: crate::XmlValue::read_value(&_value["TpDedRed"])?,
+            XDescOutDed: crate::XmlValue::read_value(&_value["XDescOutDed"])?,
+            DtEmiDoc: crate::XmlValue::read_value(&_value["DtEmiDoc"])?,
+            VDedutivelRedutivel: crate::XmlValue::read_value(&_value["VDedutivelRedutivel"])?,
+            VDeducaoReducao: crate::XmlValue::read_value(&_value["VDeducaoReducao"])?,
+            Fornec: crate::XmlValue::read_value(&_value["Fornec"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ChNFSe".to_owned(), crate::XmlValue::write_value(&self.ChNFSe));
+        fields.insert("ChNFe".to_owned(), crate::XmlValue::write_value(&self.ChNFe));
+        fields.insert("NFSeMun".to_owned(), crate::XmlValue::write_value(&self.NFSeMun));
+        fields.insert("NFNFS".to_owned(), crate::XmlValue::write_value(&self.NFNFS));
+        fields.insert("NDocFisc".to_owned(), crate::XmlValue::write_value(&self.NDocFisc));
+        fields.insert("NDoc".to_owned(), crate::XmlValue::write_value(&self.NDoc));
+        fields.insert("TpDedRed".to_owned(), crate::XmlValue::write_value(&self.TpDedRed));
+        fields.insert("XDescOutDed".to_owned(), crate::XmlValue::write_value(&self.XDescOutDed));
+        fields.insert("DtEmiDoc".to_owned(), crate::XmlValue::write_value(&self.DtEmiDoc));
+        fields.insert("VDedutivelRedutivel".to_owned(), crate::XmlValue::write_value(&self.VDedutivelRedutivel));
+        fields.insert("VDeducaoReducao".to_owned(), crate::XmlValue::write_value(&self.VDeducaoReducao));
+        fields.insert("Fornec".to_owned(), crate::XmlValue::write_value(&self.Fornec));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCDocNFNFS {
+    pub NNFS: TSNum7Dig,
+    pub ModNFS: TSNum15Dig,
+    pub SerieNFS: TSSerieNFNFS,
+}
+impl crate::XmlValue for TCDocNFNFS {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            NNFS: crate::XmlValue::read_value(&_value["NNFS"])?,
+            ModNFS: crate::XmlValue::read_value(&_value["ModNFS"])?,
+            SerieNFS: crate::XmlValue::read_value(&_value["SerieNFS"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("NNFS".to_owned(), crate::XmlValue::write_value(&self.NNFS));
+        fields.insert("ModNFS".to_owned(), crate::XmlValue::write_value(&self.ModNFS));
+        fields.insert("SerieNFS".to_owned(), crate::XmlValue::write_value(&self.SerieNFS));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCDocOutNFSe {
+    pub CMunNFSeMun: TSCodMunIBGE,
+    pub NNFSeMun: TSNum15Dig,
+    pub CVerifNFSeMun: TSCodVerificacao,
+}
+impl crate::XmlValue for TCDocOutNFSe {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CMunNFSeMun: crate::XmlValue::read_value(&_value["CMunNFSeMun"])?,
+            NNFSeMun: crate::XmlValue::read_value(&_value["NNFSeMun"])?,
+            CVerifNFSeMun: crate::XmlValue::read_value(&_value["CVerifNFSeMun"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CMunNFSeMun".to_owned(), crate::XmlValue::write_value(&self.CMunNFSeMun));
+        fields.insert("NNFSeMun".to_owned(), crate::XmlValue::write_value(&self.NNFSeMun));
+        fields.insert("CVerifNFSeMun".to_owned(), crate::XmlValue::write_value(&self.CVerifNFSeMun));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEmitente {
+    pub CNPJ: std::option::Option<std::boxed::Box<TSCNPJ>>,
+    pub CPF: std::option::Option<std::boxed::Box<TSCPF>>,
+    pub IM: std::option::Option<std::boxed::Box<TSInscMun>>,
+    pub XNome: TSNomeRazaoSocial,
+    pub XFant: std::option::Option<std::boxed::Box<TSNomeFantasia>>,
+    pub EnderNac: TCEnderecoEmitente,
+    pub Fone: std::option::Option<std::boxed::Box<TSTelefone>>,
+    pub Email: std::option::Option<std::boxed::Box<TSEmail>>,
+}
+impl crate::XmlValue for TCEmitente {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CNPJ: crate::XmlValue::read_value(&_value["CNPJ"])?,
+            CPF: crate::XmlValue::read_value(&_value["CPF"])?,
+            IM: crate::XmlValue::read_value(&_value["IM"])?,
+            XNome: crate::XmlValue::read_value(&_value["XNome"])?,
+            XFant: crate::XmlValue::read_value(&_value["XFant"])?,
+            EnderNac: crate::XmlValue::read_value(&_value["EnderNac"])?,
+            Fone: crate::XmlValue::read_value(&_value["Fone"])?,
+            Email: crate::XmlValue::read_value(&_value["Email"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CNPJ".to_owned(), crate::XmlValue::write_value(&self.CNPJ));
+        fields.insert("CPF".to_owned(), crate::XmlValue::write_value(&self.CPF));
+        fields.insert("IM".to_owned(), crate::XmlValue::write_value(&self.IM));
+        fields.insert("XNome".to_owned(), crate::XmlValue::write_value(&self.XNome));
+        fields.insert("XFant".to_owned(), crate::XmlValue::write_value(&self.XFant));
+        fields.insert("EnderNac".to_owned(), crate::XmlValue::write_value(&self.EnderNac));
+        fields.insert("Fone".to_owned(), crate::XmlValue::write_value(&self.Fone));
+        fields.insert("Email".to_owned(), crate::XmlValue::write_value(&self.Email));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderContribuinteCNC {
+    pub CEP: TSCEP,
+    pub XLgr: TSLogradouro,
+    pub Nro: TSNumeroEndereco,
+    pub XCpl: std::option::Option<std::boxed::Box<TSComplementoEndereco>>,
+    pub XBairro: TSBairro,
+}
+impl crate::XmlValue for TCEnderContribuinteCNC {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CEP: crate::XmlValue::read_value(&_value["CEP"])?,
+            XLgr: crate::XmlValue::read_value(&_value["XLgr"])?,
+            Nro: crate::XmlValue::read_value(&_value["Nro"])?,
+            XCpl: crate::XmlValue::read_value(&_value["XCpl"])?,
+            XBairro: crate::XmlValue::read_value(&_value["XBairro"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CEP".to_owned(), crate::XmlValue::write_value(&self.CEP));
+        fields.insert("XLgr".to_owned(), crate::XmlValue::write_value(&self.XLgr));
+        fields.insert("Nro".to_owned(), crate::XmlValue::write_value(&self.Nro));
+        fields.insert("XCpl".to_owned(), crate::XmlValue::write_value(&self.XCpl));
+        fields.insert("XBairro".to_owned(), crate::XmlValue::write_value(&self.XBairro));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderExt {
+    pub CPais: TSCodPaisISO,
+    pub CEndPost: TSCodigoEndPostal,
+    pub XCidade: TSCidade,
+    pub XEstProvReg: TSEstadoProvRegiao,
+}
+impl crate::XmlValue for TCEnderExt {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CPais: crate::XmlValue::read_value(&_value["CPais"])?,
+            CEndPost: crate::XmlValue::read_value(&_value["CEndPost"])?,
+            XCidade: crate::XmlValue::read_value(&_value["XCidade"])?,
+            XEstProvReg: crate::XmlValue::read_value(&_value["XEstProvReg"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CPais".to_owned(), crate::XmlValue::write_value(&self.CPais));
+        fields.insert("CEndPost".to_owned(), crate::XmlValue::write_value(&self.CEndPost));
+        fields.insert("XCidade".to_owned(), crate::XmlValue::write_value(&self.XCidade));
+        fields.insert("XEstProvReg".to_owned(), crate::XmlValue::write_value(&self.XEstProvReg));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderExtSimples {
+    pub CEndPost: TSCodigoEndPostal,
+    pub XCidade: TSCidade,
+    pub XEstProvReg: TSEstadoProvRegiao,
+}
+impl crate::XmlValue for TCEnderExtSimples {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CEndPost: crate::XmlValue::read_value(&_value["CEndPost"])?,
+            XCidade: crate::XmlValue::read_value(&_value["XCidade"])?,
+            XEstProvReg: crate::XmlValue::read_value(&_value["XEstProvReg"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CEndPost".to_owned(), crate::XmlValue::write_value(&self.CEndPost));
+        fields.insert("XCidade".to_owned(), crate::XmlValue::write_value(&self.XCidade));
+        fields.insert("XEstProvReg".to_owned(), crate::XmlValue::write_value(&self.XEstProvReg));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderNac {
+    pub CMun: TSCodMunIBGE,
+    pub CEP: TSCEP,
+}
+impl crate::XmlValue for TCEnderNac {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CMun: crate::XmlValue::read_value(&_value["CMun"])?,
+            CEP: crate::XmlValue::read_value(&_value["CEP"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CMun".to_owned(), crate::XmlValue::write_value(&self.CMun));
+        fields.insert("CEP".to_owned(), crate::XmlValue::write_value(&self.CEP));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderObraEvento {
+    pub CEndPost: TSCodigoEndPostal,
+    pub XLgr: TSLogradouro,
+    pub Nro: TSNumeroEndereco,
+    pub XCpl: std::option::Option<std::boxed::Box<TSComplementoEndereco>>,
+    pub XBairro: TSBairro,
+    pub XCidade: TSCidade,
+    pub XEstProvReg: TSEstadoProvRegiao,
+}
+impl crate::XmlValue for TCEnderObraEvento {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CEndPost: crate::XmlValue::read_value(&_value["CEndPost"])?,
+            XLgr: crate::XmlValue::read_value(&_value["XLgr"])?,
+            Nro: crate::XmlValue::read_value(&_value["Nro"])?,
+            XCpl: crate::XmlValue::read_value(&_value["XCpl"])?,
+            XBairro: crate::XmlValue::read_value(&_value["XBairro"])?,
+            XCidade: crate::XmlValue::read_value(&_value["XCidade"])?,
+            XEstProvReg: crate::XmlValue::read_value(&_value["XEstProvReg"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CEndPost".to_owned(), crate::XmlValue::write_value(&self.CEndPost));
+        fields.insert("XLgr".to_owned(), crate::XmlValue::write_value(&self.XLgr));
+        fields.insert("Nro".to_owned(), crate::XmlValue::write_value(&self.Nro));
+        fields.insert("XCpl".to_owned(), crate::XmlValue::write_value(&self.XCpl));
+        fields.insert("XBairro".to_owned(), crate::XmlValue::write_value(&self.XBairro));
+        fields.insert("XCidade".to_owned(), crate::XmlValue::write_value(&self.XCidade));
+        fields.insert("XEstProvReg".to_owned(), crate::XmlValue::write_value(&self.XEstProvReg));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEndereco {
+    pub EndNac: std::option::Option<std::boxed::Box<TCEnderNac>>,
+    pub EndExt: std::option::Option<std::boxed::Box<TCEnderExt>>,
+    pub XLgr: TSLogradouro,
+    pub Nro: TSNumeroEndereco,
+    pub XCpl: std::option::Option<std::boxed::Box<TSComplementoEndereco>>,
+    pub XBairro: TSBairro,
+}
+impl crate::XmlValue for TCEndereco {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            EndNac: crate::XmlValue::read_value(&_value["EndNac"])?,
+            EndExt: crate::XmlValue::read_value(&_value["EndExt"])?,
+            XLgr: crate::XmlValue::read_value(&_value["XLgr"])?,
+            Nro: crate::XmlValue::read_value(&_value["Nro"])?,
+            XCpl: crate::XmlValue::read_value(&_value["XCpl"])?,
+            XBairro: crate::XmlValue::read_value(&_value["XBairro"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("EndNac".to_owned(), crate::XmlValue::write_value(&self.EndNac));
+        fields.insert("EndExt".to_owned(), crate::XmlValue::write_value(&self.EndExt));
+        fields.insert("XLgr".to_owned(), crate::XmlValue::write_value(&self.XLgr));
+        fields.insert("Nro".to_owned(), crate::XmlValue::write_value(&self.Nro));
+        fields.insert("XCpl".to_owned(), crate::XmlValue::write_value(&self.XCpl));
+        fields.insert("XBairro".to_owned(), crate::XmlValue::write_value(&self.XBairro));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderecoEmitente {
+    pub XLgr: TSLogradouro,
+    pub Nro: TSNumeroEndereco,
+    pub XCpl: std::option::Option<std::boxed::Box<TSComplementoEndereco>>,
+    pub XBairro: TSBairro,
+    pub CMun: TSCodMunIBGE,
+    pub UF: TSUF,
+    pub CEP: TSCEP,
+}
+impl crate::XmlValue for TCEnderecoEmitente {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            XLgr: crate::XmlValue::read_value(&_value["XLgr"])?,
+            Nro: crate::XmlValue::read_value(&_value["Nro"])?,
+            XCpl: crate::XmlValue::read_value(&_value["XCpl"])?,
+            XBairro: crate::XmlValue::read_value(&_value["XBairro"])?,
+            CMun: crate::XmlValue::read_value(&_value["CMun"])?,
+            UF: crate::XmlValue::read_value(&_value["UF"])?,
+            CEP: crate::XmlValue::read_value(&_value["CEP"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("XLgr".to_owned(), crate::XmlValue::write_value(&self.XLgr));
+        fields.insert("Nro".to_owned(), crate::XmlValue::write_value(&self.Nro));
+        fields.insert("XCpl".to_owned(), crate::XmlValue::write_value(&self.XCpl));
+        fields.insert("XBairro".to_owned(), crate::XmlValue::write_value(&self.XBairro));
+        fields.insert("CMun".to_owned(), crate::XmlValue::write_value(&self.CMun));
+        fields.insert("UF".to_owned(), crate::XmlValue::write_value(&self.UF));
+        fields.insert("CEP".to_owned(), crate::XmlValue::write_value(&self.CEP));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCEnderecoSimples {
+    pub CEP: std::option::Option<std::boxed::Box<TSCEP>>,
+    pub EndExt: std::option::Option<std::boxed::Box<TCEnderExtSimples>>,
+    pub XLgr: TSLogradouro,
+    pub Nro: TSNumeroEndereco,
+    pub XCpl: std::option::Option<std::boxed::Box<TSComplementoEndereco>>,
+    pub XBairro: TSBairro,
+}
+impl crate::XmlValue for TCEnderecoSimples {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CEP: crate::XmlValue::read_value(&_value["CEP"])?,
+            EndExt: crate::XmlValue::read_value(&_value["EndExt"])?,
+            XLgr: crate::XmlValue::read_value(&_value["XLgr"])?,
+            Nro: crate::XmlValue::read_value(&_value["Nro"])?,
+            XCpl: crate::XmlValue::read_value(&_value["XCpl"])?,
+            XBairro: crate::XmlValue::read_value(&_value["XBairro"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CEP".to_owned(), crate::XmlValue::write_value(&self.CEP));
+        fields.insert("EndExt".to_owned(), crate::XmlValue::write_value(&self.EndExt));
+        fields.insert("XLgr".to_owned(), crate::XmlValue::write_value(&self.XLgr));
+        fields.insert("Nro".to_owned(), crate::XmlValue::write_value(&self.Nro));
+        fields.insert("XCpl".to_owned(), crate::XmlValue::write_value(&self.XCpl));
+        fields.insert("XBairro".to_owned(), crate::XmlValue::write_value(&self.XBairro));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCExigSuspensa {
+    pub TpSusp: TSOpExigSuspensa,
+    pub NProcesso: TSNumProcExigSuspensa,
+}
+impl crate::XmlValue for TCExigSuspensa {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            TpSusp: crate::XmlValue::read_value(&_value["TpSusp"])?,
+            NProcesso: crate::XmlValue::read_value(&_value["NProcesso"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("TpSusp".to_owned(), crate::XmlValue::write_value(&self.TpSusp));
+        fields.insert("NProcesso".to_owned(), crate::XmlValue::write_value(&self.NProcesso));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCExploracaoRodoviaria {
+    pub CategVeic: TSCategVeic,
+    pub NEixos: TSNumEixos,
+    pub Rodagem: TSRodagem,
+    pub Sentido: TSSentido,
+    pub Placa: TSPlaca,
+    pub CodAcessoPed: TSCodAcessoPed,
+    pub CodContrato: TSCodContrato,
+}
+impl crate::XmlValue for TCExploracaoRodoviaria {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CategVeic: crate::XmlValue::read_value(&_value["CategVeic"])?,
+            NEixos: crate::XmlValue::read_value(&_value["NEixos"])?,
+            Rodagem: crate::XmlValue::read_value(&_value["Rodagem"])?,
+            Sentido: crate::XmlValue::read_value(&_value["Sentido"])?,
+            Placa: crate::XmlValue::read_value(&_value["Placa"])?,
+            CodAcessoPed: crate::XmlValue::read_value(&_value["CodAcessoPed"])?,
+            CodContrato: crate::XmlValue::read_value(&_value["CodContrato"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CategVeic".to_owned(), crate::XmlValue::write_value(&self.CategVeic));
+        fields.insert("NEixos".to_owned(), crate::XmlValue::write_value(&self.NEixos));
+        fields.insert("Rodagem".to_owned(), crate::XmlValue::write_value(&self.Rodagem));
+        fields.insert("Sentido".to_owned(), crate::XmlValue::write_value(&self.Sentido));
+        fields.insert("Placa".to_owned(), crate::XmlValue::write_value(&self.Placa));
+        fields.insert("CodAcessoPed".to_owned(), crate::XmlValue::write_value(&self.CodAcessoPed));
+        fields.insert("CodContrato".to_owned(), crate::XmlValue::write_value(&self.CodContrato));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfCNC {
+    pub ID: TSIDCNC,
+    pub CMun: TSCodMunIBGE,
+    pub CNPJMun: TSCNPJ,
+    pub CPFAgTrib: TSCPF,
+    pub TpAmb: TSTipoAmbiente,
+    pub VerAplic: TSVerAplic,
+    pub InfContrib: TCInfoContribuinteCNC,
+}
+impl crate::XmlValue for TCInfCNC {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            CMun: crate::XmlValue::read_value(&_value["CMun"])?,
+            CNPJMun: crate::XmlValue::read_value(&_value["CNPJMun"])?,
+            CPFAgTrib: crate::XmlValue::read_value(&_value["CPFAgTrib"])?,
+            TpAmb: crate::XmlValue::read_value(&_value["TpAmb"])?,
+            VerAplic: crate::XmlValue::read_value(&_value["VerAplic"])?,
+            InfContrib: crate::XmlValue::read_value(&_value["InfContrib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("CMun".to_owned(), crate::XmlValue::write_value(&self.CMun));
+        fields.insert("CNPJMun".to_owned(), crate::XmlValue::write_value(&self.CNPJMun));
+        fields.insert("CPFAgTrib".to_owned(), crate::XmlValue::write_value(&self.CPFAgTrib));
+        fields.insert("TpAmb".to_owned(), crate::XmlValue::write_value(&self.TpAmb));
+        fields.insert("VerAplic".to_owned(), crate::XmlValue::write_value(&self.VerAplic));
+        fields.insert("InfContrib".to_owned(), crate::XmlValue::write_value(&self.InfContrib));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfDPS {
+    pub ID: TSIDDPS,
+    pub TpAmb: TSTipoAmbiente,
+    pub DhEmi: TSDateTimeUTC,
+    pub VerAplic: TSVerAplic,
+    pub Serie: TSSerieDPS,
+    pub NDPS: TSNumDPS,
+    pub DCompet: TSData,
+    pub TpEmit: TSEmitenteDPS,
+    pub CLocEmi: TSCodMunIBGE,
+    pub Subst: std::option::Option<std::boxed::Box<TCSubstituicao>>,
+    pub Prest: TCInfoPrestador,
+    pub Toma: std::option::Option<std::boxed::Box<TCInfoPessoa>>,
+    pub Interm: std::option::Option<std::boxed::Box<TCInfoPessoa>>,
+    pub Serv: TCServ,
+    pub Valores: TCInfoValores,
+}
+impl crate::XmlValue for TCInfDPS {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            TpAmb: crate::XmlValue::read_value(&_value["TpAmb"])?,
+            DhEmi: crate::XmlValue::read_value(&_value["DhEmi"])?,
+            VerAplic: crate::XmlValue::read_value(&_value["VerAplic"])?,
+            Serie: crate::XmlValue::read_value(&_value["Serie"])?,
+            NDPS: crate::XmlValue::read_value(&_value["NDPS"])?,
+            DCompet: crate::XmlValue::read_value(&_value["DCompet"])?,
+            TpEmit: crate::XmlValue::read_value(&_value["TpEmit"])?,
+            CLocEmi: crate::XmlValue::read_value(&_value["CLocEmi"])?,
+            Subst: crate::XmlValue::read_value(&_value["Subst"])?,
+            Prest: crate::XmlValue::read_value(&_value["Prest"])?,
+            Toma: crate::XmlValue::read_value(&_value["Toma"])?,
+            Interm: crate::XmlValue::read_value(&_value["Interm"])?,
+            Serv: crate::XmlValue::read_value(&_value["Serv"])?,
+            Valores: crate::XmlValue::read_value(&_value["Valores"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("TpAmb".to_owned(), crate::XmlValue::write_value(&self.TpAmb));
+        fields.insert("DhEmi".to_owned(), crate::XmlValue::write_value(&self.DhEmi));
+        fields.insert("VerAplic".to_owned(), crate::XmlValue::write_value(&self.VerAplic));
+        fields.insert("Serie".to_owned(), crate::XmlValue::write_value(&self.Serie));
+        fields.insert("NDPS".to_owned(), crate::XmlValue::write_value(&self.NDPS));
+        fields.insert("DCompet".to_owned(), crate::XmlValue::write_value(&self.DCompet));
+        fields.insert("TpEmit".to_owned(), crate::XmlValue::write_value(&self.TpEmit));
+        fields.insert("CLocEmi".to_owned(), crate::XmlValue::write_value(&self.CLocEmi));
+        fields.insert("Subst".to_owned(), crate::XmlValue::write_value(&self.Subst));
+        fields.insert("Prest".to_owned(), crate::XmlValue::write_value(&self.Prest));
+        fields.insert("Toma".to_owned(), crate::XmlValue::write_value(&self.Toma));
+        fields.insert("Interm".to_owned(), crate::XmlValue::write_value(&self.Interm));
+        fields.insert("Serv".to_owned(), crate::XmlValue::write_value(&self.Serv));
+        fields.insert("Valores".to_owned(), crate::XmlValue::write_value(&self.Valores));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfNFSe {
+    pub ID: TSIDNFSe,
+    pub XLocEmi: TSDesc150,
+    pub XLocPrestacao: TSDesc150,
+    pub NNFSe: TSNNFSe,
+    pub CLocIncid: std::option::Option<std::boxed::Box<TSCodMunIBGE>>,
+    pub XLocIncid: std::option::Option<std::boxed::Box<TSDesc150>>,
+    pub XTribNac: TSDesc600,
+    pub XTribMun: std::option::Option<std::boxed::Box<TSDesc600>>,
+    pub XNBS: std::option::Option<std::boxed::Box<TSDesc600>>,
+    pub VerAplic: TSVerAplic,
+    pub AmbGer: TSAmbGeradorNFSe,
+    pub TpEmis: TSTipoEmissao,
+    pub ProcEmi: std::option::Option<std::boxed::Box<TSProcEmissao>>,
+    pub CStat: TStat,
+    pub DhProc: TSDateTimeUTC,
+    pub NDFSe: TSNDFSe,
+    pub Emit: TCEmitente,
+    pub Valores: TCValoresNFSe,
+    pub DPS: TCDPS,
+}
+impl crate::XmlValue for TCInfNFSe {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            XLocEmi: crate::XmlValue::read_value(&_value["XLocEmi"])?,
+            XLocPrestacao: crate::XmlValue::read_value(&_value["XLocPrestacao"])?,
+            NNFSe: crate::XmlValue::read_value(&_value["NNFSe"])?,
+            CLocIncid: crate::XmlValue::read_value(&_value["CLocIncid"])?,
+            XLocIncid: crate::XmlValue::read_value(&_value["XLocIncid"])?,
+            XTribNac: crate::XmlValue::read_value(&_value["XTribNac"])?,
+            XTribMun: crate::XmlValue::read_value(&_value["XTribMun"])?,
+            XNBS: crate::XmlValue::read_value(&_value["XNBS"])?,
+            VerAplic: crate::XmlValue::read_value(&_value["VerAplic"])?,
+            AmbGer: crate::XmlValue::read_value(&_value["AmbGer"])?,
+            TpEmis: crate::XmlValue::read_value(&_value["TpEmis"])?,
+            ProcEmi: crate::XmlValue::read_value(&_value["ProcEmi"])?,
+            CStat: crate::XmlValue::read_value(&_value["CStat"])?,
+            DhProc: crate::XmlValue::read_value(&_value["DhProc"])?,
+            NDFSe: crate::XmlValue::read_value(&_value["NDFSe"])?,
+            Emit: crate::XmlValue::read_value(&_value["Emit"])?,
+            Valores: crate::XmlValue::read_value(&_value["Valores"])?,
+            DPS: crate::XmlValue::read_value(&_value["DPS"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("XLocEmi".to_owned(), crate::XmlValue::write_value(&self.XLocEmi));
+        fields.insert("XLocPrestacao".to_owned(), crate::XmlValue::write_value(&self.XLocPrestacao));
+        fields.insert("NNFSe".to_owned(), crate::XmlValue::write_value(&self.NNFSe));
+        fields.insert("CLocIncid".to_owned(), crate::XmlValue::write_value(&self.CLocIncid));
+        fields.insert("XLocIncid".to_owned(), crate::XmlValue::write_value(&self.XLocIncid));
+        fields.insert("XTribNac".to_owned(), crate::XmlValue::write_value(&self.XTribNac));
+        fields.insert("XTribMun".to_owned(), crate::XmlValue::write_value(&self.XTribMun));
+        fields.insert("XNBS".to_owned(), crate::XmlValue::write_value(&self.XNBS));
+        fields.insert("VerAplic".to_owned(), crate::XmlValue::write_value(&self.VerAplic));
+        fields.insert("AmbGer".to_owned(), crate::XmlValue::write_value(&self.AmbGer));
+        fields.insert("TpEmis".to_owned(), crate::XmlValue::write_value(&self.TpEmis));
+        fields.insert("ProcEmi".to_owned(), crate::XmlValue::write_value(&self.ProcEmi));
+        fields.insert("CStat".to_owned(), crate::XmlValue::write_value(&self.CStat));
+        fields.insert("DhProc".to_owned(), crate::XmlValue::write_value(&self.DhProc));
+        fields.insert("NDFSe".to_owned(), crate::XmlValue::write_value(&self.NDFSe));
+        fields.insert("Emit".to_owned(), crate::XmlValue::write_value(&self.Emit));
+        fields.insert("Valores".to_owned(), crate::XmlValue::write_value(&self.Valores));
+        fields.insert("DPS".to_owned(), crate::XmlValue::write_value(&self.DPS));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoCompl {
+    pub IDDocTec: std::option::Option<std::boxed::Box<TSDRT>>,
+    pub DocRef: std::option::Option<std::boxed::Box<TSDesc255>>,
+    pub XInfComp: std::option::Option<std::boxed::Box<TSDescInfCompl>>,
+}
+impl crate::XmlValue for TCInfoCompl {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            IDDocTec: crate::XmlValue::read_value(&_value["IDDocTec"])?,
+            DocRef: crate::XmlValue::read_value(&_value["DocRef"])?,
+            XInfComp: crate::XmlValue::read_value(&_value["XInfComp"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("IDDocTec".to_owned(), crate::XmlValue::write_value(&self.IDDocTec));
+        fields.insert("DocRef".to_owned(), crate::XmlValue::write_value(&self.DocRef));
+        fields.insert("XInfComp".to_owned(), crate::XmlValue::write_value(&self.XInfComp));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoContribuinteCNC {
+    pub CNPJ: std::option::Option<std::boxed::Box<TSCNPJ>>,
+    pub CPF: std::option::Option<std::boxed::Box<TSCPF>>,
+    pub IM: TSInscMun,
+    pub DIM: TSDataCNC,
+    pub XFantasia: std::option::Option<std::boxed::Box<TSNomeFantasia>>,
+    pub Ender: std::option::Option<std::boxed::Box<TCEnderContribuinteCNC>>,
+    pub Fone: std::option::Option<std::boxed::Box<TSTelefone>>,
+    pub Email: std::option::Option<std::boxed::Box<TSEmail>>,
+    pub DAutEmiss: TSDataCNC,
+    pub CStatEmiss: TSSituacaoEmissaoNFSe,
+    pub CSitCNC: TSSituacaoCadastroContribuinteCNC,
+    pub XSitCadMun: std::option::Option<std::boxed::Box<TSSituacaoCadastroContribuinte>>,
+    pub XMotivoSitCadMun: std::option::Option<std::boxed::Box<TSMotivoSituacaoCadastroContribuinte>>,
+}
+impl crate::XmlValue for TCInfoContribuinteCNC {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CNPJ: crate::XmlValue::read_value(&_value["CNPJ"])?,
+            CPF: crate::XmlValue::read_value(&_value["CPF"])?,
+            IM: crate::XmlValue::read_value(&_value["IM"])?,
+            DIM: crate::XmlValue::read_value(&_value["DIM"])?,
+            XFantasia: crate::XmlValue::read_value(&_value["XFantasia"])?,
+            Ender: crate::XmlValue::read_value(&_value["Ender"])?,
+            Fone: crate::XmlValue::read_value(&_value["Fone"])?,
+            Email: crate::XmlValue::read_value(&_value["Email"])?,
+            DAutEmiss: crate::XmlValue::read_value(&_value["DAutEmiss"])?,
+            CStatEmiss: crate::XmlValue::read_value(&_value["CStatEmiss"])?,
+            CSitCNC: crate::XmlValue::read_value(&_value["CSitCNC"])?,
+            XSitCadMun: crate::XmlValue::read_value(&_value["XSitCadMun"])?,
+            XMotivoSitCadMun: crate::XmlValue::read_value(&_value["XMotivoSitCadMun"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CNPJ".to_owned(), crate::XmlValue::write_value(&self.CNPJ));
+        fields.insert("CPF".to_owned(), crate::XmlValue::write_value(&self.CPF));
+        fields.insert("IM".to_owned(), crate::XmlValue::write_value(&self.IM));
+        fields.insert("DIM".to_owned(), crate::XmlValue::write_value(&self.DIM));
+        fields.insert("XFantasia".to_owned(), crate::XmlValue::write_value(&self.XFantasia));
+        fields.insert("Ender".to_owned(), crate::XmlValue::write_value(&self.Ender));
+        fields.insert("Fone".to_owned(), crate::XmlValue::write_value(&self.Fone));
+        fields.insert("Email".to_owned(), crate::XmlValue::write_value(&self.Email));
+        fields.insert("DAutEmiss".to_owned(), crate::XmlValue::write_value(&self.DAutEmiss));
+        fields.insert("CStatEmiss".to_owned(), crate::XmlValue::write_value(&self.CStatEmiss));
+        fields.insert("CSitCNC".to_owned(), crate::XmlValue::write_value(&self.CSitCNC));
+        fields.insert("XSitCadMun".to_owned(), crate::XmlValue::write_value(&self.XSitCadMun));
+        fields.insert("XMotivoSitCadMun".to_owned(), crate::XmlValue::write_value(&self.XMotivoSitCadMun));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoDedRed {
+    pub PDR: std::option::Option<std::boxed::Box<TSDec3V2>>,
+    pub VDR: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub Documentos: std::option::Option<std::boxed::Box<TCListaDocDedRed>>,
+}
+impl crate::XmlValue for TCInfoDedRed {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            PDR: crate::XmlValue::read_value(&_value["PDR"])?,
+            VDR: crate::XmlValue::read_value(&_value["VDR"])?,
+            Documentos: crate::XmlValue::read_value(&_value["Documentos"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("PDR".to_owned(), crate::XmlValue::write_value(&self.PDR));
+        fields.insert("VDR".to_owned(), crate::XmlValue::write_value(&self.VDR));
+        fields.insert("Documentos".to_owned(), crate::XmlValue::write_value(&self.Documentos));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoObra {
+    pub CObra: std::option::Option<std::boxed::Box<TSCodObra>>,
+    pub InscImobFisc: std::option::Option<std::boxed::Box<TSInscImobFisc>>,
+    pub End: std::option::Option<std::boxed::Box<TCEnderecoSimples>>,
+}
+impl crate::XmlValue for TCInfoObra {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CObra: crate::XmlValue::read_value(&_value["CObra"])?,
+            InscImobFisc: crate::XmlValue::read_value(&_value["InscImobFisc"])?,
+            End: crate::XmlValue::read_value(&_value["End"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CObra".to_owned(), crate::XmlValue::write_value(&self.CObra));
+        fields.insert("InscImobFisc".to_owned(), crate::XmlValue::write_value(&self.InscImobFisc));
+        fields.insert("End".to_owned(), crate::XmlValue::write_value(&self.End));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoPessoa {
+    pub CNPJ: std::option::Option<std::boxed::Box<TSCNPJ>>,
+    pub CPF: std::option::Option<std::boxed::Box<TSCPF>>,
+    pub NIF: std::option::Option<std::boxed::Box<TSNIF>>,
+    pub CNaoNIF: std::option::Option<std::boxed::Box<TSCodNaoNIF>>,
+    pub CAEPF: std::option::Option<std::boxed::Box<TSCAEPF>>,
+    pub IM: std::option::Option<std::boxed::Box<TSInscMun>>,
+    pub XNome: TSNomeRazaoSocial,
+    pub End: std::option::Option<std::boxed::Box<TCEndereco>>,
+    pub Fone: std::option::Option<std::boxed::Box<TSTelefone>>,
+    pub Email: std::option::Option<std::boxed::Box<TSEmail>>,
+}
+impl crate::XmlValue for TCInfoPessoa {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CNPJ: crate::XmlValue::read_value(&_value["CNPJ"])?,
+            CPF: crate::XmlValue::read_value(&_value["CPF"])?,
+            NIF: crate::XmlValue::read_value(&_value["NIF"])?,
+            CNaoNIF: crate::XmlValue::read_value(&_value["CNaoNIF"])?,
+            CAEPF: crate::XmlValue::read_value(&_value["CAEPF"])?,
+            IM: crate::XmlValue::read_value(&_value["IM"])?,
+            XNome: crate::XmlValue::read_value(&_value["XNome"])?,
+            End: crate::XmlValue::read_value(&_value["End"])?,
+            Fone: crate::XmlValue::read_value(&_value["Fone"])?,
+            Email: crate::XmlValue::read_value(&_value["Email"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CNPJ".to_owned(), crate::XmlValue::write_value(&self.CNPJ));
+        fields.insert("CPF".to_owned(), crate::XmlValue::write_value(&self.CPF));
+        fields.insert("NIF".to_owned(), crate::XmlValue::write_value(&self.NIF));
+        fields.insert("CNaoNIF".to_owned(), crate::XmlValue::write_value(&self.CNaoNIF));
+        fields.insert("CAEPF".to_owned(), crate::XmlValue::write_value(&self.CAEPF));
+        fields.insert("IM".to_owned(), crate::XmlValue::write_value(&self.IM));
+        fields.insert("XNome".to_owned(), crate::XmlValue::write_value(&self.XNome));
+        fields.insert("End".to_owned(), crate::XmlValue::write_value(&self.End));
+        fields.insert("Fone".to_owned(), crate::XmlValue::write_value(&self.Fone));
+        fields.insert("Email".to_owned(), crate::XmlValue::write_value(&self.Email));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoPrestador {
+    pub CNPJ: std::option::Option<std::boxed::Box<TSCNPJ>>,
+    pub CPF: std::option::Option<std::boxed::Box<TSCPF>>,
+    pub NIF: std::option::Option<std::boxed::Box<TSNIF>>,
+    pub CNaoNIF: std::option::Option<std::boxed::Box<TSCodNaoNIF>>,
+    pub CAEPF: std::option::Option<std::boxed::Box<TSCAEPF>>,
+    pub IM: std::option::Option<std::boxed::Box<TSInscMun>>,
+    pub XNome: std::option::Option<std::boxed::Box<TSNomeRazaoSocial>>,
+    pub End: std::option::Option<std::boxed::Box<TCEndereco>>,
+    pub Fone: std::option::Option<std::boxed::Box<TSTelefone>>,
+    pub Email: std::option::Option<std::boxed::Box<TSEmail>>,
+    pub RegTrib: TCRegTrib,
+}
+impl crate::XmlValue for TCInfoPrestador {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CNPJ: crate::XmlValue::read_value(&_value["CNPJ"])?,
+            CPF: crate::XmlValue::read_value(&_value["CPF"])?,
+            NIF: crate::XmlValue::read_value(&_value["NIF"])?,
+            CNaoNIF: crate::XmlValue::read_value(&_value["CNaoNIF"])?,
+            CAEPF: crate::XmlValue::read_value(&_value["CAEPF"])?,
+            IM: crate::XmlValue::read_value(&_value["IM"])?,
+            XNome: crate::XmlValue::read_value(&_value["XNome"])?,
+            End: crate::XmlValue::read_value(&_value["End"])?,
+            Fone: crate::XmlValue::read_value(&_value["Fone"])?,
+            Email: crate::XmlValue::read_value(&_value["Email"])?,
+            RegTrib: crate::XmlValue::read_value(&_value["RegTrib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CNPJ".to_owned(), crate::XmlValue::write_value(&self.CNPJ));
+        fields.insert("CPF".to_owned(), crate::XmlValue::write_value(&self.CPF));
+        fields.insert("NIF".to_owned(), crate::XmlValue::write_value(&self.NIF));
+        fields.insert("CNaoNIF".to_owned(), crate::XmlValue::write_value(&self.CNaoNIF));
+        fields.insert("CAEPF".to_owned(), crate::XmlValue::write_value(&self.CAEPF));
+        fields.insert("IM".to_owned(), crate::XmlValue::write_value(&self.IM));
+        fields.insert("XNome".to_owned(), crate::XmlValue::write_value(&self.XNome));
+        fields.insert("End".to_owned(), crate::XmlValue::write_value(&self.End));
+        fields.insert("Fone".to_owned(), crate::XmlValue::write_value(&self.Fone));
+        fields.insert("Email".to_owned(), crate::XmlValue::write_value(&self.Email));
+        fields.insert("RegTrib".to_owned(), crate::XmlValue::write_value(&self.RegTrib));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoTributacao {
+    pub TribMun: TCTribMunicipal,
+    pub TribFed: std::option::Option<std::boxed::Box<TCTribFederal>>,
+    pub TotTrib: TCTribTotal,
+}
+impl crate::XmlValue for TCInfoTributacao {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            TribMun: crate::XmlValue::read_value(&_value["TribMun"])?,
+            TribFed: crate::XmlValue::read_value(&_value["TribFed"])?,
+            TotTrib: crate::XmlValue::read_value(&_value["TotTrib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("TribMun".to_owned(), crate::XmlValue::write_value(&self.TribMun));
+        fields.insert("TribFed".to_owned(), crate::XmlValue::write_value(&self.TribFed));
+        fields.insert("TotTrib".to_owned(), crate::XmlValue::write_value(&self.TotTrib));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCInfoValores {
+    pub VServPrest: TCVServPrest,
+    pub VDescCondIncond: std::option::Option<std::boxed::Box<TCVDescCondIncond>>,
+    pub VDedRed: std::option::Option<std::boxed::Box<TCInfoDedRed>>,
+    pub Trib: TCInfoTributacao,
+}
+impl crate::XmlValue for TCInfoValores {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VServPrest: crate::XmlValue::read_value(&_value["VServPrest"])?,
+            VDescCondIncond: crate::XmlValue::read_value(&_value["VDescCondIncond"])?,
+            VDedRed: crate::XmlValue::read_value(&_value["VDedRed"])?,
+            Trib: crate::XmlValue::read_value(&_value["Trib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VServPrest".to_owned(), crate::XmlValue::write_value(&self.VServPrest));
+        fields.insert("VDescCondIncond".to_owned(), crate::XmlValue::write_value(&self.VDescCondIncond));
+        fields.insert("VDedRed".to_owned(), crate::XmlValue::write_value(&self.VDedRed));
+        fields.insert("Trib".to_owned(), crate::XmlValue::write_value(&self.Trib));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCListaDocDedRed {
+    pub DocDedRed: std::vec::Vec<TCDocDedRed>,
+}
+impl crate::XmlValue for TCListaDocDedRed {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            DocDedRed: crate::XmlValue::read_value(&_value["DocDedRed"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("DocDedRed".to_owned(), crate::XmlValue::write_value(&self.DocDedRed));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCLocPrest {
+    pub CLocPrestacao: std::option::Option<std::boxed::Box<TSCodMunIBGE>>,
+    pub CPaisPrestacao: std::option::Option<std::boxed::Box<TSCodPaisISO>>,
+}
+impl crate::XmlValue for TCLocPrest {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CLocPrestacao: crate::XmlValue::read_value(&_value["CLocPrestacao"])?,
+            CPaisPrestacao: crate::XmlValue::read_value(&_value["CPaisPrestacao"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CLocPrestacao".to_owned(), crate::XmlValue::write_value(&self.CLocPrestacao));
+        fields.insert("CPaisPrestacao".to_owned(), crate::XmlValue::write_value(&self.CPaisPrestacao));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCLocacaoSublocacao {
+    pub Categ: TSCategoriaServico,
+    pub Objeto: TCObjetoLocacao,
+    pub Extensao: TSExtensaoTotal,
+    pub NPostes: TSNumeroPostes,
+}
+impl crate::XmlValue for TCLocacaoSublocacao {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Categ: crate::XmlValue::read_value(&_value["Categ"])?,
+            Objeto: crate::XmlValue::read_value(&_value["Objeto"])?,
+            Extensao: crate::XmlValue::read_value(&_value["Extensao"])?,
+            NPostes: crate::XmlValue::read_value(&_value["NPostes"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Categ".to_owned(), crate::XmlValue::write_value(&self.Categ));
+        fields.insert("Objeto".to_owned(), crate::XmlValue::write_value(&self.Objeto));
+        fields.insert("Extensao".to_owned(), crate::XmlValue::write_value(&self.Extensao));
+        fields.insert("NPostes".to_owned(), crate::XmlValue::write_value(&self.NPostes));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCNC {
+    pub Versao: TVerNFSe,
+    pub InfCNC: TCInfCNC,
+}
+impl crate::XmlValue for TCNC {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Versao: crate::XmlValue::read_value(&_value["Versao"])?,
+            InfCNC: crate::XmlValue::read_value(&_value["InfCNC"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Versao".to_owned(), crate::XmlValue::write_value(&self.Versao));
+        fields.insert("InfCNC".to_owned(), crate::XmlValue::write_value(&self.InfCNC));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCNFSe {
+    pub Versao: TVerNFSe,
+    pub InfNFSe: TCInfNFSe,
+    pub Signature: SignatureType,
+}
+impl crate::XmlValue for TCNFSe {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Versao: crate::XmlValue::read_value(&_value["Versao"])?,
+            InfNFSe: crate::XmlValue::read_value(&_value["InfNFSe"])?,
+            Signature: crate::XmlValue::read_value(&_value["Signature"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Versao".to_owned(), crate::XmlValue::write_value(&self.Versao));
+        fields.insert("InfNFSe".to_owned(), crate::XmlValue::write_value(&self.InfNFSe));
+        fields.insert("Signature".to_owned(), crate::XmlValue::write_value(&self.Signature));
+        serde_json::Value::Object(fields)
+    }
+}
+pub type TCObjetoLocacao = std::string::String;
+#[derive(Debug, Clone, Default)]
+pub struct TCRegTrib {
+    pub OpSimpNac: TSOpSimpNac,
+    pub RegApTribSN: std::option::Option<std::boxed::Box<TSRegimeApuracaoSimpNac>>,
+    pub RegEspTrib: TSRegEspTrib,
+}
+impl crate::XmlValue for TCRegTrib {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            OpSimpNac: crate::XmlValue::read_value(&_value["OpSimpNac"])?,
+            RegApTribSN: crate::XmlValue::read_value(&_value["RegApTribSN"])?,
+            RegEspTrib: crate::XmlValue::read_value(&_value["RegEspTrib"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("OpSimpNac".to_owned(), crate::XmlValue::write_value(&self.OpSimpNac));
+        fields.insert("RegApTribSN".to_owned(), crate::XmlValue::write_value(&self.RegApTribSN));
+        fields.insert("RegEspTrib".to_owned(), crate::XmlValue::write_value(&self.RegEspTrib));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCServ {
+    pub LocPrest: TCLocPrest,
+    pub CServ: TCCServ,
+    pub ComExt: std::option::Option<std::boxed::Box<TCComExterior>>,
+    pub Lsadppu: std::option::Option<std::boxed::Box<TCLocacaoSublocacao>>,
+    pub Obra: std::option::Option<std::boxed::Box<TCInfoObra>>,
+    pub AtvEvento: std::option::Option<std::boxed::Box<TCAtvEvento>>,
+    pub ExplRod: std::option::Option<std::boxed::Box<TCExploracaoRodoviaria>>,
+    pub InfoCompl: std::option::Option<std::boxed::Box<TCInfoCompl>>,
+}
+impl crate::XmlValue for TCServ {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            LocPrest: crate::XmlValue::read_value(&_value["LocPrest"])?,
+            CServ: crate::XmlValue::read_value(&_value["CServ"])?,
+            ComExt: crate::XmlValue::read_value(&_value["ComExt"])?,
+            Lsadppu: crate::XmlValue::read_value(&_value["Lsadppu"])?,
+            Obra: crate::XmlValue::read_value(&_value["Obra"])?,
+            AtvEvento: crate::XmlValue::read_value(&_value["AtvEvento"])?,
+            ExplRod: crate::XmlValue::read_value(&_value["ExplRod"])?,
+            InfoCompl: crate::XmlValue::read_value(&_value["InfoCompl"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("LocPrest".to_owned(), crate::XmlValue::write_value(&self.LocPrest));
+        fields.insert("CServ".to_owned(), crate::XmlValue::write_value(&self.CServ));
+        fields.insert("ComExt".to_owned(), crate::XmlValue::write_value(&self.ComExt));
+        fields.insert("Lsadppu".to_owned(), crate::XmlValue::write_value(&self.Lsadppu));
+        fields.insert("Obra".to_owned(), crate::XmlValue::write_value(&self.Obra));
+        fields.insert("AtvEvento".to_owned(), crate::XmlValue::write_value(&self.AtvEvento));
+        fields.insert("ExplRod".to_owned(), crate::XmlValue::write_value(&self.ExplRod));
+        fields.insert("InfoCompl".to_owned(), crate::XmlValue::write_value(&self.InfoCompl));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCSubstituicao {
+    pub ChSubstda: TSChaveNFSe,
+    pub CMotivo: TSCodJustSubst,
+    pub XMotivo: std::option::Option<std::boxed::Box<TSMotivo>>,
+}
+impl crate::XmlValue for TCSubstituicao {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ChSubstda: crate::XmlValue::read_value(&_value["ChSubstda"])?,
+            CMotivo: crate::XmlValue::read_value(&_value["CMotivo"])?,
+            XMotivo: crate::XmlValue::read_value(&_value["XMotivo"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ChSubstda".to_owned(), crate::XmlValue::write_value(&self.ChSubstda));
+        fields.insert("CMotivo".to_owned(), crate::XmlValue::write_value(&self.CMotivo));
+        fields.insert("XMotivo".to_owned(), crate::XmlValue::write_value(&self.XMotivo));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribFederal {
+    pub Piscofins: std::option::Option<std::boxed::Box<TCTribOutrosPISCOFINS>>,
+    pub VRetCP: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VRetIRRF: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VRetCSLL: std::option::Option<std::boxed::Box<TSDec15V2>>,
+}
+impl crate::XmlValue for TCTribFederal {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Piscofins: crate::XmlValue::read_value(&_value["Piscofins"])?,
+            VRetCP: crate::XmlValue::read_value(&_value["VRetCP"])?,
+            VRetIRRF: crate::XmlValue::read_value(&_value["VRetIRRF"])?,
+            VRetCSLL: crate::XmlValue::read_value(&_value["VRetCSLL"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Piscofins".to_owned(), crate::XmlValue::write_value(&self.Piscofins));
+        fields.insert("VRetCP".to_owned(), crate::XmlValue::write_value(&self.VRetCP));
+        fields.insert("VRetIRRF".to_owned(), crate::XmlValue::write_value(&self.VRetIRRF));
+        fields.insert("VRetCSLL".to_owned(), crate::XmlValue::write_value(&self.VRetCSLL));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribMunicipal {
+    pub TribISSQN: TSTribISSQN,
+    pub CPaisResult: std::option::Option<std::boxed::Box<TSCodPaisISO>>,
+    pub BM: std::option::Option<std::boxed::Box<TCBeneficioMunicipal>>,
+    pub ExigSusp: std::option::Option<std::boxed::Box<TCExigSuspensa>>,
+    pub TpImunidade: std::option::Option<std::boxed::Box<TSTipoImunidadeISSQN>>,
+    pub PAliq: std::option::Option<std::boxed::Box<TSDec1V2>>,
+    pub TpRetISSQN: TSTipoRetISSQN,
+}
+impl crate::XmlValue for TCTribMunicipal {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            TribISSQN: crate::XmlValue::read_value(&_value["TribISSQN"])?,
+            CPaisResult: crate::XmlValue::read_value(&_value["CPaisResult"])?,
+            BM: crate::XmlValue::read_value(&_value["BM"])?,
+            ExigSusp: crate::XmlValue::read_value(&_value["ExigSusp"])?,
+            TpImunidade: crate::XmlValue::read_value(&_value["TpImunidade"])?,
+            PAliq: crate::XmlValue::read_value(&_value["PAliq"])?,
+            TpRetISSQN: crate::XmlValue::read_value(&_value["TpRetISSQN"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("TribISSQN".to_owned(), crate::XmlValue::write_value(&self.TribISSQN));
+        fields.insert("CPaisResult".to_owned(), crate::XmlValue::write_value(&self.CPaisResult));
+        fields.insert("BM".to_owned(), crate::XmlValue::write_value(&self.BM));
+        fields.insert("ExigSusp".to_owned(), crate::XmlValue::write_value(&self.ExigSusp));
+        fields.insert("TpImunidade".to_owned(), crate::XmlValue::write_value(&self.TpImunidade));
+        fields.insert("PAliq".to_owned(), crate::XmlValue::write_value(&self.PAliq));
+        fields.insert("TpRetISSQN".to_owned(), crate::XmlValue::write_value(&self.TpRetISSQN));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribOutrosPISCOFINS {
+    pub CST: TSTipoCST,
+    pub VBCPISCOFINS: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub PAliqPIS: std::option::Option<std::boxed::Box<TSDec2V2>>,
+    pub PAliqCOFINS: std::option::Option<std::boxed::Box<TSDec2V2>>,
+    pub VPIS: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VCOFINS: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub TpRetPISCOFINS: std::option::Option<std::boxed::Box<TSTipoRetPISCOFINS>>,
+}
+impl crate::XmlValue for TCTribOutrosPISCOFINS {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            CST: crate::XmlValue::read_value(&_value["CST"])?,
+            VBCPISCOFINS: crate::XmlValue::read_value(&_value["VBCPISCOFINS"])?,
+            PAliqPIS: crate::XmlValue::read_value(&_value["PAliqPIS"])?,
+            PAliqCOFINS: crate::XmlValue::read_value(&_value["PAliqCOFINS"])?,
+            VPIS: crate::XmlValue::read_value(&_value["VPIS"])?,
+            VCOFINS: crate::XmlValue::read_value(&_value["VCOFINS"])?,
+            TpRetPISCOFINS: crate::XmlValue::read_value(&_value["TpRetPISCOFINS"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("CST".to_owned(), crate::XmlValue::write_value(&self.CST));
+        fields.insert("VBCPISCOFINS".to_owned(), crate::XmlValue::write_value(&self.VBCPISCOFINS));
+        fields.insert("PAliqPIS".to_owned(), crate::XmlValue::write_value(&self.PAliqPIS));
+        fields.insert("PAliqCOFINS".to_owned(), crate::XmlValue::write_value(&self.PAliqCOFINS));
+        fields.insert("VPIS".to_owned(), crate::XmlValue::write_value(&self.VPIS));
+        fields.insert("VCOFINS".to_owned(), crate::XmlValue::write_value(&self.VCOFINS));
+        fields.insert("TpRetPISCOFINS".to_owned(), crate::XmlValue::write_value(&self.TpRetPISCOFINS));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribTotal {
+    pub VTotTrib: std::option::Option<std::boxed::Box<TCTribTotalMonet>>,
+    pub PTotTrib: std::option::Option<std::boxed::Box<TCTribTotalPercent>>,
+    pub IndTotTrib: std::option::Option<std::boxed::Box<TSTipoIndTotTrib>>,
+    pub PTotTribSN: std::option::Option<std::boxed::Box<TSDec2V2>>,
+}
+impl crate::XmlValue for TCTribTotal {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VTotTrib: crate::XmlValue::read_value(&_value["VTotTrib"])?,
+            PTotTrib: crate::XmlValue::read_value(&_value["PTotTrib"])?,
+            IndTotTrib: crate::XmlValue::read_value(&_value["IndTotTrib"])?,
+            PTotTribSN: crate::XmlValue::read_value(&_value["PTotTribSN"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VTotTrib".to_owned(), crate::XmlValue::write_value(&self.VTotTrib));
+        fields.insert("PTotTrib".to_owned(), crate::XmlValue::write_value(&self.PTotTrib));
+        fields.insert("IndTotTrib".to_owned(), crate::XmlValue::write_value(&self.IndTotTrib));
+        fields.insert("PTotTribSN".to_owned(), crate::XmlValue::write_value(&self.PTotTribSN));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribTotalMonet {
+    pub VTotTribFed: TSDec15V2,
+    pub VTotTribEst: TSDec15V2,
+    pub VTotTribMun: TSDec15V2,
+}
+impl crate::XmlValue for TCTribTotalMonet {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VTotTribFed: crate::XmlValue::read_value(&_value["VTotTribFed"])?,
+            VTotTribEst: crate::XmlValue::read_value(&_value["VTotTribEst"])?,
+            VTotTribMun: crate::XmlValue::read_value(&_value["VTotTribMun"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VTotTribFed".to_owned(), crate::XmlValue::write_value(&self.VTotTribFed));
+        fields.insert("VTotTribEst".to_owned(), crate::XmlValue::write_value(&self.VTotTribEst));
+        fields.insert("VTotTribMun".to_owned(), crate::XmlValue::write_value(&self.VTotTribMun));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCTribTotalPercent {
+    pub PTotTribFed: TSDec3V2,
+    pub PTotTribEst: TSDec3V2,
+    pub PTotTribMun: TSDec3V2,
+}
+impl crate::XmlValue for TCTribTotalPercent {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            PTotTribFed: crate::XmlValue::read_value(&_value["PTotTribFed"])?,
+            PTotTribEst: crate::XmlValue::read_value(&_value["PTotTribEst"])?,
+            PTotTribMun: crate::XmlValue::read_value(&_value["PTotTribMun"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("PTotTribFed".to_owned(), crate::XmlValue::write_value(&self.PTotTribFed));
+        fields.insert("PTotTribEst".to_owned(), crate::XmlValue::write_value(&self.PTotTribEst));
+        fields.insert("PTotTribMun".to_owned(), crate::XmlValue::write_value(&self.PTotTribMun));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCVDescCondIncond {
+    pub VDescIncond: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VDescCond: std::option::Option<std::boxed::Box<TSDec15V2>>,
+}
+impl crate::XmlValue for TCVDescCondIncond {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VDescIncond: crate::XmlValue::read_value(&_value["VDescIncond"])?,
+            VDescCond: crate::XmlValue::read_value(&_value["VDescCond"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VDescIncond".to_owned(), crate::XmlValue::write_value(&self.VDescIncond));
+        fields.insert("VDescCond".to_owned(), crate::XmlValue::write_value(&self.VDescCond));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCVServPrest {
+    pub VReceb: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VServ: TSDec15V2,
+}
+impl crate::XmlValue for TCVServPrest {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VReceb: crate::XmlValue::read_value(&_value["VReceb"])?,
+            VServ: crate::XmlValue::read_value(&_value["VServ"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VReceb".to_owned(), crate::XmlValue::write_value(&self.VReceb));
+        fields.insert("VServ".to_owned(), crate::XmlValue::write_value(&self.VServ));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TCValoresNFSe {
+    pub VCalcDR: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub TpBM: std::option::Option<std::boxed::Box<TSDesc40>>,
+    pub VCalcBM: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VBC: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub PAliqAplic: std::option::Option<std::boxed::Box<TSDec1V2>>,
+    pub VISSQN: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VTotalRet: std::option::Option<std::boxed::Box<TSDec15V2>>,
+    pub VLiq: TSDec15V2,
+    pub XOutInf: std::option::Option<std::boxed::Box<TSDesc2000>>,
+}
+impl crate::XmlValue for TCValoresNFSe {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            VCalcDR: crate::XmlValue::read_value(&_value["VCalcDR"])?,
+            TpBM: crate::XmlValue::read_value(&_value["TpBM"])?,
+            VCalcBM: crate::XmlValue::read_value(&_value["VCalcBM"])?,
+            VBC: crate::XmlValue::read_value(&_value["VBC"])?,
+            PAliqAplic: crate::XmlValue::read_value(&_value["PAliqAplic"])?,
+            VISSQN: crate::XmlValue::read_value(&_value["VISSQN"])?,
+            VTotalRet: crate::XmlValue::read_value(&_value["VTotalRet"])?,
+            VLiq: crate::XmlValue::read_value(&_value["VLiq"])?,
+            XOutInf: crate::XmlValue::read_value(&_value["XOutInf"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("VCalcDR".to_owned(), crate::XmlValue::write_value(&self.VCalcDR));
+        fields.insert("TpBM".to_owned(), crate::XmlValue::write_value(&self.TpBM));
+        fields.insert("VCalcBM".to_owned(), crate::XmlValue::write_value(&self.VCalcBM));
+        fields.insert("VBC".to_owned(), crate::XmlValue::write_value(&self.VBC));
+        fields.insert("PAliqAplic".to_owned(), crate::XmlValue::write_value(&self.PAliqAplic));
+        fields.insert("VISSQN".to_owned(), crate::XmlValue::write_value(&self.VISSQN));
+        fields.insert("VTotalRet".to_owned(), crate::XmlValue::write_value(&self.VTotalRet));
+        fields.insert("VLiq".to_owned(), crate::XmlValue::write_value(&self.VLiq));
+        fields.insert("XOutInf".to_owned(), crate::XmlValue::write_value(&self.XOutInf));
+        serde_json::Value::Object(fields)
+    }
+}
+pub type TSAmbGeradorEvt = std::string::String;
+pub type TSAmbGeradorNFSe = std::string::String;
+pub type TSBairro = std::string::String;
+pub type TSCAEPF = std::string::String;
+pub type TSCEP = std::string::String;
+pub type TSCNPJ = std::string::String;
+pub type TSCPF = std::string::String;
+pub type TSCategVeic = std::string::String;
+pub type TSCategoriaServico = std::string::String;
+pub type TSChaveNFSe = std::string::String;
+pub type TSChaveNFe = std::string::String;
+pub type TSCidade = std::string::String;
+pub type TSCodAcessoPed = std::string::String;
+pub type TSCodAutorManifestacao = std::string::String;
+pub type TSCodContrato = std::string::String;
+pub type TSCodJustAnaliseFiscalCanc = std::string::String;
+pub type TSCodJustAnaliseFiscalCancDef = std::string::String;
+pub type TSCodJustAnaliseFiscalCancIndef = std::string::String;
+pub type TSCodJustCanc = std::string::String;
+pub type TSCodJustSubst = std::string::String;
+pub type TSCodMoeda = std::string::String;
+pub type TSCodMotivoRejeicao = std::string::String;
+pub type TSCodMunIBGE = std::string::String;
+pub type TSCodNBS = std::string::String;
+pub type TSCodNaoNIF = std::string::String;
+pub type TSCodObra = std::string::String;
+pub type TSCodPaisISO = std::string::String;
+pub type TSCodTribNac = std::string::String;
+pub type TSCodVerificacao = std::string::String;
+pub type TSCodigoEndPostal = std::string::String;
+pub type TSCodigoEventoNFSe = std::string::String;
+pub type TSCodigoInternoContribuinte = std::string::String;
+pub type TSComplementoEndereco = std::string::String;
+pub type TSDRT = std::string::String;
+pub type TSData = std::string::String;
+pub type TSDataCNC = std::string::String;
+pub type TSDateTimeUTC = std::string::String;
+pub type TSDec15V2 = std::string::String;
+pub type TSDec1V2 = std::string::String;
+pub type TSDec2V2 = std::string::String;
+pub type TSDec3V2 = std::string::String;
+pub type TSDesc1000 = std::string::String;
+pub type TSDesc150 = std::string::String;
+pub type TSDesc2000 = std::string::String;
+pub type TSDesc255 = std::string::String;
+pub type TSDesc40 = std::string::String;
+pub type TSDesc600 = std::string::String;
+pub type TSDescInfCompl = std::string::String;
+pub type TSDescOutDedRed = std::string::String;
+pub type TSEmail = std::string::String;
+pub type TSEmitenteDPS = std::string::String;
+pub type TSEnderCompletoExt = std::string::String;
+pub type TSEnvMDIC = std::string::String;
+pub type TSEstadoProvRegiao = std::string::String;
+pub type TSExtensaoTotal = std::string::String;
+pub type TSIDCNC = std::string::String;
+pub type TSIDDPS = std::string::String;
+pub type TSIDEvento = std::string::String;
+pub type TSIDNFSe = std::string::String;
+pub type TSIDNumEvento = std::string::String;
+pub type TSIDPedRefEvt = std::string::String;
+pub type TSIdeDedRed = std::string::String;
+pub type TSIdeEvento = std::string::String;
+pub type TSInscImobFisc = std::string::String;
+pub type TSInscMun = std::string::String;
+pub type TSLogradouro = std::string::String;
+pub type TSMecAFComExPrest = std::string::String;
+pub type TSMecAFComExToma = std::string::String;
+pub type TSModoPrestacao = std::string::String;
+pub type TSMotivo = std::string::String;
+pub type TSMotivoSituacaoCadastroContribuinte = std::string::String;
+pub type TSMovTempBens = std::string::String;
+pub type TSNDFSe = std::string::String;
+pub type TSNIF = std::string::String;
+pub type TSNNFSe = std::string::String;
+pub type TSNomeFantasia = std::string::String;
+pub type TSNomeRazaoSocial = std::string::String;
+pub type TSNum14Dig = std::string::String;
+pub type TSNum15Dig = std::string::String;
+pub type TSNum3Dig = std::string::String;
+pub type TSNum7Dig = std::string::String;
+pub type TSNumBeneficioMunicipal = std::string::String;
+pub type TSNumDFe = std::string::String;
+pub type TSNumDPS = std::string::String;
+pub type TSNumDocImport = std::string::String;
+pub type TSNumEixos = std::string::String;
+pub type TSNumProcAdmAnaliseFiscalCanc = std::string::String;
+pub type TSNumProcExigSuspensa = std::string::String;
+pub type TSNumProcesso = std::string::String;
+pub type TSNumRegExport = std::string::String;
+pub type TSNumeroEndereco = std::string::String;
+pub type TSNumeroPostes = std::string::String;
+pub type TSOpConsumServ = std::string::String;
+pub type TSOpExigSuspensa = std::string::String;
+pub type TSOpSNLimUltrap = std::string::String;
+pub type TSOpSimpNac = std::string::String;
+pub type TSOpTipoBM = std::string::String;
+pub type TSPlaca = std::string::String;
+pub type TSProcEmissao = std::string::String;
+pub type TSRegEspTrib = std::string::String;
+pub type TSRegimeApuracaoSimpNac = std::string::String;
+pub type TSRodagem = std::string::String;
+pub type TSSentido = std::string::String;
+pub type TSSerieDPS = std::string::String;
+pub type TSSerieNFNFS = std::string::String;
+pub type TSSituacaoCadastroContribuinte = std::string::String;
+pub type TSSituacaoCadastroContribuinteCNC = std::string::String;
+pub type TSSituacaoEmissaoNFSe = std::string::String;
+pub type TSString = std::string::String;
+pub type TSStringComQuebraDeLinha = std::string::String;
+pub type TSTelefone = std::string::String;
+pub type TSTipoAmbiente = std::string::String;
+pub type TSTipoCST = std::string::String;
+pub type TSTipoEmissao = std::string::String;
+pub type TSTipoImunidadeISSQN = std::string::String;
+pub type TSTipoIndTotTrib = std::string::String;
+pub type TSTipoRetISSQN = std::string::String;
+pub type TSTipoRetPISCOFINS = std::string::String;
+pub type TSTribISSQN = std::string::String;
+pub type TSUF = std::string::String;
+pub type TSVerAplic = std::string::String;
+pub type TSVincPrest = std::string::String;
+pub type TStat = std::string::String;
+pub type TVerNFSe = std::string::String;
+pub type DigestValueType = std::string::String;
+#[derive(Debug, Clone, Default)]
+pub struct KeyInfoType {
+    pub ID: std::option::Option<std::boxed::Box<ID>>,
+    pub X509Data: X509DataType,
+}
+impl crate::XmlValue for KeyInfoType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            X509Data: crate::XmlValue::read_value(&_value["X509Data"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("X509Data".to_owned(), crate::XmlValue::write_value(&self.X509Data));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct ReferenceTypeDigestMethod {
+    pub Algorithm: AnyURI,
+}
+impl crate::XmlValue for ReferenceTypeDigestMethod {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Algorithm: crate::XmlValue::read_value(&_value["Algorithm"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Algorithm".to_owned(), crate::XmlValue::write_value(&self.Algorithm));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct ReferenceType {
+    pub ID: std::option::Option<std::boxed::Box<ID>>,
+    pub URI: std::string::String,
+    pub TypeField: std::option::Option<std::boxed::Box<AnyURI>>,
+    pub Transforms: TransformsType,
+    pub DigestMethod: ReferenceTypeDigestMethod,
+    pub DigestValue: DigestValueType,
+}
+impl crate::XmlValue for ReferenceType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            URI: crate::XmlValue::read_value(&_value["URI"])?,
+            TypeField: crate::XmlValue::read_value(&_value["TypeField"])?,
+            Transforms: crate::XmlValue::read_value(&_value["Transforms"])?,
+            DigestMethod: crate::XmlValue::read_value(&_value["DigestMethod"])?,
+            DigestValue: crate::XmlValue::read_value(&_value["DigestValue"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("URI".to_owned(), crate::XmlValue::write_value(&self.URI));
+        fields.insert("TypeField".to_owned(), crate::XmlValue::write_value(&self.TypeField));
+        fields.insert("Transforms".to_owned(), crate::XmlValue::write_value(&self.Transforms));
+        fields.insert("DigestMethod".to_owned(), crate::XmlValue::write_value(&self.DigestMethod));
+        fields.insert("DigestValue".to_owned(), crate::XmlValue::write_value(&self.DigestValue));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct SignatureType {
+    pub ID: std::option::Option<std::boxed::Box<ID>>,
+    pub SignedInfo: SignedInfoType,
+    pub SignatureValue: SignatureValueType,
+    pub KeyInfo: KeyInfoType,
+}
+impl crate::XmlValue for SignatureType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            SignedInfo: crate::XmlValue::read_value(&_value["SignedInfo"])?,
+            SignatureValue: crate::XmlValue::read_value(&_value["SignatureValue"])?,
+            KeyInfo: crate::XmlValue::read_value(&_value["KeyInfo"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("SignedInfo".to_owned(), crate::XmlValue::write_value(&self.SignedInfo));
+        fields.insert("SignatureValue".to_owned(), crate::XmlValue::write_value(&self.SignatureValue));
+        fields.insert("KeyInfo".to_owned(), crate::XmlValue::write_value(&self.KeyInfo));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct SignatureValueType {
+    pub Value: Base64Binary,
+    pub ID: std::option::Option<std::boxed::Box<ID>>,
+}
+impl crate::XmlValue for SignatureValueType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Value: crate::XmlValue::read_value(&_value["Value"])?,
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Value".to_owned(), crate::XmlValue::write_value(&self.Value));
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct SignedInfoTypeCanonicalizationMethod {
+    pub Algorithm: AnyURI,
+}
+impl crate::XmlValue for SignedInfoTypeCanonicalizationMethod {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Algorithm: crate::XmlValue::read_value(&_value["Algorithm"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Algorithm".to_owned(), crate::XmlValue::write_value(&self.Algorithm));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct SignedInfoTypeSignatureMethod {
+    pub Algorithm: AnyURI,
+}
+impl crate::XmlValue for SignedInfoTypeSignatureMethod {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Algorithm: crate::XmlValue::read_value(&_value["Algorithm"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Algorithm".to_owned(), crate::XmlValue::write_value(&self.Algorithm));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct SignedInfoType {
+    pub ID: std::option::Option<std::boxed::Box<ID>>,
+    pub CanonicalizationMethod: SignedInfoTypeCanonicalizationMethod,
+    pub SignatureMethod: SignedInfoTypeSignatureMethod,
+    pub Reference: ReferenceType,
+}
+impl crate::XmlValue for SignedInfoType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            ID: crate::XmlValue::read_value(&_value["ID"])?,
+            CanonicalizationMethod: crate::XmlValue::read_value(&_value["CanonicalizationMethod"])?,
+            SignatureMethod: crate::XmlValue::read_value(&_value["SignatureMethod"])?,
+            Reference: crate::XmlValue::read_value(&_value["Reference"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("ID".to_owned(), crate::XmlValue::write_value(&self.ID));
+        fields.insert("CanonicalizationMethod".to_owned(), crate::XmlValue::write_value(&self.CanonicalizationMethod));
+        fields.insert("SignatureMethod".to_owned(), crate::XmlValue::write_value(&self.SignatureMethod));
+        fields.insert("Reference".to_owned(), crate::XmlValue::write_value(&self.Reference));
+        serde_json::Value::Object(fields)
+    }
+}
+pub type TTransformURI = std::string::String;
+#[derive(Debug, Clone, Default)]
+pub struct TransformType {
+    pub Algorithm: TTransformURI,
+    pub XPath: std::vec::Vec<String>,
+}
+impl crate::XmlValue for TransformType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Algorithm: crate::XmlValue::read_value(&_value["Algorithm"])?,
+            XPath: crate::XmlValue::read_value(&_value["XPath"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Algorithm".to_owned(), crate::XmlValue::write_value(&self.Algorithm));
+        fields.insert("XPath".to_owned(), crate::XmlValue::write_value(&self.XPath));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct TransformsType {
+    pub Transform: std::vec::Vec<TransformType>,
+}
+impl crate::XmlValue for TransformsType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            Transform: crate::XmlValue::read_value(&_value["Transform"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("Transform".to_owned(), crate::XmlValue::write_value(&self.Transform));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct X509DataType {
+    pub X509Certificate: Base64Binary,
+}
+impl crate::XmlValue for X509DataType {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            X509Certificate: crate::XmlValue::read_value(&_value["X509Certificate"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("X509Certificate".to_owned(), crate::XmlValue::write_value(&self.X509Certificate));
+        serde_json::Value::Object(fields)
+    }
+}
+pub type ID = std::string::String;
+pub type AnyURI = std::string::String;
+pub type Base64Binary = std::string::String;
+pub type Date = std::string::String;
+pub type String = std::string::String;
+#[derive(Debug, Clone, Default)]
+pub struct CNC {
+    pub XMLName: std::string::String,
+    pub Content: TCNC,
+}
+impl crate::XmlValue for CNC {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            XMLName: crate::XmlValue::read_value(&_value["XMLName"])?,
+            Content: crate::XmlValue::read_value(&_value["Content"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("XMLName".to_owned(), crate::XmlValue::write_value(&self.XMLName));
+        fields.insert("Content".to_owned(), crate::XmlValue::write_value(&self.Content));
+        serde_json::Value::Object(fields)
+    }
+}
+#[derive(Debug, Clone, Default)]
+pub struct Signature {
+    pub XMLName: std::string::String,
+    pub Content: SignatureType,
+}
+impl crate::XmlValue for Signature {
+    fn read_value(_value: &serde_json::Value) -> std::io::Result<Self> {
+        Ok(Self {
+            XMLName: crate::XmlValue::read_value(&_value["XMLName"])?,
+            Content: crate::XmlValue::read_value(&_value["Content"])?,
+        })
+    }
+    fn write_value(&self) -> serde_json::Value {
+        let mut fields = serde_json::Map::new();
+        fields.insert("XMLName".to_owned(), crate::XmlValue::write_value(&self.XMLName));
+        fields.insert("Content".to_owned(), crate::XmlValue::write_value(&self.Content));
+        serde_json::Value::Object(fields)
+    }
+}
+pub const XML_LAYOUTS_JSON: &str = r##"{"CNC":[["XMLName","http://www.sped.fazenda.gov.br/nfse CNC","string",false],["Content","","TCNC",false]],"KeyInfoType":[["ID","Id,attr,omitempty","ID",false],["X509Data","http://www.w3.org/2000/09/xmldsig# X509Data","X509DataType",false]],"ReferenceType":[["ID","Id,attr,omitempty","ID",false],["URI","URI,attr","string",false],["TypeField","Type,attr,omitempty","AnyURI",false],["Transforms","http://www.w3.org/2000/09/xmldsig# Transforms","TransformsType",false],["DigestMethod","http://www.w3.org/2000/09/xmldsig# DigestMethod","ReferenceTypeDigestMethod",false],["DigestValue","http://www.w3.org/2000/09/xmldsig# DigestValue","DigestValueType",false]],"ReferenceTypeDigestMethod":[["Algorithm","Algorithm,attr","AnyURI",false]],"Signature":[["XMLName","http://www.w3.org/2000/09/xmldsig# Signature","string",false],["Content","","SignatureType",false]],"SignatureType":[["ID","Id,attr,omitempty","ID",false],["SignedInfo","http://www.w3.org/2000/09/xmldsig# SignedInfo","SignedInfoType",false],["SignatureValue","http://www.w3.org/2000/09/xmldsig# SignatureValue","SignatureValueType",false],["KeyInfo","http://www.w3.org/2000/09/xmldsig# KeyInfo","KeyInfoType",false]],"SignatureValueType":[["Value",",chardata","Base64Binary",false],["ID","Id,attr,omitempty","ID",false]],"SignedInfoType":[["ID","Id,attr,omitempty","ID",false],["CanonicalizationMethod","http://www.w3.org/2000/09/xmldsig# CanonicalizationMethod","SignedInfoTypeCanonicalizationMethod",false],["SignatureMethod","http://www.w3.org/2000/09/xmldsig# SignatureMethod","SignedInfoTypeSignatureMethod",false],["Reference","http://www.w3.org/2000/09/xmldsig# Reference","ReferenceType",false]],"SignedInfoTypeCanonicalizationMethod":[["Algorithm","Algorithm,attr","AnyURI",false]],"SignedInfoTypeSignatureMethod":[["Algorithm","Algorithm,attr","AnyURI",false]],"TCAtvEvento":[["Desc","http://www.sped.fazenda.gov.br/nfse desc","TSDesc255",false],["DtIni","http://www.sped.fazenda.gov.br/nfse dtIni","Date",false],["DtFim","http://www.sped.fazenda.gov.br/nfse dtFim","Date",false],["ID","http://www.sped.fazenda.gov.br/nfse id,omitempty","TSIdeEvento",false],["End","http://www.sped.fazenda.gov.br/nfse end,omitempty","TCEnderecoSimples",false]],"TCBeneficioMunicipal":[["TpBM","http://www.sped.fazenda.gov.br/nfse tpBM","TSOpTipoBM",false],["NBM","http://www.sped.fazenda.gov.br/nfse nBM","TSNumBeneficioMunicipal",false],["VRedBCBM","http://www.sped.fazenda.gov.br/nfse vRedBCBM,omitempty","TSDec15V2",false],["PRedBCBM","http://www.sped.fazenda.gov.br/nfse pRedBCBM,omitempty","TSDec3V2",false]],"TCCServ":[["CTribNac","http://www.sped.fazenda.gov.br/nfse cTribNac","TSCodTribNac",false],["CTribMun","http://www.sped.fazenda.gov.br/nfse cTribMun,omitempty","TCCodTribMun",false],["XDescServ","http://www.sped.fazenda.gov.br/nfse xDescServ","TSDesc2000",false],["CNBS","http://www.sped.fazenda.gov.br/nfse cNBS,omitempty","TSCodNBS",false],["CIntContrib","http://www.sped.fazenda.gov.br/nfse cIntContrib,omitempty","TSCodigoInternoContribuinte",false]],"TCComExterior":[["MdPrestacao","http://www.sped.fazenda.gov.br/nfse mdPrestacao","TSModoPrestacao",false],["VincPrest","http://www.sped.fazenda.gov.br/nfse vincPrest","TSVincPrest",false],["TpMoeda","http://www.sped.fazenda.gov.br/nfse tpMoeda","TSCodMoeda",false],["VServMoeda","http://www.sped.fazenda.gov.br/nfse vServMoeda","TSDec15V2",false],["MecAFComexP","http://www.sped.fazenda.gov.br/nfse mecAFComexP","TSMecAFComExPrest",false],["MecAFComexT","http://www.sped.fazenda.gov.br/nfse mecAFComexT","TSMecAFComExToma",false],["MovTempBens","http://www.sped.fazenda.gov.br/nfse movTempBens","TSMovTempBens",false],["NDI","http://www.sped.fazenda.gov.br/nfse nDI,omitempty","TSNumDocImport",false],["NRE","http://www.sped.fazenda.gov.br/nfse nRE,omitempty","TSNumRegExport",false],["Mdic","http://www.sped.fazenda.gov.br/nfse mdic","TSEnvMDIC",false]],"TCDPS":[["Versao","versao,attr","TVerNFSe",false],["InfDPS","http://www.sped.fazenda.gov.br/nfse infDPS","TCInfDPS",false],["Signature","http://www.w3.org/2000/09/xmldsig# Signature,omitempty","SignatureType",false]],"TCDocDedRed":[["ChNFSe","http://www.sped.fazenda.gov.br/nfse chNFSe,omitempty","TSChaveNFSe",false],["ChNFe","http://www.sped.fazenda.gov.br/nfse chNFe,omitempty","TSChaveNFe",false],["NFSeMun","http://www.sped.fazenda.gov.br/nfse NFSeMun,omitempty","TCDocOutNFSe",false],["NFNFS","http://www.sped.fazenda.gov.br/nfse NFNFS,omitempty","TCDocNFNFS",false],["NDocFisc","http://www.sped.fazenda.gov.br/nfse nDocFisc,omitempty","TSDesc255",false],["NDoc","http://www.sped.fazenda.gov.br/nfse nDoc,omitempty","TSDesc255",false],["TpDedRed","http://www.sped.fazenda.gov.br/nfse tpDedRed","TSIdeDedRed",false],["XDescOutDed","http://www.sped.fazenda.gov.br/nfse xDescOutDed,omitempty","TSDescOutDedRed",false],["DtEmiDoc","http://www.sped.fazenda.gov.br/nfse dtEmiDoc","Date",false],["VDedutivelRedutivel","http://www.sped.fazenda.gov.br/nfse vDedutivelRedutivel","TSDec15V2",false],["VDeducaoReducao","http://www.sped.fazenda.gov.br/nfse vDeducaoReducao","TSDec15V2",false],["Fornec","http://www.sped.fazenda.gov.br/nfse fornec,omitempty","TCInfoPessoa",false]],"TCDocNFNFS":[["NNFS","http://www.sped.fazenda.gov.br/nfse nNFS","TSNum7Dig",false],["ModNFS","http://www.sped.fazenda.gov.br/nfse modNFS","TSNum15Dig",false],["SerieNFS","http://www.sped.fazenda.gov.br/nfse serieNFS","TSSerieNFNFS",false]],"TCDocOutNFSe":[["CMunNFSeMun","http://www.sped.fazenda.gov.br/nfse cMunNFSeMun","TSCodMunIBGE",false],["NNFSeMun","http://www.sped.fazenda.gov.br/nfse nNFSeMun","TSNum15Dig",false],["CVerifNFSeMun","http://www.sped.fazenda.gov.br/nfse cVerifNFSeMun","TSCodVerificacao",false]],"TCEmitente":[["CNPJ","http://www.sped.fazenda.gov.br/nfse CNPJ,omitempty","TSCNPJ",false],["CPF","http://www.sped.fazenda.gov.br/nfse CPF,omitempty","TSCPF",false],["IM","http://www.sped.fazenda.gov.br/nfse IM,omitempty","TSInscMun",false],["XNome","http://www.sped.fazenda.gov.br/nfse xNome","TSNomeRazaoSocial",false],["XFant","http://www.sped.fazenda.gov.br/nfse xFant,omitempty","TSNomeFantasia",false],["EnderNac","http://www.sped.fazenda.gov.br/nfse enderNac","TCEnderecoEmitente",false],["Fone","http://www.sped.fazenda.gov.br/nfse fone,omitempty","TSTelefone",false],["Email","http://www.sped.fazenda.gov.br/nfse email,omitempty","TSEmail",false]],"TCEnderContribuinteCNC":[["CEP","http://www.sped.fazenda.gov.br/nfse CEP","TSCEP",false],["XLgr","http://www.sped.fazenda.gov.br/nfse xLgr","TSLogradouro",false],["Nro","http://www.sped.fazenda.gov.br/nfse nro","TSNumeroEndereco",false],["XCpl","http://www.sped.fazenda.gov.br/nfse xCpl,omitempty","TSComplementoEndereco",false],["XBairro","http://www.sped.fazenda.gov.br/nfse xBairro","TSBairro",false]],"TCEnderExt":[["CPais","http://www.sped.fazenda.gov.br/nfse cPais","TSCodPaisISO",false],["CEndPost","http://www.sped.fazenda.gov.br/nfse cEndPost","TSCodigoEndPostal",false],["XCidade","http://www.sped.fazenda.gov.br/nfse xCidade","TSCidade",false],["XEstProvReg","http://www.sped.fazenda.gov.br/nfse xEstProvReg","TSEstadoProvRegiao",false]],"TCEnderExtSimples":[["CEndPost","http://www.sped.fazenda.gov.br/nfse cEndPost","TSCodigoEndPostal",false],["XCidade","http://www.sped.fazenda.gov.br/nfse xCidade","TSCidade",false],["XEstProvReg","http://www.sped.fazenda.gov.br/nfse xEstProvReg","TSEstadoProvRegiao",false]],"TCEnderNac":[["CMun","http://www.sped.fazenda.gov.br/nfse cMun","TSCodMunIBGE",false],["CEP","http://www.sped.fazenda.gov.br/nfse CEP","TSCEP",false]],"TCEnderObraEvento":[["CEndPost","http://www.sped.fazenda.gov.br/nfse cEndPost","TSCodigoEndPostal",false],["XLgr","http://www.sped.fazenda.gov.br/nfse xLgr","TSLogradouro",false],["Nro","http://www.sped.fazenda.gov.br/nfse nro","TSNumeroEndereco",false],["XCpl","http://www.sped.fazenda.gov.br/nfse xCpl,omitempty","TSComplementoEndereco",false],["XBairro","http://www.sped.fazenda.gov.br/nfse xBairro","TSBairro",false],["XCidade","http://www.sped.fazenda.gov.br/nfse xCidade","TSCidade",false],["XEstProvReg","http://www.sped.fazenda.gov.br/nfse xEstProvReg","TSEstadoProvRegiao",false]],"TCEndereco":[["EndNac","http://www.sped.fazenda.gov.br/nfse endNac,omitempty","TCEnderNac",false],["EndExt","http://www.sped.fazenda.gov.br/nfse endExt,omitempty","TCEnderExt",false],["XLgr","http://www.sped.fazenda.gov.br/nfse xLgr","TSLogradouro",false],["Nro","http://www.sped.fazenda.gov.br/nfse nro","TSNumeroEndereco",false],["XCpl","http://www.sped.fazenda.gov.br/nfse xCpl,omitempty","TSComplementoEndereco",false],["XBairro","http://www.sped.fazenda.gov.br/nfse xBairro","TSBairro",false]],"TCEnderecoEmitente":[["XLgr","http://www.sped.fazenda.gov.br/nfse xLgr","TSLogradouro",false],["Nro","http://www.sped.fazenda.gov.br/nfse nro","TSNumeroEndereco",false],["XCpl","http://www.sped.fazenda.gov.br/nfse xCpl,omitempty","TSComplementoEndereco",false],["XBairro","http://www.sped.fazenda.gov.br/nfse xBairro","TSBairro",false],["CMun","http://www.sped.fazenda.gov.br/nfse cMun","TSCodMunIBGE",false],["UF","http://www.sped.fazenda.gov.br/nfse UF","TSUF",false],["CEP","http://www.sped.fazenda.gov.br/nfse CEP","TSCEP",false]],"TCEnderecoSimples":[["CEP","http://www.sped.fazenda.gov.br/nfse CEP,omitempty","TSCEP",false],["EndExt","http://www.sped.fazenda.gov.br/nfse endExt,omitempty","TCEnderExtSimples",false],["XLgr","http://www.sped.fazenda.gov.br/nfse xLgr","TSLogradouro",false],["Nro","http://www.sped.fazenda.gov.br/nfse nro","TSNumeroEndereco",false],["XCpl","http://www.sped.fazenda.gov.br/nfse xCpl,omitempty","TSComplementoEndereco",false],["XBairro","http://www.sped.fazenda.gov.br/nfse xBairro","TSBairro",false]],"TCExigSuspensa":[["TpSusp","http://www.sped.fazenda.gov.br/nfse tpSusp","TSOpExigSuspensa",false],["NProcesso","http://www.sped.fazenda.gov.br/nfse nProcesso","TSNumProcExigSuspensa",false]],"TCExploracaoRodoviaria":[["CategVeic","http://www.sped.fazenda.gov.br/nfse categVeic","TSCategVeic",false],["NEixos","http://www.sped.fazenda.gov.br/nfse nEixos","TSNumEixos",false],["Rodagem","http://www.sped.fazenda.gov.br/nfse rodagem","TSRodagem",false],["Sentido","http://www.sped.fazenda.gov.br/nfse sentido","TSSentido",false],["Placa","http://www.sped.fazenda.gov.br/nfse placa","TSPlaca",false],["CodAcessoPed","http://www.sped.fazenda.gov.br/nfse codAcessoPed","TSCodAcessoPed",false],["CodContrato","http://www.sped.fazenda.gov.br/nfse codContrato","TSCodContrato",false]],"TCInfCNC":[["ID","Id,attr","TSIDCNC",false],["CMun","http://www.sped.fazenda.gov.br/nfse cMun","TSCodMunIBGE",false],["CNPJMun","http://www.sped.fazenda.gov.br/nfse cnpjMun","TSCNPJ",false],["CPFAgTrib","http://www.sped.fazenda.gov.br/nfse CPFAgTrib","TSCPF",false],["TpAmb","http://www.sped.fazenda.gov.br/nfse tpAmb","TSTipoAmbiente",false],["VerAplic","http://www.sped.fazenda.gov.br/nfse verAplic","TSVerAplic",false],["InfContrib","http://www.sped.fazenda.gov.br/nfse infContrib","TCInfoContribuinteCNC",false]],"TCInfDPS":[["ID","Id,attr","TSIDDPS",false],["TpAmb","http://www.sped.fazenda.gov.br/nfse tpAmb","TSTipoAmbiente",false],["DhEmi","http://www.sped.fazenda.gov.br/nfse dhEmi","TSDateTimeUTC",false],["VerAplic","http://www.sped.fazenda.gov.br/nfse verAplic","TSVerAplic",false],["Serie","http://www.sped.fazenda.gov.br/nfse serie","TSSerieDPS",false],["NDPS","http://www.sped.fazenda.gov.br/nfse nDPS","TSNumDPS",false],["DCompet","http://www.sped.fazenda.gov.br/nfse dCompet","TSData",false],["TpEmit","http://www.sped.fazenda.gov.br/nfse tpEmit","TSEmitenteDPS",false],["CLocEmi","http://www.sped.fazenda.gov.br/nfse cLocEmi","TSCodMunIBGE",false],["Subst","http://www.sped.fazenda.gov.br/nfse subst,omitempty","TCSubstituicao",false],["Prest","http://www.sped.fazenda.gov.br/nfse prest","TCInfoPrestador",false],["Toma","http://www.sped.fazenda.gov.br/nfse toma,omitempty","TCInfoPessoa",false],["Interm","http://www.sped.fazenda.gov.br/nfse interm,omitempty","TCInfoPessoa",false],["Serv","http://www.sped.fazenda.gov.br/nfse serv","TCServ",false],["Valores","http://www.sped.fazenda.gov.br/nfse valores","TCInfoValores",false]],"TCInfNFSe":[["ID","Id,attr","TSIDNFSe",false],["XLocEmi","http://www.sped.fazenda.gov.br/nfse xLocEmi","TSDesc150",false],["XLocPrestacao","http://www.sped.fazenda.gov.br/nfse xLocPrestacao","TSDesc150",false],["NNFSe","http://www.sped.fazenda.gov.br/nfse nNFSe","TSNNFSe",false],["CLocIncid","http://www.sped.fazenda.gov.br/nfse cLocIncid,omitempty","TSCodMunIBGE",false],["XLocIncid","http://www.sped.fazenda.gov.br/nfse xLocIncid,omitempty","TSDesc150",false],["XTribNac","http://www.sped.fazenda.gov.br/nfse xTribNac","TSDesc600",false],["XTribMun","http://www.sped.fazenda.gov.br/nfse xTribMun,omitempty","TSDesc600",false],["XNBS","http://www.sped.fazenda.gov.br/nfse xNBS,omitempty","TSDesc600",false],["VerAplic","http://www.sped.fazenda.gov.br/nfse verAplic","TSVerAplic",false],["AmbGer","http://www.sped.fazenda.gov.br/nfse ambGer","TSAmbGeradorNFSe",false],["TpEmis","http://www.sped.fazenda.gov.br/nfse tpEmis","TSTipoEmissao",false],["ProcEmi","http://www.sped.fazenda.gov.br/nfse procEmi,omitempty","TSProcEmissao",false],["CStat","http://www.sped.fazenda.gov.br/nfse cStat","TStat",false],["DhProc","http://www.sped.fazenda.gov.br/nfse dhProc","TSDateTimeUTC",false],["NDFSe","http://www.sped.fazenda.gov.br/nfse nDFSe","TSNDFSe",false],["Emit","http://www.sped.fazenda.gov.br/nfse emit","TCEmitente",false],["Valores","http://www.sped.fazenda.gov.br/nfse valores","TCValoresNFSe",false],["DPS","http://www.sped.fazenda.gov.br/nfse DPS","TCDPS",false]],"TCInfoCompl":[["IDDocTec","http://www.sped.fazenda.gov.br/nfse idDocTec,omitempty","TSDRT",false],["DocRef","http://www.sped.fazenda.gov.br/nfse docRef,omitempty","TSDesc255",false],["XInfComp","http://www.sped.fazenda.gov.br/nfse xInfComp,omitempty","TSDescInfCompl",false]],"TCInfoContribuinteCNC":[["CNPJ","http://www.sped.fazenda.gov.br/nfse CNPJ,omitempty","TSCNPJ",false],["CPF","http://www.sped.fazenda.gov.br/nfse CPF,omitempty","TSCPF",false],["IM","http://www.sped.fazenda.gov.br/nfse IM","TSInscMun",false],["DIM","http://www.sped.fazenda.gov.br/nfse dIM","TSDataCNC",false],["XFantasia","http://www.sped.fazenda.gov.br/nfse xFantasia,omitempty","TSNomeFantasia",false],["Ender","http://www.sped.fazenda.gov.br/nfse ender,omitempty","TCEnderContribuinteCNC",false],["Fone","http://www.sped.fazenda.gov.br/nfse fone,omitempty","TSTelefone",false],["Email","http://www.sped.fazenda.gov.br/nfse email,omitempty","TSEmail",false],["DAutEmiss","http://www.sped.fazenda.gov.br/nfse dAutEmiss","TSDataCNC",false],["CStatEmiss","http://www.sped.fazenda.gov.br/nfse cStatEmiss","TSSituacaoEmissaoNFSe",false],["CSitCNC","http://www.sped.fazenda.gov.br/nfse cSitCNC","TSSituacaoCadastroContribuinteCNC",false],["XSitCadMun","http://www.sped.fazenda.gov.br/nfse xSitCadMun,omitempty","TSSituacaoCadastroContribuinte",false],["XMotivoSitCadMun","http://www.sped.fazenda.gov.br/nfse xMotivoSitCadMun,omitempty","TSMotivoSituacaoCadastroContribuinte",false]],"TCInfoDedRed":[["PDR","http://www.sped.fazenda.gov.br/nfse pDR,omitempty","TSDec3V2",false],["VDR","http://www.sped.fazenda.gov.br/nfse vDR,omitempty","TSDec15V2",false],["Documentos","http://www.sped.fazenda.gov.br/nfse documentos,omitempty","TCListaDocDedRed",false]],"TCInfoObra":[["CObra","http://www.sped.fazenda.gov.br/nfse cObra,omitempty","TSCodObra",false],["InscImobFisc","http://www.sped.fazenda.gov.br/nfse inscImobFisc,omitempty","TSInscImobFisc",false],["End","http://www.sped.fazenda.gov.br/nfse end,omitempty","TCEnderecoSimples",false]],"TCInfoPessoa":[["CNPJ","http://www.sped.fazenda.gov.br/nfse CNPJ,omitempty","TSCNPJ",false],["CPF","http://www.sped.fazenda.gov.br/nfse CPF,omitempty","TSCPF",false],["NIF","http://www.sped.fazenda.gov.br/nfse NIF,omitempty","TSNIF",false],["CNaoNIF","http://www.sped.fazenda.gov.br/nfse cNaoNIF,omitempty","TSCodNaoNIF",false],["CAEPF","http://www.sped.fazenda.gov.br/nfse CAEPF,omitempty","TSCAEPF",false],["IM","http://www.sped.fazenda.gov.br/nfse IM,omitempty","TSInscMun",false],["XNome","http://www.sped.fazenda.gov.br/nfse xNome","TSNomeRazaoSocial",false],["End","http://www.sped.fazenda.gov.br/nfse end,omitempty","TCEndereco",false],["Fone","http://www.sped.fazenda.gov.br/nfse fone,omitempty","TSTelefone",false],["Email","http://www.sped.fazenda.gov.br/nfse email,omitempty","TSEmail",false]],"TCInfoPrestador":[["CNPJ","http://www.sped.fazenda.gov.br/nfse CNPJ,omitempty","TSCNPJ",false],["CPF","http://www.sped.fazenda.gov.br/nfse CPF,omitempty","TSCPF",false],["NIF","http://www.sped.fazenda.gov.br/nfse NIF,omitempty","TSNIF",false],["CNaoNIF","http://www.sped.fazenda.gov.br/nfse cNaoNIF,omitempty","TSCodNaoNIF",false],["CAEPF","http://www.sped.fazenda.gov.br/nfse CAEPF,omitempty","TSCAEPF",false],["IM","http://www.sped.fazenda.gov.br/nfse IM,omitempty","TSInscMun",false],["XNome","http://www.sped.fazenda.gov.br/nfse xNome,omitempty","TSNomeRazaoSocial",false],["End","http://www.sped.fazenda.gov.br/nfse end,omitempty","TCEndereco",false],["Fone","http://www.sped.fazenda.gov.br/nfse fone,omitempty","TSTelefone",false],["Email","http://www.sped.fazenda.gov.br/nfse email,omitempty","TSEmail",false],["RegTrib","http://www.sped.fazenda.gov.br/nfse regTrib","TCRegTrib",false]],"TCInfoTributacao":[["TribMun","http://www.sped.fazenda.gov.br/nfse tribMun","TCTribMunicipal",false],["TribFed","http://www.sped.fazenda.gov.br/nfse tribFed,omitempty","TCTribFederal",false],["TotTrib","http://www.sped.fazenda.gov.br/nfse totTrib","TCTribTotal",false]],"TCInfoValores":[["VServPrest","http://www.sped.fazenda.gov.br/nfse vServPrest","TCVServPrest",false],["VDescCondIncond","http://www.sped.fazenda.gov.br/nfse vDescCondIncond,omitempty","TCVDescCondIncond",false],["VDedRed","http://www.sped.fazenda.gov.br/nfse vDedRed,omitempty","TCInfoDedRed",false],["Trib","http://www.sped.fazenda.gov.br/nfse trib","TCInfoTributacao",false]],"TCListaDocDedRed":[["DocDedRed","http://www.sped.fazenda.gov.br/nfse docDedRed,omitempty","TCDocDedRed",true]],"TCLocPrest":[["CLocPrestacao","http://www.sped.fazenda.gov.br/nfse cLocPrestacao,omitempty","TSCodMunIBGE",false],["CPaisPrestacao","http://www.sped.fazenda.gov.br/nfse cPaisPrestacao,omitempty","TSCodPaisISO",false]],"TCLocacaoSublocacao":[["Categ","http://www.sped.fazenda.gov.br/nfse categ","TSCategoriaServico",false],["Objeto","http://www.sped.fazenda.gov.br/nfse objeto","TCObjetoLocacao",false],["Extensao","http://www.sped.fazenda.gov.br/nfse extensao","TSExtensaoTotal",false],["NPostes","http://www.sped.fazenda.gov.br/nfse nPostes","TSNumeroPostes",false]],"TCNC":[["Versao","versao,attr","TVerNFSe",false],["InfCNC","http://www.sped.fazenda.gov.br/nfse infCNC","TCInfCNC",false]],"TCNFSe":[["Versao","versao,attr","TVerNFSe",false],["InfNFSe","http://www.sped.fazenda.gov.br/nfse infNFSe","TCInfNFSe",false],["Signature","http://www.w3.org/2000/09/xmldsig# Signature","SignatureType",false]],"TCRegTrib":[["OpSimpNac","http://www.sped.fazenda.gov.br/nfse opSimpNac","TSOpSimpNac",false],["RegApTribSN","http://www.sped.fazenda.gov.br/nfse regApTribSN,omitempty","TSRegimeApuracaoSimpNac",false],["RegEspTrib","http://www.sped.fazenda.gov.br/nfse regEspTrib","TSRegEspTrib",false]],"TCServ":[["LocPrest","http://www.sped.fazenda.gov.br/nfse locPrest","TCLocPrest",false],["CServ","http://www.sped.fazenda.gov.br/nfse cServ","TCCServ",false],["ComExt","http://www.sped.fazenda.gov.br/nfse comExt,omitempty","TCComExterior",false],["Lsadppu","http://www.sped.fazenda.gov.br/nfse lsadppu,omitempty","TCLocacaoSublocacao",false],["Obra","http://www.sped.fazenda.gov.br/nfse obra,omitempty","TCInfoObra",false],["AtvEvento","http://www.sped.fazenda.gov.br/nfse atvEvento,omitempty","TCAtvEvento",false],["ExplRod","http://www.sped.fazenda.gov.br/nfse explRod,omitempty","TCExploracaoRodoviaria",false],["InfoCompl","http://www.sped.fazenda.gov.br/nfse infoCompl,omitempty","TCInfoCompl",false]],"TCSubstituicao":[["ChSubstda","http://www.sped.fazenda.gov.br/nfse chSubstda","TSChaveNFSe",false],["CMotivo","http://www.sped.fazenda.gov.br/nfse cMotivo","TSCodJustSubst",false],["XMotivo","http://www.sped.fazenda.gov.br/nfse xMotivo,omitempty","TSMotivo",false]],"TCTribFederal":[["Piscofins","http://www.sped.fazenda.gov.br/nfse piscofins,omitempty","TCTribOutrosPISCOFINS",false],["VRetCP","http://www.sped.fazenda.gov.br/nfse vRetCP,omitempty","TSDec15V2",false],["VRetIRRF","http://www.sped.fazenda.gov.br/nfse vRetIRRF,omitempty","TSDec15V2",false],["VRetCSLL","http://www.sped.fazenda.gov.br/nfse vRetCSLL,omitempty","TSDec15V2",false]],"TCTribMunicipal":[["TribISSQN","http://www.sped.fazenda.gov.br/nfse tribISSQN","TSTribISSQN",false],["CPaisResult","http://www.sped.fazenda.gov.br/nfse cPaisResult,omitempty","TSCodPaisISO",false],["BM","http://www.sped.fazenda.gov.br/nfse BM,omitempty","TCBeneficioMunicipal",false],["ExigSusp","http://www.sped.fazenda.gov.br/nfse exigSusp,omitempty","TCExigSuspensa",false],["TpImunidade","http://www.sped.fazenda.gov.br/nfse tpImunidade,omitempty","TSTipoImunidadeISSQN",false],["PAliq","http://www.sped.fazenda.gov.br/nfse pAliq,omitempty","TSDec1V2",false],["TpRetISSQN","http://www.sped.fazenda.gov.br/nfse tpRetISSQN","TSTipoRetISSQN",false]],"TCTribOutrosPISCOFINS":[["CST","http://www.sped.fazenda.gov.br/nfse CST","TSTipoCST",false],["VBCPISCOFINS","http://www.sped.fazenda.gov.br/nfse vBCPisCofins,omitempty","TSDec15V2",false],["PAliqPIS","http://www.sped.fazenda.gov.br/nfse pAliqPis,omitempty","TSDec2V2",false],["PAliqCOFINS","http://www.sped.fazenda.gov.br/nfse pAliqCofins,omitempty","TSDec2V2",false],["VPIS","http://www.sped.fazenda.gov.br/nfse vPis,omitempty","TSDec15V2",false],["VCOFINS","http://www.sped.fazenda.gov.br/nfse vCofins,omitempty","TSDec15V2",false],["TpRetPISCOFINS","http://www.sped.fazenda.gov.br/nfse tpRetPisCofins,omitempty","TSTipoRetPISCOFINS",false]],"TCTribTotal":[["VTotTrib","http://www.sped.fazenda.gov.br/nfse vTotTrib,omitempty","TCTribTotalMonet",false],["PTotTrib","http://www.sped.fazenda.gov.br/nfse pTotTrib,omitempty","TCTribTotalPercent",false],["IndTotTrib","http://www.sped.fazenda.gov.br/nfse indTotTrib,omitempty","TSTipoIndTotTrib",false],["PTotTribSN","http://www.sped.fazenda.gov.br/nfse pTotTribSN,omitempty","TSDec2V2",false]],"TCTribTotalMonet":[["VTotTribFed","http://www.sped.fazenda.gov.br/nfse vTotTribFed","TSDec15V2",false],["VTotTribEst","http://www.sped.fazenda.gov.br/nfse vTotTribEst","TSDec15V2",false],["VTotTribMun","http://www.sped.fazenda.gov.br/nfse vTotTribMun","TSDec15V2",false]],"TCTribTotalPercent":[["PTotTribFed","http://www.sped.fazenda.gov.br/nfse pTotTribFed","TSDec3V2",false],["PTotTribEst","http://www.sped.fazenda.gov.br/nfse pTotTribEst","TSDec3V2",false],["PTotTribMun","http://www.sped.fazenda.gov.br/nfse pTotTribMun","TSDec3V2",false]],"TCVDescCondIncond":[["VDescIncond","http://www.sped.fazenda.gov.br/nfse vDescIncond,omitempty","TSDec15V2",false],["VDescCond","http://www.sped.fazenda.gov.br/nfse vDescCond,omitempty","TSDec15V2",false]],"TCVServPrest":[["VReceb","http://www.sped.fazenda.gov.br/nfse vReceb,omitempty","TSDec15V2",false],["VServ","http://www.sped.fazenda.gov.br/nfse vServ","TSDec15V2",false]],"TCValoresNFSe":[["VCalcDR","http://www.sped.fazenda.gov.br/nfse vCalcDR,omitempty","TSDec15V2",false],["TpBM","http://www.sped.fazenda.gov.br/nfse tpBM,omitempty","TSDesc40",false],["VCalcBM","http://www.sped.fazenda.gov.br/nfse vCalcBM,omitempty","TSDec15V2",false],["VBC","http://www.sped.fazenda.gov.br/nfse vBC,omitempty","TSDec15V2",false],["PAliqAplic","http://www.sped.fazenda.gov.br/nfse pAliqAplic,omitempty","TSDec1V2",false],["VISSQN","http://www.sped.fazenda.gov.br/nfse vISSQN,omitempty","TSDec15V2",false],["VTotalRet","http://www.sped.fazenda.gov.br/nfse vTotalRet,omitempty","TSDec15V2",false],["VLiq","http://www.sped.fazenda.gov.br/nfse vLiq","TSDec15V2",false],["XOutInf","http://www.sped.fazenda.gov.br/nfse xOutInf,omitempty","TSDesc2000",false]],"TransformType":[["Algorithm","Algorithm,attr","TTransformURI",false],["XPath","http://www.w3.org/2000/09/xmldsig# XPath,omitempty","String",true]],"TransformsType":[["Transform","http://www.w3.org/2000/09/xmldsig# Transform,omitempty","TransformType",true]],"X509DataType":[["X509Certificate","http://www.w3.org/2000/09/xmldsig# X509Certificate","Base64Binary",false]]}"##;

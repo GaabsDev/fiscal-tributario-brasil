@@ -5,5 +5,11 @@ edition = "2021"
 license = "MIT"
 description = "SDK fiscal brasileiro gerado de fontes oficiais auditadas"
 
+[dependencies]
+roxmltree = "0.21"
+num-bigint = "0.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
 [lib]
 path = "src/lib.rs"

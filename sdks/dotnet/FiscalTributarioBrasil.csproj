@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><TargetFramework>net8.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><GenerateDocumentationFile>true</GenerateDocumentationFile></PropertyGroup>
-  <ItemGroup><Compile Remove="examples/**/*.cs" /></ItemGroup>
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><GenerateDocumentationFile>true</GenerateDocumentationFile><PackageLicenseExpression>MIT</PackageLicenseExpression></PropertyGroup>
+  <ItemGroup><Compile Remove="examples/**/*.cs" /><EmbeddedResource Include="src/fiscal-rules.json" LogicalName="FiscalTributarioBrasil.FiscalRules" Condition="Exists('src/fiscal-rules.json')" /><None Update="fiscal-coverage.zip" Pack="true" PackagePath="contentFiles/any/any/" /></ItemGroup>
 </Project>

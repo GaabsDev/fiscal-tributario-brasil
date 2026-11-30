@@ -4,10 +4,12 @@ SDKs em Go, TypeScript, .NET, Python e Rust para documentos fiscais eletrônicos
 
 ## Instalação
 
+[Go (pkg.go.dev)](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil)
+
 Requer Go 1.22 ou superior. Para validar XML, instale também o executável `xmllint` do pacote libxml2.
 
 ```sh
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0
 ```
 
 O nome do projeto é **Fiscal Tributário Brasil**. O caminho usado nos imports é `github.com/GaabsDev/fiscal-tributario-brasil`.
@@ -18,10 +20,10 @@ Use os comandos abaixo após a versão aparecer no registry de cada linguagem. C
 
 | SDK | Instalação pelo registry |
 | --- | --- |
-| TypeScript | `npm install @gaabsdev/fiscal-tributario-brasil` |
-| .NET | `dotnet add package FiscalTributarioBrasil` |
-| Python | `python -m pip install fiscal-tributario-brasil` |
-| Rust | `cargo add fiscal-tributario-brasil` |
+| [TypeScript (npm)](https://www.npmjs.com/package/@gaabsdev/fiscal-tributario-brasil) | `npm install @gaabsdev/fiscal-tributario-brasil@0.4.0` |
+| [.NET (NuGet)](https://www.nuget.org/packages/FiscalTributarioBrasil) | `dotnet add package FiscalTributarioBrasil --version 0.4.0` |
+| [Python (PyPI)](https://pypi.org/project/fiscal-tributario-brasil/) | `python -m pip install fiscal-tributario-brasil==0.4.0` |
+| [Rust (crates.io)](https://crates.io/crates/fiscal-tributario-brasil) | `cargo add fiscal-tributario-brasil@0.4.0` |
 
 ## Documentos e serviços suportados
 
@@ -125,7 +127,7 @@ A DeRE de produção e a prévia técnica são perfis separados. Uma prévia té
 - [Perguntas frequentes](docs/FAQ.md).
 - [Política de versionamento](docs/VERSIONAMENTO.md).
 - [Notas de versão](RELEASE_NOTES.md) e [changelog](CHANGELOG.md).
-- [Documentação Go](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1).
+- [Documentação Go](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0).
 
 ## Verificar o SDK
 

@@ -1,0 +1,479 @@
+[
+  {
+    "name": "nfce",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>65</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><imposto><ICMS><ICMSPrevistoPagtoAntecip/></ICMS></imposto><prod><tpCredPresIBSZFM>1</tpCredPresIBSZFM></prod></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.det[0].prod.tpCredPresIBSZFM",
+        "code": "1165",
+        "message": "Rejeição 1165: Não é permitido informar a classificação para subapuração do IBS na ZFM na NFC-e (modelo 65)",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "I05k-10",
+        "specification_reference": "Regra I05k-10"
+      },
+      {
+        "path": "infNFe.emit.IE",
+        "code": "156",
+        "message": "Rejeição 156: NFC-e não pode ser emitida por contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-42",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-42"
+      },
+      {
+        "path": "infNFe.det[0].imposto.ICMS.ICMSPrevistoPagtoAntecip",
+        "code": "1280",
+        "message": "Rejeição 1280: Grupo do ICMS Previsto informado indevidamente na NFC-e",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "NB01-10",
+        "specification_reference": "NT 2026.008 v1.01 - Regra NB01-10"
+      }
+    ]
+  },
+  {
+    "name": "tributo-sem-total",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><imposto><IBSCBS><cClassTrib>410013</cClassTrib><gTribSN><gIBSSN><vIBSSN>1.10</vIBSSN></gIBSSN><gCBSSN><vCBSSN>2.20</vCBSSN></gCBSSN></gTribSN></IBSCBS></imposto></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.det[0].prod.comb",
+        "code": "1106",
+        "message": "Rejeição 1106: Não informado grupo de combustível para cClassTrib de Combustível (410013)",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "LA01-30",
+        "specification_reference": "Regra LA01-30"
+      },
+      {
+        "path": "infNFe.total.IBSCBSTot.gTribSN",
+        "code": "1275",
+        "message": "Rejeição 1275: Grupo de totais do IBS e da CBS para o Simples Nacional não informado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W59h-10",
+        "specification_reference": "NT 2026.005 v1.00 - Regra W59h-10"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      }
+    ]
+  },
+  {
+    "name": "total-sem-tributo",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><total><IBSCBSTot><gTribSN><vIBSSN>0.00</vIBSSN><vCBSSN>0.00</vCBSSN></gTribSN></IBSCBSTot></total></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.total.IBSCBSTot.gTribSN",
+        "code": "1276",
+        "message": "Rejeição 1276: Grupo de totais do IBS e da CBS para o Simples Nacional informado indevidamente",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W59h-20",
+        "specification_reference": "NT 2026.005 v1.00 - Regra W59h-20"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      }
+    ]
+  },
+  {
+    "name": "total-divergente",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><imposto><IBSCBS><cClassTrib>410013</cClassTrib><gTribSN><gIBSSN><vIBSSN>1.10</vIBSSN></gIBSSN><gCBSSN><vCBSSN>2.20</vCBSSN></gCBSSN></gTribSN></IBSCBS></imposto></det><total><IBSCBSTot><gTribSN><vIBSSN>1.11</vIBSSN><vCBSSN>2.21</vCBSSN></gTribSN></IBSCBSTot></total></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.det[0].prod.comb",
+        "code": "1106",
+        "message": "Rejeição 1106: Não informado grupo de combustível para cClassTrib de Combustível (410013)",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "LA01-30",
+        "specification_reference": "Regra LA01-30"
+      },
+      {
+        "path": "infNFe.total.IBSCBSTot.gTribSN.vIBSSN",
+        "code": "1277",
+        "message": "Rejeição 1277: Total do IBS para o Simples Nacional difere da soma dos itens",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W59i-10",
+        "specification_reference": "NT 2026.005 v1.00 - Regra W59i-10"
+      },
+      {
+        "path": "infNFe.total.IBSCBSTot.gTribSN.vCBSSN",
+        "code": "1284",
+        "message": "Rejeição 1284: Total da CBS para o Simples Nacional difere da soma dos itens",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W59j-10",
+        "specification_reference": "NT 2026.005 v1.00 - Regra W59j-10"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      }
+    ]
+  },
+  {
+    "name": "total-exato",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><imposto><IBSCBS><cClassTrib>410013</cClassTrib><gTribSN><gIBSSN><vIBSSN>1.10</vIBSSN></gIBSSN><gCBSSN><vCBSSN>2.20</vCBSSN></gCBSSN></gTribSN></IBSCBS></imposto></det><total><IBSCBSTot><gTribSN><vIBSSN>1.100</vIBSSN><vCBSSN>2.200</vCBSSN></gTribSN></IBSCBSTot></total></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.det[0].prod.comb",
+        "code": "1106",
+        "message": "Rejeição 1106: Não informado grupo de combustível para cClassTrib de Combustível (410013)",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "LA01-30",
+        "specification_reference": "Regra LA01-30"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      }
+    ]
+  },
+  {
+    "name": "devolucao",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>4</finNFe><NFref/><NFref/></ide><det nItem=\"1\"><DFeReferenciado><chaveAcesso>11111111111111111111111111111111111111111111</chaveAcesso><nItem>2</nItem></DFeReferenciado></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.ide.NFref",
+        "code": "255",
+        "message": "Rejeição 255: NF-e possui mais de uma NF referenciada",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "B25-40",
+        "specification_reference": "NT 2025.002 v1.53 - Regra B25-40"
+      },
+      {
+        "path": "infNFe.det.DFeReferenciado",
+        "code": "321",
+        "message": "Rejeição 321: NF-e de devolução deve referenciar o documento no cabeçalho ou no item, nunca em ambos",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "VC02-14",
+        "specification_reference": "NT 2025.002 v1.53 - Regra VC02-14"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      }
+    ]
+  },
+  {
+    "name": "referencias",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><DFeReferenciado><chaveAcesso>11111111111111111111111111111111111111111111</chaveAcesso><nItem>2</nItem></DFeReferenciado></det><det nItem=\"1\"><DFeReferenciado><chaveAcesso>11111111111111111111111111111111111111111111</chaveAcesso><nItem>2</nItem></DFeReferenciado></det><det nItem=\"1\"><DFeReferenciado><chaveAcesso>22222222222222222222222222222222222222222222</chaveAcesso></DFeReferenciado></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.det[1].DFeReferenciado",
+        "code": "1072",
+        "message": "Rejeição 1072: DFe/Item referenciado em duplicidade",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "VC02-20",
+        "specification_reference": "NT 2025.002 v1.53 - Regra VC02-20"
+      },
+      {
+        "path": "infNFe.det[2].DFeReferenciado.chaveAcesso",
+        "code": "1130",
+        "message": "Rejeição 1130: Mais de um documento fiscal referenciado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "VC02-30",
+        "specification_reference": "NT 2025.002 v1.53 - Regra VC02-30"
+      },
+      {
+        "path": "infNFe.det[2].DFeReferenciado.nItem",
+        "code": "1048",
+        "message": "Rejeição 1048: nItem do DFeReferenciado não informado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "VC03-20",
+        "specification_reference": "NT 2025.002 v1.53 - Regra VC03-20"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      },
+      {
+        "path": "infNFe.det[1].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      },
+      {
+        "path": "infNFe.det[2].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      }
+    ]
+  },
+  {
+    "name": "pagamentos",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><gPgtoVinc><gPgto nPag=\"1\" idTransacao=\"id\"><CNPJReceb>12345678901234</CNPJReceb></gPgto><gPgto nPag=\"01\" idTransacao=\"id\"><CNPJReceb>11111111111111</CNPJReceb></gPgto></gPgtoVinc></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.gPgtoVinc.gPgto[0].CNPJReceb",
+        "code": "1274",
+        "message": "Rejeição 1274: CNPJ do recebedor do pagamento inválido",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "YC06-10",
+        "specification_reference": "NT 2026.006 v1.01 - Regra YC06-10"
+      },
+      {
+        "path": "infNFe.gPgtoVinc.gPgto[1].nPag",
+        "code": "215",
+        "message": "Rejeição 215: nPag duplicado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "YC03-10",
+        "specification_reference": "NT 2026.006 v1.01 - Regra YC03-10"
+      },
+      {
+        "path": "infNFe.gPgtoVinc.gPgto[1].idTransacao",
+        "code": "215",
+        "message": "Rejeição 215: idTransacao duplicado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "YC04-20",
+        "specification_reference": "NT 2026.006 v1.01 - Regra YC04-20"
+      },
+      {
+        "path": "infNFe.gPgtoVinc.gPgto[1].CNPJReceb",
+        "code": "1274",
+        "message": "Rejeição 1274: CNPJ do recebedor do pagamento inválido",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "YC06-10",
+        "specification_reference": "NT 2026.006 v1.01 - Regra YC06-10"
+      },
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      }
+    ]
+  },
+  {
+    "name": "exclusivo",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><emit><IEST>1234</IEST></emit><det nItem=\"1\"><imposto><ICMS><ICMSPrevistoPagtoAntecip/></ICMS></imposto></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.emit.IEST",
+        "code": "158",
+        "message": "Rejeição 158: Proibido informar IEST para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C18-50",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C18-50"
+      },
+      {
+        "path": "infNFe.det[0].imposto.ICMS",
+        "code": "161",
+        "message": "Rejeição 161: Proibido informar ICMS para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "N01-10",
+        "specification_reference": "NT 2026.007 v1.11 - Regra N01-10"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      },
+      {
+        "path": "infNFe.det[0].imposto.ICMS.ICMSPrevistoPagtoAntecip",
+        "code": "1280",
+        "message": "Rejeição 1280: Grupo do ICMS Previsto informado indevidamente",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "NB01-20",
+        "specification_reference": "NT 2026.008 v1.01 - Regra NB01-20"
+      }
+    ]
+  },
+  {
+    "name": "liquido-sem-total",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><prod><vProdLiq>100.05</vProdLiq><vUnComLiq>50.01</vUnComLiq><qCom>2</qCom></prod></det></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      },
+      {
+        "path": "infNFe.det[0].prod.vProdLiq",
+        "code": "1279",
+        "message": "Rejeição 1279: Valor Líquido do Produto difere do calculado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "I11c-20",
+        "specification_reference": "NT 2026.008 v1.01 - Regra I11c-20"
+      },
+      {
+        "path": "infNFe.total.vProdLiqTot",
+        "code": "1282",
+        "message": "Rejeição 1282: Total Líquido não informado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W01a-10",
+        "specification_reference": "NT 2026.008 v1.01 - Regra W01a-10"
+      }
+    ]
+  },
+  {
+    "name": "liquido-divergente",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><prod><vProdLiq>100.05</vProdLiq><vUnComLiq>50.01</vUnComLiq><qCom>2</qCom></prod></det><total><vProdLiqTot>100.04</vProdLiqTot></total></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      },
+      {
+        "path": "infNFe.det[0].prod.vProdLiq",
+        "code": "1279",
+        "message": "Rejeição 1279: Valor Líquido do Produto difere do calculado",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "I11c-20",
+        "specification_reference": "NT 2026.008 v1.01 - Regra I11c-20"
+      },
+      {
+        "path": "infNFe.total.vProdLiqTot",
+        "code": "1283",
+        "message": "Rejeição 1283: Total Líquido difere do somatório dos itens",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "W01a-20",
+        "specification_reference": "NT 2026.008 v1.01 - Regra W01a-20"
+      }
+    ]
+  },
+  {
+    "name": "liquido-tolerancia",
+    "xml": "<NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><ide><mod>55</mod><finNFe>1</finNFe></ide><det nItem=\"1\"><prod><vProdLiq>100.03</vProdLiq><vUnComLiq>50.01</vUnComLiq><qCom>2</qCom></prod></det><total><vProdLiqTot>100.03</vProdLiqTot></total></infNFe></NFe>",
+    "expected": [
+      {
+        "path": "infNFe.emit.CNPJ",
+        "code": "157",
+        "message": "Rejeição 157: Obrigatório informar CNPJ para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "C17-43",
+        "specification_reference": "NT 2026.007 v1.11 - Regra C17-43"
+      },
+      {
+        "path": "infNFe.det[0].imposto.IBSCBS",
+        "code": "162",
+        "message": "Rejeição 162: Grupo IBS/CBS obrigatório para contribuinte exclusivo do IBS/CBS",
+        "severity": "error",
+        "source": "business_rule",
+        "rule_id": "UB12-11",
+        "specification_reference": "NT 2026.007 v1.11 - Regra UB12-11"
+      }
+    ]
+  }
+]

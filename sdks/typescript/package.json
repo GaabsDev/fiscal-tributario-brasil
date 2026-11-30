@@ -4,6 +4,7 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "scripts": {"build": "tsc -p tsconfig.json", "test": "npm run build"},
-  "devDependencies": {"typescript": "^5.7.0"}
+  "scripts": {"build": "tsc -p tsconfig.json && node -e \"const fs = require('node:fs'); if (fs.existsSync('src/fiscal-rules.json')) fs.copyFileSync('src/fiscal-rules.json', 'dist/fiscal-rules.json');\"", "test": "npm run build"},
+  "dependencies": {"@xmldom/xmldom": "^0.9.10"},
+  "devDependencies": {"typescript": "^5.7.0", "@types/node": "^24.0.0"}
 }

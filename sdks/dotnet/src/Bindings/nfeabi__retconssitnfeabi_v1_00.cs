@@ -1,0 +1,445 @@
+#nullable enable
+namespace FiscalTributarioBrasil.Bindings.Schema_nfeabi__retconssitnfeabi_v1_00;
+public sealed record RawElement(string XmlName, System.Xml.XmlAttribute[] Attrs, string InnerXML);
+public readonly record struct TAmb(string Value);
+public readonly record struct TCOrgaoIBGE(string Value);
+public readonly record struct TChDFe(string Value);
+public readonly record struct TChNFeABI(string Value);
+public readonly record struct TCNPJ(string Value);
+public readonly record struct TCNPJOpc(string Value);
+public readonly record struct TCNPJVar(string Value);
+public readonly record struct TCodMunIBGE(string Value);
+public readonly record struct TCodUFIBGE(string Value);
+public readonly record struct TCodUFIBGEEX(string Value);
+public sealed class TConsSitNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required TVerConsSitNFeABI Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xServ")]
+    public required TServ XServ { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi chNFeABI")]
+    public required TChNFeABI ChNFeABI { get; init; }
+}
+public readonly record struct TCPF(string Value);
+public readonly record struct TCPFVar(string Value);
+public readonly record struct TData(string Value);
+public readonly record struct TDate(string Value);
+public readonly record struct TDateTimeUTC(string Value);
+public readonly record struct TDec0302(string Value);
+public readonly record struct TDec0302Opc(string Value);
+public readonly record struct TDec03020303(string Value);
+public readonly record struct TDec030204(string Value);
+public readonly record struct TDec0302a04(string Value);
+public readonly record struct TDec0302a04Max100(string Value);
+public readonly record struct TDec0302a04Opc(string Value);
+public readonly record struct TDec0303(string Value);
+public readonly record struct TDec0303Opc(string Value);
+public readonly record struct TDec0304(string Value);
+public readonly record struct TDec04020408(string Value);
+public readonly record struct TDec0503(string Value);
+public readonly record struct TDec0702(string Value);
+public readonly record struct TDec0803(string Value);
+public readonly record struct TDec0803Opc(string Value);
+public readonly record struct TDec0804(string Value);
+public readonly record struct TDec0804Opc(string Value);
+public readonly record struct TDec0906(string Value);
+public readonly record struct TDec0906Opc(string Value);
+public readonly record struct TDec0908(string Value);
+public readonly record struct TDec0908Opc(string Value);
+public readonly record struct TDec11001104(string Value);
+public readonly record struct TDec1104(string Value);
+public readonly record struct TDec1104Opc(string Value);
+public readonly record struct TDec1203(string Value);
+public readonly record struct TDec1203Opc(string Value);
+public readonly record struct TDec1204(string Value);
+public readonly record struct TDec1204Opc(string Value);
+public readonly record struct TDec1302(string Value);
+public readonly record struct TDec1302Opc(string Value);
+public readonly record struct TDec13021304(string Value);
+public readonly record struct TDec13021306(string Value);
+public readonly record struct TDec13021308(string Value);
+public readonly record struct TEmail(string Value);
+public sealed class TEndereco {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xLgr")]
+    public required string XLgr { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi nro")]
+    public required string Nro { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xCpl,omitempty")]
+    public string? XCpl { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xBairro,omitempty")]
+    public string? XBairro { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cMun")]
+    public required string CMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xMun")]
+    public required string XMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi UF")]
+    public required string UF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CEP,omitempty")]
+    public string? CEP { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cPais,omitempty")]
+    public string? CPais { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xPais,omitempty")]
+    public string? XPais { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi fone,omitempty")]
+    public string? Fone { get; init; }
+}
+public sealed class TGCBS {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pCBS")]
+    public required TDec0304 PCBS { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gRed")]
+    public required TGRed GRed { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vCBS")]
+    public required TDec1302 VCBS { get; init; }
+}
+public sealed class TGCBSTransic {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pCBS")]
+    public required TDec0304 PCBS { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vCBS")]
+    public required TDec1302 VCBS { get; init; }
+}
+public sealed class TGCompraGov {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpEnteGov")]
+    public required string TpEnteGov { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pRedutor")]
+    public required TDec030204 PRedutor { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpOperGov")]
+    public required string TpOperGov { get; init; }
+}
+public sealed class TGEstornoCred {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vIBSEstCred")]
+    public required TDec1302 VIBSEstCred { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vCBSEstCred")]
+    public required TDec1302 VCBSEstCred { get; init; }
+}
+public sealed class TGExigSusp {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpSusp")]
+    public required string TpSusp { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi nProcesso")]
+    public required string NProcesso { get; init; }
+}
+public sealed class TGIBSCBS {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gInfPagAntecip,omitempty")]
+    public TGInfPagAntecip? GInfPagAntecip { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vOperacIndiv,omitempty")]
+    public TDec1302? VOperacIndiv { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vTornaIndiv,omitempty")]
+    public TDec1302? VTornaIndiv { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vRedAjusteIndiv,omitempty")]
+    public TDec1302? VRedAjusteIndiv { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vRedSocialIndiv,omitempty")]
+    public TDec1302? VRedSocialIndiv { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vBC")]
+    public required TDec1302 VBC { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSUF")]
+    public required TGIBSUF GIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSMun")]
+    public required TGIBSMun GIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gCBS")]
+    public required TGCBS GCBS { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gTribCompraGov,omitempty")]
+    public TGTribCompraGov? GTribCompraGov { get; init; }
+}
+public sealed class TGIBSCBSTransic {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CNPJIncImob")]
+    public required TCNPJ CNPJIncImob { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi dtRecUni,omitempty")]
+    public TDate? DtRecUni { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vRecRecebRET")]
+    public required TDec1302 VRecRecebRET { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vRecFinRET")]
+    public required TDec1302 VRecFinRET { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vRecTotal")]
+    public required TDec1302 VRecTotal { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vBC")]
+    public required TDec1302 VBC { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSUF")]
+    public required TGIBSUFTransic GIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSMun")]
+    public required TGIBSMunTransic GIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gCBS")]
+    public required TGCBSTransic GCBS { get; init; }
+}
+public sealed class TGIBSMun {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pIBSMun")]
+    public required TDec0304 PIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gRed")]
+    public required TGRed GRed { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vIBSMun")]
+    public required TDec1302 VIBSMun { get; init; }
+}
+public sealed class TGIBSMunTransic {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pIBSMun")]
+    public required TDec0304 PIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vIBSMun")]
+    public required TDec1302 VIBSMun { get; init; }
+}
+public sealed class TGIBSUF {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pIBSUF")]
+    public required TDec0304 PIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gRed")]
+    public required TGRed GRed { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vIBSUF")]
+    public required TDec1302 VIBSUF { get; init; }
+}
+public sealed class TGIBSUFTransic {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pIBSUF")]
+    public required TDec0304 PIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vIBSUF")]
+    public required TDec1302 VIBSUF { get; init; }
+}
+public sealed class TGInfPagAntecip {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vPagAntecip")]
+    public required TDec1302 VPagAntecip { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi dtPagAntecip")]
+    public required TDate DtPagAntecip { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi indCNPJempImob")]
+    public required string IndCNPJempImob { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CNPJempImob,omitempty")]
+    public TCNPJ? CNPJempImob { get; init; }
+}
+public sealed class TGIntermedCorret {
+    [FiscalTributarioBrasil.XmlField("nCorretagem,attr")]
+    public required string NCorretagem { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CNPJ,omitempty")]
+    public TCNPJ? CNPJ { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CPF,omitempty")]
+    public TCPF? CPF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xNome")]
+    public required string XNome { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vCorretagem")]
+    public required TDec1302 VCorretagem { get; init; }
+}
+public sealed class TGRed {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pRedAliq")]
+    public required TDec0304 PRedAliq { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pAliqEfet")]
+    public required TDec0304 PAliqEfet { get; init; }
+}
+public sealed class TGTribCompraGov {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pAliqIBSUF")]
+    public required TDec0304 PAliqIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vTribIBSUF")]
+    public required TDec1302 VTribIBSUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pAliqIBSMun")]
+    public required TDec0304 PAliqIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vTribIBSMun")]
+    public required TDec1302 VTribIBSMun { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi pAliqCBS")]
+    public required TDec0304 PAliqCBS { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi vTribCBS")]
+    public required TDec1302 VTribCBS { get; init; }
+}
+public sealed class TIBSCBS {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CST")]
+    public required string CST { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cClassTrib")]
+    public required string CClassTrib { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSCBS,omitempty")]
+    public TGIBSCBS? GIBSCBS { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gEstornoCred,omitempty")]
+    public TGEstornoCred? GEstornoCred { get; init; }
+}
+public sealed class TIBSCBSTransic {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi CST")]
+    public required string CST { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cClassTrib")]
+    public required string CClassTrib { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gExigSusp,omitempty")]
+    public TGExigSusp? GExigSusp { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi gIBSCBSTransic")]
+    public required TGIBSCBSTransic GIBSCBSTransic { get; init; }
+}
+public readonly record struct TIPv4(string Value);
+public readonly record struct TIe(string Value);
+public readonly record struct TIeDest(string Value);
+public readonly record struct TJust(string Value);
+public readonly record struct TLatitude(string Value);
+public readonly record struct TLongitude(string Value);
+public readonly record struct TMed(string Value);
+public readonly record struct TModNFeABI(string Value);
+public readonly record struct TMotivo(string Value);
+public readonly record struct TNF(string Value);
+public readonly record struct TNSU(string Value);
+public readonly record struct TProt(string Value);
+public sealed class TProtNFeABIInfProt {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi verAplic")]
+    public required string VerAplic { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi chNFeABI")]
+    public required TChNFeABI ChNFeABI { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi dhRecbto")]
+    public required TDateTimeUTC DhRecbto { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi nProt,omitempty")]
+    public TProt? NProt { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi digVal,omitempty")]
+    public DigestValueType? DigVal { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cStat")]
+    public required string CStat { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xMotivo")]
+    public required string XMotivo { get; init; }
+}
+public sealed class TProtNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required TVerNFeABI Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi infProt")]
+    public required TProtNFeABIInfProt InfProt { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Signature,omitempty")]
+    public SignatureType? Signature { get; init; }
+}
+public readonly record struct TRec(string Value);
+public sealed class TRetConsSitNFeABIProtNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required string Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField(",any")]
+    public required RawElement[] Any { get; init; }
+}
+public sealed class TRetConsSitNFeABIProcEventoNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required string Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField(",any")]
+    public required RawElement[] Any { get; init; }
+}
+public sealed class TRetConsSitNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required TVerConsSitNFeABI Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi verAplic")]
+    public required TVerAplic VerAplic { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cStat")]
+    public required TStat CStat { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xMotivo")]
+    public required TMotivo XMotivo { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cUF")]
+    public required TCodUFIBGE CUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi dhRecbto")]
+    public required TDateTimeUTC DhRecbto { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi chNFeABI")]
+    public required TChNFeABI ChNFeABI { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi protNFeABI,omitempty")]
+    public TRetConsSitNFeABIProtNFeABI? ProtNFeABI { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi procEventoNFeABI,omitempty")]
+    public required TRetConsSitNFeABIProcEventoNFeABI[] ProcEventoNFeABI { get; init; }
+}
+public sealed class TRetNFeABI {
+    [FiscalTributarioBrasil.XmlField("versao,attr")]
+    public required TVerNFeABI Versao { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi tpAmb")]
+    public required TAmb TpAmb { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi verAplic")]
+    public required string VerAplic { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cStat")]
+    public required string CStat { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi xMotivo")]
+    public required string XMotivo { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi cUF")]
+    public required TCodUFIBGE CUF { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi dhRecbto")]
+    public required TDateTimeUTC DhRecbto { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi protNFeABI,omitempty")]
+    public TProtNFeABI? ProtNFeABI { get; init; }
+}
+public readonly record struct TSerie(string Value);
+public readonly record struct TServ(string Value);
+public readonly record struct TStat(string Value);
+public readonly record struct TString(string Value);
+public readonly record struct TUF(string Value);
+public readonly record struct TUFSemEX(string Value);
+public readonly record struct TVerAplic(string Value);
+public readonly record struct TVerConsSitNFeABI(string Value);
+public readonly record struct TVerNFeABI(string Value);
+public readonly record struct Tano(string Value);
+public readonly record struct DigestValueType(string Value);
+public sealed class KeyInfoType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# X509Data")]
+    public required X509DataType X509Data { get; init; }
+}
+public sealed class ReferenceTypeDigestMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class ReferenceType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("URI,attr")]
+    public required string URI { get; init; }
+    [FiscalTributarioBrasil.XmlField("Type,attr,omitempty")]
+    public AnyURI? TypeField { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Transforms")]
+    public required TransformsType Transforms { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# DigestMethod")]
+    public required ReferenceTypeDigestMethod DigestMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# DigestValue")]
+    public required DigestValueType DigestValue { get; init; }
+}
+public sealed class SignatureType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignedInfo")]
+    public required SignedInfoType SignedInfo { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignatureValue")]
+    public required SignatureValueType SignatureValue { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# KeyInfo")]
+    public required KeyInfoType KeyInfo { get; init; }
+}
+public sealed class SignatureValueType {
+    [FiscalTributarioBrasil.XmlField(",chardata")]
+    public required Base64Binary Value { get; init; }
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+}
+public sealed class SignedInfoTypeCanonicalizationMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class SignedInfoTypeSignatureMethod {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required AnyURI Algorithm { get; init; }
+}
+public sealed class SignedInfoType {
+    [FiscalTributarioBrasil.XmlField("Id,attr,omitempty")]
+    public ID? ID { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# CanonicalizationMethod")]
+    public required SignedInfoTypeCanonicalizationMethod CanonicalizationMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# SignatureMethod")]
+    public required SignedInfoTypeSignatureMethod SignatureMethod { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Reference")]
+    public required ReferenceType Reference { get; init; }
+}
+public readonly record struct TTransformURI(string Value);
+public sealed class TransformType {
+    [FiscalTributarioBrasil.XmlField("Algorithm,attr")]
+    public required TTransformURI Algorithm { get; init; }
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# XPath,omitempty")]
+    public required String[] XPath { get; init; }
+}
+public sealed class TransformsType {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Transform,omitempty")]
+    public required TransformType[] Transform { get; init; }
+}
+public sealed class X509DataType {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# X509Certificate")]
+    public required Base64Binary X509Certificate { get; init; }
+}
+public readonly record struct ID(string Value);
+public readonly record struct AnyURI(string Value);
+public readonly record struct Base64Binary(string Value);
+public readonly record struct String(string Value);
+public sealed class RetConsSitNFeABI {
+    [FiscalTributarioBrasil.XmlField("http://www.portalfiscal.inf.br/nfeabi retConsSitNFeABI")]
+    public required string XMLName { get; init; }
+    [FiscalTributarioBrasil.XmlField("")]
+    public required TRetConsSitNFeABI Content { get; init; }
+}
+public sealed class Signature {
+    [FiscalTributarioBrasil.XmlField("http://www.w3.org/2000/09/xmldsig# Signature")]
+    public required string XMLName { get; init; }
+    [FiscalTributarioBrasil.XmlField("")]
+    public required SignatureType Content { get; init; }
+}
