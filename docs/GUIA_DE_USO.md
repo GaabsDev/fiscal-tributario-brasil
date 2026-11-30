@@ -4,7 +4,7 @@
 
 ```sh
 go mod init exemplo-integracao
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1
 ```
 
 ## Consultar uma classificação tributária

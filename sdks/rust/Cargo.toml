@@ -1,0 +1,9 @@
+[package]
+name = "fiscal-tributario-brasil"
+version = "0.0.0"
+edition = "2021"
+license = "MIT"
+description = "SDK fiscal brasileiro gerado de fontes oficiais auditadas"
+
+[lib]
+path = "src/lib.rs"

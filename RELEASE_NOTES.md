@@ -1,20 +1,29 @@
-## Fiscal Tributário Brasil v0.3.0
+## Fiscal Tributário Brasil v0.3.1
 
-Versão do SDK independente Fiscal Tributário Brasil em Go para documentos fiscais eletrônicos e Reforma Tributária.
+SDKs Fiscal Tributário Brasil em Go, TypeScript, .NET, Python e Rust para documentos fiscais eletrônicos.
 
 A cobertura completa de documentos, eventos e serviços está na matriz do README e em docs/SCHEMAS_E_SERVICOS.md.
 
 ### Instalação
 
 ```bash
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1
 ```
+
+Use os comandos abaixo após a versão aparecer no registry de cada linguagem. Confira o estado da distribuição nos [jobs do GitHub Actions](https://github.com/GaabsDev/fiscal-tributario-brasil/actions/workflows/publish-language-sdks.yml).
+
+| SDK | Instalação pelo registry |
+| --- | --- |
+| TypeScript | `npm install @gaabsdev/fiscal-tributario-brasil@0.3.1` |
+| .NET | `dotnet add package FiscalTributarioBrasil --version 0.3.1` |
+| Python | `python -m pip install fiscal-tributario-brasil==0.3.1` |
+| Rust | `cargo add fiscal-tributario-brasil@0.3.1` |
 
 ### Resumo de Compatibilidade e Alterações
 
-- **Tipo de Mudança (SemVer):** `minor`
-- O snapshot local da API anterior não estava disponível; nenhuma conclusão de compatibilidade símbolo a símbolo foi presumida.
-- Snapshot da API anterior indisponível; atualização normativa classificada conservadoramente como minor.
+- **Tipo de Mudança (SemVer):** `patch`
+- A análise da API não identificou alterações incompatíveis no escopo comparado; isso não substitui testes de integração.
+- Nenhuma alteração pública de API; alterações internas ou correções (patch)
 
 ### Cobertura normativa desta versão
 
@@ -59,7 +68,7 @@ go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0
 
 ### Verificação do pacote
 
-Hash do SDK: `038629225b7ad1403f7173e2c483432b8e137b25039ab4efe0fbdbbdc980fd33`. Os arquivos de distribuição e os manifestos estão anexados à release.
+Hash do SDK: `2c85932f579c988f777cc551d0fff7b3e77c7aea9888e1a0ca9f2cd06871eb4e`. Os arquivos de distribuição e os manifestos estão anexados à release.
 
 ## Modelos e serviços
 

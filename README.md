@@ -1,16 +1,27 @@
 # Fiscal Tributário Brasil
 
-Biblioteca Go para representar documentos fiscais eletrônicos brasileiros, ler e gerar XML e validar a estrutura dos documentos contra os schemas oficiais capturados.
+SDKs em Go, TypeScript, .NET, Python e Rust para documentos fiscais eletrônicos brasileiros. O SDK Go inclui bindings XML e validação contra os schemas oficiais capturados.
 
 ## Instalação
 
 Requer Go 1.22 ou superior. Para validar XML, instale também o executável `xmllint` do pacote libxml2.
 
 ```sh
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1
 ```
 
 O nome do projeto é **Fiscal Tributário Brasil**. O caminho usado nos imports é `github.com/GaabsDev/fiscal-tributario-brasil`.
+
+### TypeScript, .NET, Python e Rust
+
+Use os comandos abaixo após a versão aparecer no registry de cada linguagem. Confira o estado da distribuição nos [jobs do GitHub Actions](https://github.com/GaabsDev/fiscal-tributario-brasil/actions/workflows/publish-language-sdks.yml).
+
+| SDK | Instalação pelo registry |
+| --- | --- |
+| TypeScript | `npm install @gaabsdev/fiscal-tributario-brasil` |
+| .NET | `dotnet add package FiscalTributarioBrasil` |
+| Python | `python -m pip install fiscal-tributario-brasil` |
+| Rust | `cargo add fiscal-tributario-brasil` |
 
 ## Documentos e serviços suportados
 
@@ -114,7 +125,7 @@ A DeRE de produção e a prévia técnica são perfis separados. Uma prévia té
 - [Perguntas frequentes](docs/FAQ.md).
 - [Política de versionamento](docs/VERSIONAMENTO.md).
 - [Notas de versão](RELEASE_NOTES.md) e [changelog](CHANGELOG.md).
-- [Documentação Go](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0).
+- [Documentação Go](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil@v0.3.1).
 
 ## Verificar o SDK
 
