@@ -82,7 +82,8 @@ jobs:
               --pattern '*.whl' --pattern 'fiscal_tributario_brasil-*.tar.gz' --pattern '*.tgz'
             (cd "$dist" && sha256sum --check multisdk-SHA256SUMS.txt)
             if [[ "$SDK_LANGUAGE" == rust ]]; then
-              tar -xzf "$dist/fiscal-tributario-brasil-$SDK_VERSION.crate" -C "$dist"
+              tar -xzf "$dist/fiscal-tributario-brasil-$SDK_VERSION.crate" -C "$dist" \
+                --exclude='*/Cargo.toml.orig' --exclude='*/.cargo_vcs_info.json'
               echo "CRATE_DIR=$dist/fiscal-tributario-brasil-$SDK_VERSION" >> "$GITHUB_ENV"
             elif [[ "$SDK_LANGUAGE" == python ]]; then
               mkdir -p "$dist/pypi"
