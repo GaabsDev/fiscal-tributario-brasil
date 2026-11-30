@@ -1,29 +1,18 @@
 # Fiscal Tributário Brasil
 
-SDKs em Go, TypeScript, .NET, Python e Rust para documentos fiscais eletrônicos brasileiros. O SDK Go inclui bindings XML e validação contra os schemas oficiais capturados.
+SDKs open source em Go, TypeScript, .NET, Python e Rust para ler, gerar e validar XML de documentos fiscais eletrônicos brasileiros. As cinco implementações incluem modelos gerados a partir dos XSDs, validação de XML e regras fiscais para NF-e e NFC-e.
 
 ## Instalação
 
-[Go (pkg.go.dev)](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil)
-
-Requer Go 1.22 ou superior. Para validar XML, instale também o executável `xmllint` do pacote libxml2.
-
-```sh
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0
-```
-
-O nome do projeto é **Fiscal Tributário Brasil**. O caminho usado nos imports é `github.com/GaabsDev/fiscal-tributario-brasil`.
-
-### TypeScript, .NET, Python e Rust
-
-Use os comandos abaixo após a versão aparecer no registry de cada linguagem. Confira o estado da distribuição nos [jobs do GitHub Actions](https://github.com/GaabsDev/fiscal-tributario-brasil/actions/workflows/publish-language-sdks.yml).
-
-| SDK | Instalação pelo registry |
+| SDK | Comando de instalação |
 | --- | --- |
+| [Go (pkg.go.dev)](https://pkg.go.dev/github.com/GaabsDev/fiscal-tributario-brasil) | `go get github.com/GaabsDev/fiscal-tributario-brasil@v0.4.0` |
 | [TypeScript (npm)](https://www.npmjs.com/package/@gaabsdev/fiscal-tributario-brasil) | `npm install @gaabsdev/fiscal-tributario-brasil@0.4.0` |
 | [.NET (NuGet)](https://www.nuget.org/packages/FiscalTributarioBrasil) | `dotnet add package FiscalTributarioBrasil --version 0.4.0` |
 | [Python (PyPI)](https://pypi.org/project/fiscal-tributario-brasil/) | `python -m pip install fiscal-tributario-brasil==0.4.0` |
 | [Rust (crates.io)](https://crates.io/crates/fiscal-tributario-brasil) | `cargo add fiscal-tributario-brasil@0.4.0` |
+
+Para validar contra XSD, Go, TypeScript e Rust usam o executável `xmllint` do libxml2. .NET usa System.Xml e Python usa lxml.
 
 ## Documentos e serviços suportados
 
@@ -63,7 +52,7 @@ Os pacotes `bindings` contêm tipos derivados dos XSDs e as APIs `Parse`, `Marsh
 
 Além dos documentos, o pacote `cclasstrib` consulta a tabela tributária capturada, com indicadores por modelo e datas de vigência. O pacote `protocolos` oferece estruturas auxiliares.
 
-## Primeiro uso
+## Exemplo em Go
 
 Escolha o serviço na [matriz de schemas e serviços](docs/SCHEMAS_E_SERVICOS.md). O exemplo abaixo lê uma NF-e já preenchida e valida seu XML antes de decodificá-la:
 
@@ -141,7 +130,7 @@ go build ./examples/...
 
 ## Distribuição
 
-O módulo Go é publicado pela tag do repositório e disponibilizado no ecossistema Go. O arquivo completo do SDK, com código, schemas, licença e documentação, é anexado à release do GitHub. Não há imagem Docker pública deste SDK.
+O Jailson publica o módulo Go pela tag do GitHub e distribui os demais SDKs no npm, NuGet, PyPI e crates.io. As releases do GitHub incluem o código, os schemas, a licença e a documentação.
 
 ## Licença
 
