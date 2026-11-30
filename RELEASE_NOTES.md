@@ -1,4 +1,4 @@
-## Fiscal Tributário Brasil v0.2.0
+## Fiscal Tributário Brasil v0.3.0
 
 Versão do SDK independente Fiscal Tributário Brasil em Go para documentos fiscais eletrônicos e Reforma Tributária.
 
@@ -7,14 +7,14 @@ A cobertura completa de documentos, eventos e serviços está na matriz do READM
 ### Instalação
 
 ```bash
-go get github.com/GaabsDev/fiscal-tributario-brasil@v0.2.0
+go get github.com/GaabsDev/fiscal-tributario-brasil@v0.3.0
 ```
 
 ### Resumo de Compatibilidade e Alterações
 
 - **Tipo de Mudança (SemVer):** `minor`
 - O snapshot local da API anterior não estava disponível; nenhuma conclusão de compatibilidade símbolo a símbolo foi presumida.
-- Atualização minor sobre v0.1.0; o snapshot local da API anterior não estava disponível para comparação símbolo a símbolo.
+- Snapshot da API anterior indisponível; atualização normativa classificada conservadoramente como minor.
 
 ### Cobertura normativa desta versão
 
@@ -59,11 +59,11 @@ go get github.com/GaabsDev/fiscal-tributario-brasil@v0.2.0
 
 ### Verificação do pacote
 
-Hash do SDK: `38cee700bc1d6bd4535d7ea7400a704618f90f9f177509babf5d14240f16addf`. Os arquivos de distribuição e os manifestos estão anexados à release.
+Hash do SDK: `038629225b7ad1403f7173e2c483432b8e137b25039ab4efe0fbdbbdc980fd33`. Os arquivos de distribuição e os manifestos estão anexados à release.
 
 ## Modelos e serviços
 
-24 perfis e 470 schemas de entrada gerados. Referências normativas, caminhos de importação e hashes estão em schema-profiles-manifest.json.
+24 perfis e 473 schemas de entrada gerados. Referências normativas, caminhos de importação e hashes estão em schema-profiles-manifest.json.
 
 - NF-e: modelo 55.
 - NFC-e: modelo 65.
@@ -92,4 +92,4 @@ Hash do SDK: `38cee700bc1d6bd4535d7ea7400a704618f90f9f177509babf5d14240f16addf`.
 
 ## Validação
 
-972 testes de topo aprovados; 972 funções de teste geradas. Cobertura global: 55.44%. gofmt e go vet 100% em conformidade sem advertências.
+978 testes de topo aprovados; 978 funções de teste geradas. Cobertura global: 55.43%. gofmt e go vet 100% em conformidade sem advertências.

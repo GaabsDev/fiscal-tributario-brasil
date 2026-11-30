@@ -32,7 +32,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NF-e | 55 | `new_rule` | YC04-20 | `verified` | `A` |
 | NF-e | 55 | `new_rule` | YC05-10 | `verified` | `A` |
 | NF-e | 55 | `new_rule` | YC06-10 | `verified` | `A` |
-| NF-e | 55 | `effective_date` | implantação 2026-11-16 | `verified` | `A` |
+| NF-e | 55 | `effective_date` | produção postergada para 2026-12-14 | `verified` | `A` |
 | NF-e | 55 | `modified_field` | emit.IE | `verified` | `A` |
 | NF-e | 55 | `new_rule` | C17-42 | `verified` | `A` |
 | NF-e | 55 | `new_rule` | C17-43 | `verified` | `A` |
@@ -53,6 +53,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NF-e | 55 | `new_rule` | W01a-20 | `verified` | `A` |
 | NF-e | 55 | `modified_rule` | VB01-10 | `verified` | `A` |
 | NF-e | 55 | `modified_rule` | VB01-20 | `verified` | `A` |
+| NF-e | 55 | `effective_date` | produção postergada para 2026-12-14 | `verified` | `A` |
 | NFC-e | 65 | `modified_rule` | UB12-10 | `verified` | `A` |
 | NFC-e | 65 | `modified_rule` | VC02-14 | `verified` | `A` |
 | NFC-e | 65 | `modified_rule` | VC02-20 | `verified` | `A` |
@@ -81,7 +82,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFC-e | 65 | `new_rule` | YC04-20 | `verified` | `A` |
 | NFC-e | 65 | `new_rule` | YC05-10 | `verified` | `A` |
 | NFC-e | 65 | `new_rule` | YC06-10 | `verified` | `A` |
-| NFC-e | 65 | `effective_date` | implantação 2026-11-16 | `verified` | `A` |
+| NFC-e | 65 | `effective_date` | produção postergada para 2026-12-14 | `verified` | `A` |
 | NFC-e | 65 | `modified_field` | emit.IE | `verified` | `A` |
 | NFC-e | 65 | `new_rule` | C17-42 | `verified` | `A` |
 | NFC-e | 65 | `new_rule` | C17-43 | `verified` | `A` |
@@ -102,6 +103,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFC-e | 65 | `new_rule` | W01a-20 | `verified` | `A` |
 | NFC-e | 65 | `modified_rule` | VB01-10 | `verified` | `A` |
 | NFC-e | 65 | `modified_rule` | VB01-20 | `verified` | `A` |
+| NFC-e | 65 | `effective_date` | produção postergada para 2026-12-14 | `verified` | `A` |
 | CT-e | 57 | `new_field` | vTPrestLiq | `verified` | `A` |
 | CT-e | 57 | `new_field` | det.vPrestLiq | `verified` | `A` |
 | CT-e | 57 | `new_field` | total.vTPrestLiq | `verified` | `A` |
@@ -140,8 +142,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | CT-e | 57 / Simples Nacional (referência técnica) | `modified_rule` | 909 CTe complementar | `verified` | `A` |
 | CT-e | 57 / Simples Nacional (referência técnica) | `behavior_change` | evento 412140 Tributação do Simples Nacional | `verified` | `A` |
 | CT-e | 57 / Simples Nacional (referência técnica) | `behavior_change` | evento 412141 Cancelamento da Tributação do Simples Nacional | `verified` | `A` |
-| CT-e | 57 / Simples Nacional (referência técnica) | `effective_date` | campos 2026-11-16 | `verified` | `A` |
-| CT-e | 57 / Simples Nacional (referência técnica) | `effective_date` | regras 2026-12-14 | `verified` | `A` |
+| CT-e | 57 / Simples Nacional (referência técnica) | `effective_date` | schemas e regras 2026-12-14 | `verified` | `A` |
 | CT-e OS | 67 | `new_field` | vTPrestLiq | `verified` | `A` |
 | CT-e OS | 67 | `new_field` | det.vPrestLiq | `verified` | `A` |
 | CT-e OS | 67 | `new_field` | total.vTPrestLiq | `verified` | `A` |
@@ -180,8 +181,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | CT-e OS | 67 / Simples Nacional (referência técnica) | `modified_rule` | 909 CTe complementar | `verified` | `A` |
 | CT-e OS | 67 / Simples Nacional (referência técnica) | `behavior_change` | evento 412140 Tributação do Simples Nacional | `verified` | `A` |
 | CT-e OS | 67 / Simples Nacional (referência técnica) | `behavior_change` | evento 412141 Cancelamento da Tributação do Simples Nacional | `verified` | `A` |
-| CT-e OS | 67 / Simples Nacional (referência técnica) | `effective_date` | campos 2026-11-16 | `verified` | `A` |
-| CT-e OS | 67 / Simples Nacional (referência técnica) | `effective_date` | regras 2026-12-14 | `verified` | `A` |
+| CT-e OS | 67 / Simples Nacional (referência técnica) | `effective_date` | schemas e regras 2026-12-14 | `verified` | `A` |
 | GTV-e | 64 | `new_field` | vTPrestLiq | `verified` | `A` |
 | GTV-e | 64 | `new_field` | det.vPrestLiq | `verified` | `A` |
 | GTV-e | 64 | `new_field` | total.vTPrestLiq | `verified` | `A` |
@@ -220,8 +220,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | GTV-e | 64 / Simples Nacional (referência técnica) | `modified_rule` | 909 CTe complementar | `verified` | `A` |
 | GTV-e | 64 / Simples Nacional (referência técnica) | `behavior_change` | evento 412140 Tributação do Simples Nacional | `verified` | `A` |
 | GTV-e | 64 / Simples Nacional (referência técnica) | `behavior_change` | evento 412141 Cancelamento da Tributação do Simples Nacional | `verified` | `A` |
-| GTV-e | 64 / Simples Nacional (referência técnica) | `effective_date` | campos 2026-11-16 | `verified` | `A` |
-| GTV-e | 64 / Simples Nacional (referência técnica) | `effective_date` | regras 2026-12-14 | `verified` | `A` |
+| GTV-e | 64 / Simples Nacional (referência técnica) | `effective_date` | schemas e regras 2026-12-14 | `verified` | `A` |
 | MDF-e | 58 | `new_group` | infMDFe.infPAA | `verified` | `A` |
 | MDF-e | 58 | `new_field` | infPAA.CNPJPAA | `verified` | `A` |
 | MDF-e | 58 | `new_group` | infPAA.PAASignature | `verified` | `A` |
@@ -260,7 +259,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | BP-e | 63 | `modified_rule` | F37/425 | `verified` | `A` |
 | BP-e | 63 | `modified_rule` | F38/426 | `verified` | `A` |
 | BP-e | 63 | `effective_date` | homologação até 2026-10-26 | `verified` | `A` |
-| BP-e | 63 | `effective_date` | produção 2026-11-16 | `verified` | `A` |
+| BP-e | 63 | `effective_date` | produção 2026-12-14 | `verified` | `A` |
 | BP-e | 63 / Simples Nacional (referência técnica) | `new_field` | emit.tpRegimeIBSCBS | `verified` | `A` |
 | BP-e | 63 / Simples Nacional (referência técnica) | `new_group` | IBSCBS.gTribSN | `verified` | `A` |
 | BP-e | 63 / Simples Nacional (referência técnica) | `new_group` | IBSCBS.gTribSN.gIBSSN | `verified` | `A` |
@@ -272,8 +271,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | BP-e | 63 / Simples Nacional (referência técnica) | `new_rule` | 1110-1112 totais do Simples Nacional | `verified` | `A` |
 | BP-e | 63 / Simples Nacional (referência técnica) | `behavior_change` | evento 412140 Tributação do Simples Nacional | `verified` | `A` |
 | BP-e | 63 / Simples Nacional (referência técnica) | `behavior_change` | evento 412141 Cancelamento da Tributação do Simples Nacional | `verified` | `A` |
-| BP-e | 63 / Simples Nacional (referência técnica) | `effective_date` | campos 2026-11-16 | `verified` | `A` |
-| BP-e | 63 / Simples Nacional (referência técnica) | `effective_date` | regras 2026-12-14 | `verified` | `A` |
+| BP-e | 63 / Simples Nacional (referência técnica) | `effective_date` | schemas e regras 2026-12-14 | `verified` | `A` |
 | NFCom | 62 | `new_field` | det.prod.vItemLiq | `verified` | `A` |
 | NFCom | 62 | `new_field` | det.prod.vProdLiq | `verified` | `A` |
 | NFCom | 62 | `new_group` | gICMSPrevistoPagtoAntecip | `verified` | `A` |
@@ -287,7 +285,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFCom | 62 | `modified_rule` | 365 total do DFe | `verified` | `A` |
 | NFCom | 62 | `new_rule` | 434 município terminal obrigatório futuro | `verified` | `A` |
 | NFCom | 62 | `new_rule` | 409/410 município terminal | `verified` | `A` |
-| NFCom | 62 | `effective_date` | produção 2026-11-16 | `verified` | `A` |
+| NFCom | 62 | `effective_date` | produção 2026-12-14 | `verified` | `A` |
 | NFCom | 62 / Simples Nacional (referência técnica) | `new_field` | emit.tpRegimeIBSCBS | `verified` | `A` |
 | NFCom | 62 / Simples Nacional (referência técnica) | `new_group` | IBSCBS.gTribSN | `verified` | `A` |
 | NFCom | 62 / Simples Nacional (referência técnica) | `new_group` | IBSCBS.gTribSN.gIBSSN | `verified` | `A` |
@@ -299,8 +297,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFCom | 62 / Simples Nacional (referência técnica) | `new_rule` | 1110-1112 totais do Simples Nacional | `verified` | `A` |
 | NFCom | 62 / Simples Nacional (referência técnica) | `behavior_change` | evento 412140 Tributação do Simples Nacional | `verified` | `A` |
 | NFCom | 62 / Simples Nacional (referência técnica) | `behavior_change` | evento 412141 Cancelamento da Tributação do Simples Nacional | `verified` | `A` |
-| NFCom | 62 / Simples Nacional (referência técnica) | `effective_date` | campos 2026-11-16 | `verified` | `A` |
-| NFCom | 62 / Simples Nacional (referência técnica) | `effective_date` | regras 2026-12-14 | `verified` | `A` |
+| NFCom | 62 / Simples Nacional (referência técnica) | `effective_date` | schemas e regras 2026-12-14 | `verified` | `A` |
 | NF3e | 66 | `new_field` | detItem.prod.vItemLiq | `verified` | `A` |
 | NF3e | 66 | `new_field` | detItem.prod.vProdLiq | `verified` | `A` |
 | NF3e | 66 | `new_group` | gICMSPrevistoPagtoAntecip | `verified` | `A` |
@@ -314,7 +311,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NF3e | 66 | `behavior_change` | descontinuidade da NF3e normal com ajuste | `verified` | `A` |
 | NF3e | 66 | `new_rule` | 370 NF3e normal com ajustes descontinuada | `verified` | `A` |
 | NF3e | 66 | `modified_rule` | G50-G66 e validações da NF3e de ajuste | `verified` | `A` |
-| NF3e | 66 | `effective_date` | produção geral 2026-11-16 | `verified` | `A` |
+| NF3e | 66 | `effective_date` | produção geral 2026-12-14 | `verified` | `A` |
 | NF3e | 66 | `effective_date` | fim NF3e ajuste 2027-01-04 | `verified` | `A` |
 | NFS-e Nacional | NFS | `modified_field` | CNPJ alfanumérico | `verified` | `A` |
 | NFS-e Nacional | NFS | `new_group` | gIBSCBSAjuste | `verified` | `A` |
@@ -360,7 +357,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFAg | 75 | `new_rule` | 1060-1069 faturamento agregado/agregador | `verified` | `A` |
 | NFAg | 75 | `modified_rule` | 270/273 fatura da NFAg | `verified` | `A` |
 | NFAg | 75 | `modified_rule` | 460 total da NFAg | `verified` | `A` |
-| NFAg | 75 | `effective_date` | produção 2026-11-16 | `verified` | `A` |
+| NFAg | 75 | `effective_date` | produção 2026-12-14 | `verified` | `A` |
 | NFGas | 76 | `new_field` | det.prod.vItemLiq | `verified` | `A` |
 | NFGas | 76 | `new_field` | det.prod.vProdLiq | `verified` | `A` |
 | NFGas | 76 | `new_group` | gICMSPrevistoPagtoAntecip | `verified` | `A` |
@@ -376,7 +373,7 @@ Cada referência técnica selecionada precisa produzir ao menos uma alteração 
 | NFGas | 76 | `new_rule` | 1051-1053 ICMS previsto | `verified` | `A` |
 | NFGas | 76 | `new_rule` | total líquido dos produtos | `verified` | `A` |
 | NFGas | 76 | `modified_rule` | 365 total do DFe | `verified` | `A` |
-| NFGas | 76 | `effective_date` | produção 2026-11-16 | `verified` | `A` |
+| NFGas | 76 | `effective_date` | produção 2026-12-14 | `verified` | `A` |
 | NF-e ABI | 77 | `new_field` | ide.tpNF=2 Transição | `verified` | `A` |
 | NF-e ABI | 77 | `new_group` | notas de antecipação de pagamento | `verified` | `A` |
 | NF-e ABI | 77 | `modified_field` | ide.modOper=2 Arrematação Judicial, Adjudicação ou Remição | `verified` | `A` |

@@ -3,22 +3,22 @@
     {
       "family": "NFe",
       "document_model": "55",
-      "package_sha256": "b329ecbe7e4c05a41bfbc1527f105defb7047328acfeada7c77e1666da485eaf",
+      "package_sha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
       "discovered_normative_references": "NFe Layout 4.00 (NT 2026.010 v1.00, NT 2026.009 v1.00, NT 2026.008 v1.01, NT 2026.007 v1.11, NT 2026.006 v1.01, NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.003 v1.00, NT 2026.002 v1.11, NT 2026.001 v1.02b, NT 2025.002 v1.53, NT 2025.001 v1.03, NT 2024.003 v1.10, NT 2024.002 v1.10, NT 2024.001 v1.20, NT 2023.005 v1.02, NT 2023.004 v1.20, NT 2023.003 v1.40, NT 2023.002 v1.02, NT 2023.001 v1.60, NT 2022.005 v1.11, NT 2022.004 v1.10, NT 2022.003 v1.11, NT 2022.002 v1.30a, NT 2022.001 v1.00, NT 2021.004 v1.35, NT 2021.003 v1.50, NT 2021.002 v1.12, NT 2021.001 v1.01, NT 2020.007 v1.40, NT 2020.006 v1.31, NT 2020.005 v1.21, NT 2020.004 v1.10, NT 2020.003 v1.00, NT 2020.002 v1.01, NT 2020.001 v1.60, NT 2019.001 v1.70, NT 2018.005 v1.52, NT 2018.004 v1.00, NT 2018.003 v1.01, NT 2018.002 v1.00, NT 2018.001 v1.10, NT 2017.002 v1.40, NT 2017.001 v1.50, NT 2016.003 v3.70, NT 2016.002 v1.61, NT 2016.001 v1.40, NT 2015.003 v1.94, NT 2015.002 v1.41, NT 2015.001 v1.30, NT 2014.004 v1.10, NT 2014.002 v1.40, NT 2014.001 v1.41, NT 2013.007 v1.03, NT 2013.005 v1.22, NT 2013.003 v1.00a, NT 2013.002 v1.00b, NT 2013.001 v1.00; 58 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=EQhOQMgipXY%3D",
-          "consulted_at": "2026-11-09T13:08:03Z",
-          "published_at": "2026-10-26",
-          "artifact_sha256": "b329ecbe7e4c05a41bfbc1527f105defb7047328acfeada7c77e1666da485eaf",
-          "document_name": "Schemas XML NF-e - Pacote de Liberação nº 010g v.1.03 - NT 2026.006 v.1.00 e NT 2026.008 v.1.00 (Publicado em 26/10/26)",
+          "official_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YhWikFoTxUo%3D",
+          "consulted_at": "2026-11-29T23:36:35Z",
+          "published_at": "2026-11-13",
+          "artifact_sha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
+          "document_name": "Schemas XML NF-e - Pacote de Liberação nº 010h v.1.03 - NT 2026.006 v.1.00, NT 2026.008 v.1.01 e NT 2026.005 v.1.00 (Publicado em 13/11/2026)",
           "document_type": "xsd_package",
           "version": "v1.03",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2025.002_v1.53_RTC_NF-e_IBS_CBS_IS.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:22Z",
+          "consulted_at": "2026-11-29T23:36:35Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "d62445d7429806b0403b44818e252fea16107794319a029ac7025017e5f4e34c",
           "document_name": "Nota Técnica 2025.002 v1.53 - RTC",
@@ -28,7 +28,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:36Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "5219882256663336301c0daa36e9d4bcece49b15f100025b39c9cf913055b85e",
           "document_name": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
@@ -38,7 +38,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.006_v1.01_RTC_VinculacaoPagamento.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:36Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "2c5770b54d19b66ff61200fad20d1a4373b71a48d42f0ee5e005e808ce0eb206",
           "document_name": "Nota Técnica 2026.006 v1.01 - RTC - Vinculação Pagamento",
@@ -48,7 +48,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT2026.007_v1.11+-+Emiss%C3%A3o+NF-e+sem+IE.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:37Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "b13006ce48488111ac077356e137817545957db6748cdf41a3eeea21818dd4e8",
           "document_name": "Nota Técnica 2026.007 v1.11",
@@ -58,7 +58,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.008_v1.01_RTC_ValorLiquido.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:26Z",
+          "consulted_at": "2026-11-29T23:36:37Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "8134a3f1f460650262ce359566b7993ac3503037f24b223a4c8c53b237b50090",
           "document_name": "Nota Técnica 2026.008 v1.01 - Valor Líquido",
@@ -296,7 +296,7 @@
           "source_artifact_sha256": "2c5770b54d19b66ff61200fad20d1a4373b71a48d42f0ee5e005e808ce0eb206",
           "claim_id": "audited-2c5770b54d19-06",
           "claim_type": "effective_date",
-          "subject": "implantação 2026-11-16",
+          "subject": "produção postergada para 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         },
@@ -457,6 +457,14 @@
           "claim_id": "audited-8134a3f1f460-13",
           "claim_type": "modified_rule",
           "subject": "VB01-20",
+          "verification_status": "verified",
+          "evidence_grade": "A"
+        },
+        {
+          "source_artifact_sha256": "8134a3f1f460650262ce359566b7993ac3503037f24b223a4c8c53b237b50090",
+          "claim_id": "audited-8134a3f1f460-14",
+          "claim_type": "effective_date",
+          "subject": "produção postergada para 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -465,22 +473,22 @@
     {
       "family": "NFCe",
       "document_model": "65",
-      "package_sha256": "b329ecbe7e4c05a41bfbc1527f105defb7047328acfeada7c77e1666da485eaf",
+      "package_sha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
       "discovered_normative_references": "NFCe Layout 4.00 (NT 2026.010 v1.00, NT 2026.009 v1.00, NT 2026.008 v1.01, NT 2026.007 v1.11, NT 2026.006 v1.01, NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.003 v1.00, NT 2026.002 v1.11, NT 2026.001 v1.02b, NT 2025.002 v1.53, NT 2025.001 v1.03, NT 2024.003 v1.10, NT 2024.002 v1.10, NT 2024.001 v1.20, NT 2023.005 v1.02, NT 2023.004 v1.20, NT 2023.003 v1.40, NT 2023.002 v1.02, NT 2023.001 v1.60, NT 2022.005 v1.11, NT 2022.004 v1.10, NT 2022.003 v1.11, NT 2022.002 v1.30a, NT 2022.001 v1.00, NT 2021.004 v1.35, NT 2021.003 v1.50, NT 2021.002 v1.12, NT 2021.001 v1.01, NT 2020.007 v1.40, NT 2020.006 v1.31, NT 2020.005 v1.21, NT 2020.004 v1.10, NT 2020.003 v1.00, NT 2020.002 v1.01, NT 2020.001 v1.60, NT 2019.001 v1.70, NT 2018.005 v1.52, NT 2018.004 v1.00, NT 2018.003 v1.01, NT 2018.002 v1.00, NT 2018.001 v1.10, NT 2017.002 v1.40, NT 2017.001 v1.50, NT 2016.003 v3.70, NT 2016.002 v1.61, NT 2016.001 v1.40, NT 2015.003 v1.94, NT 2015.002 v1.41, NT 2015.001 v1.30, NT 2014.004 v1.10, NT 2014.002 v1.40, NT 2014.001 v1.41, NT 2013.007 v1.03, NT 2013.005 v1.22, NT 2013.003 v1.00a, NT 2013.002 v1.00b, NT 2013.001 v1.00; 58 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=EQhOQMgipXY%3D",
-          "consulted_at": "2026-11-09T13:08:03Z",
-          "published_at": "2026-10-26",
-          "artifact_sha256": "b329ecbe7e4c05a41bfbc1527f105defb7047328acfeada7c77e1666da485eaf",
-          "document_name": "Schemas XML NF-e - Pacote de Liberação nº 010g v.1.03 - NT 2026.006 v.1.00 e NT 2026.008 v.1.00 (Publicado em 26/10/26)",
+          "official_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YhWikFoTxUo%3D",
+          "consulted_at": "2026-11-29T23:36:35Z",
+          "published_at": "2026-11-13",
+          "artifact_sha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
+          "document_name": "Schemas XML NF-e - Pacote de Liberação nº 010h v.1.03 - NT 2026.006 v.1.00, NT 2026.008 v.1.01 e NT 2026.005 v.1.00 (Publicado em 13/11/2026)",
           "document_type": "xsd_package",
           "version": "v1.03",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2025.002_v1.53_RTC_NF-e_IBS_CBS_IS.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:22Z",
+          "consulted_at": "2026-11-29T23:36:35Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "d62445d7429806b0403b44818e252fea16107794319a029ac7025017e5f4e34c",
           "document_name": "Nota Técnica 2025.002 v1.53 - RTC",
@@ -490,7 +498,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:36Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "5219882256663336301c0daa36e9d4bcece49b15f100025b39c9cf913055b85e",
           "document_name": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
@@ -500,7 +508,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.006_v1.01_RTC_VinculacaoPagamento.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:36Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "2c5770b54d19b66ff61200fad20d1a4373b71a48d42f0ee5e005e808ce0eb206",
           "document_name": "Nota Técnica 2026.006 v1.01 - RTC - Vinculação Pagamento",
@@ -510,7 +518,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT2026.007_v1.11+-+Emiss%C3%A3o+NF-e+sem+IE.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:25Z",
+          "consulted_at": "2026-11-29T23:36:37Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "b13006ce48488111ac077356e137817545957db6748cdf41a3eeea21818dd4e8",
           "document_name": "Nota Técnica 2026.007 v1.11",
@@ -520,7 +528,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?nomeArquivo=NT_2026.008_v1.01_RTC_ValorLiquido.pdf\u0026sistema=NFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:26Z",
+          "consulted_at": "2026-11-29T23:36:37Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "8134a3f1f460650262ce359566b7993ac3503037f24b223a4c8c53b237b50090",
           "document_name": "Nota Técnica 2026.008 v1.01 - Valor Líquido",
@@ -758,7 +766,7 @@
           "source_artifact_sha256": "2c5770b54d19b66ff61200fad20d1a4373b71a48d42f0ee5e005e808ce0eb206",
           "claim_id": "audited-2c5770b54d19-06",
           "claim_type": "effective_date",
-          "subject": "implantação 2026-11-16",
+          "subject": "produção postergada para 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         },
@@ -921,20 +929,28 @@
           "subject": "VB01-20",
           "verification_status": "verified",
           "evidence_grade": "A"
+        },
+        {
+          "source_artifact_sha256": "8134a3f1f460650262ce359566b7993ac3503037f24b223a4c8c53b237b50090",
+          "claim_id": "audited-8134a3f1f460-14",
+          "claim_type": "effective_date",
+          "subject": "produção postergada para 2026-12-14",
+          "verification_status": "verified",
+          "evidence_grade": "A"
         }
       ]
     },
     {
       "family": "CTe",
       "document_model": "57",
-      "package_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+      "package_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
       "discovered_normative_references": "CTe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:30Z",
-          "published_at": "2026-10-30",
-          "artifact_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
           "document_name": "Schemas NT 2026.004 RTC v1.01",
           "document_type": "xsd_package",
           "version": "v1.01",
@@ -942,7 +958,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:45Z",
+          "consulted_at": "2026-11-29T23:36:38Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "942a97f41c203b33f4c2cfa28bceea28762103cc51f8ecfd6a231f4f306571bb",
           "document_name": "Nota Técnica 2026.004 - v1.01",
@@ -1173,22 +1189,22 @@
     {
       "family": "CTe",
       "document_model": "57",
-      "package_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+      "package_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
       "discovered_normative_references": "CTe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "reference_environment": "simples_nacional",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:46Z",
-          "published_at": "2026-11-02",
-          "artifact_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
           "document_name": "Schemas NT 2026.005 SN",
           "document_type": "xsd_package",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:46Z",
+          "consulted_at": "2026-11-29T23:36:39Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "document_name": "Nota Técnica 2026.005 - Simples Nacional",
@@ -1290,15 +1306,7 @@
           "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "claim_id": "audited-5d3524903096-12",
           "claim_type": "effective_date",
-          "subject": "campos 2026-11-16",
-          "verification_status": "verified",
-          "evidence_grade": "A"
-        },
-        {
-          "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
-          "claim_id": "audited-5d3524903096-13",
-          "claim_type": "effective_date",
-          "subject": "regras 2026-12-14",
+          "subject": "schemas e regras 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -1307,14 +1315,14 @@
     {
       "family": "CTe",
       "document_model": "67",
-      "package_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+      "package_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
       "discovered_normative_references": "CTe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:30Z",
-          "published_at": "2026-10-30",
-          "artifact_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
           "document_name": "Schemas NT 2026.004 RTC v1.01",
           "document_type": "xsd_package",
           "version": "v1.01",
@@ -1322,7 +1330,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:45Z",
+          "consulted_at": "2026-11-29T23:36:38Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "942a97f41c203b33f4c2cfa28bceea28762103cc51f8ecfd6a231f4f306571bb",
           "document_name": "Nota Técnica 2026.004 - v1.01",
@@ -1553,22 +1561,22 @@
     {
       "family": "CTe",
       "document_model": "67",
-      "package_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+      "package_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
       "discovered_normative_references": "CTe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "reference_environment": "simples_nacional",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:46Z",
-          "published_at": "2026-11-02",
-          "artifact_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
           "document_name": "Schemas NT 2026.005 SN",
           "document_type": "xsd_package",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:46Z",
+          "consulted_at": "2026-11-29T23:36:39Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "document_name": "Nota Técnica 2026.005 - Simples Nacional",
@@ -1670,15 +1678,7 @@
           "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "claim_id": "audited-5d3524903096-12",
           "claim_type": "effective_date",
-          "subject": "campos 2026-11-16",
-          "verification_status": "verified",
-          "evidence_grade": "A"
-        },
-        {
-          "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
-          "claim_id": "audited-5d3524903096-13",
-          "claim_type": "effective_date",
-          "subject": "regras 2026-12-14",
+          "subject": "schemas e regras 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -1687,14 +1687,14 @@
     {
       "family": "GTVe",
       "document_model": "64",
-      "package_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+      "package_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
       "discovered_normative_references": "GTVe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:30Z",
-          "published_at": "2026-10-30",
-          "artifact_sha256": "91825f649ffa4cbce197fe1c8555696c08417cee3f18d2e9340b7a6c0eab8f95",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.004+RTC_1.01_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "88f3e1f94e7c7d26b3e47367d273c303fe2b4643bf2bf01c4cdbf5f05b4e7714",
           "document_name": "Schemas NT 2026.004 RTC v1.01",
           "document_type": "xsd_package",
           "version": "v1.01",
@@ -1702,7 +1702,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:45Z",
+          "consulted_at": "2026-11-29T23:36:38Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "942a97f41c203b33f4c2cfa28bceea28762103cc51f8ecfd6a231f4f306571bb",
           "document_name": "Nota Técnica 2026.004 - v1.01",
@@ -1933,22 +1933,22 @@
     {
       "family": "GTVe",
       "document_model": "64",
-      "package_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+      "package_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
       "discovered_normative_references": "GTVe Layout 4.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.001 v1.14b, NT 2024.003 v1.01, NT 2024.001 v1.04, NT 2023.002 v1.01, NT 2023.001 v1.03, NT 2022.001 v1.02, NT 2020.002 v1.04, NT 2020.001 v1.05, NT 2015.002 v1.00a; 13 documentos descobertos)",
       "reference_environment": "simples_nacional",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00.zip\u0026sistema=CTE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:46Z",
-          "published_at": "2026-11-02",
-          "artifact_sha256": "5e6f008d0421a85342272edb0f5018cd57d4f6ba6aca56ff2f67a84270d2b163",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=PL_CTe_400_NT2026.005+RTC+SN_1.00_corr.zip\u0026sistema=CTE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:38Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "9e0610eacbe5d83d61fead11582c3d33a70ce204db9465221b1de6832992424c",
           "document_name": "Schemas NT 2026.005 SN",
           "document_type": "xsd_package",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf\u0026sistema=CTE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:46Z",
+          "consulted_at": "2026-11-29T23:36:39Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "document_name": "Nota Técnica 2026.005 - Simples Nacional",
@@ -2050,15 +2050,7 @@
           "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
           "claim_id": "audited-5d3524903096-12",
           "claim_type": "effective_date",
-          "subject": "campos 2026-11-16",
-          "verification_status": "verified",
-          "evidence_grade": "A"
-        },
-        {
-          "source_artifact_sha256": "5d3524903096bde91c7487b0d0a92d46f6e964d585fa32680fb91e8a0987da20",
-          "claim_id": "audited-5d3524903096-13",
-          "claim_type": "effective_date",
-          "subject": "regras 2026-12-14",
+          "subject": "schemas e regras 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -2072,7 +2064,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/MDFE/DownloadArquivoEstatico/?nomeArquivo=PL_MDFe_300b_NT012025_1.04.zip\u0026sistema=MDFE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:47Z",
+          "consulted_at": "2026-11-29T23:36:39Z",
           "published_at": "2026-04-25",
           "artifact_sha256": "fc53c880bd757d5b03b79de15dd7687259dfbfa38fed85e9ebb9c638b93854cc",
           "document_name": "Schemas NT 2025.001 v 1.04",
@@ -2082,7 +2074,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/MDFE/DownloadArquivoEstatico/?nomeArquivo=MDFe_Nota_Tecnica_2022_02_PAA_v1.02.pdf\u0026sistema=MDFE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:08:52Z",
+          "consulted_at": "2026-11-29T23:36:40Z",
           "published_at": "2026-04-25",
           "artifact_sha256": "913828cfcf1c5bd450fdf2c02e488e0b8e6a4e2398ac0510887e5c11b475a023",
           "document_name": "Nota Técnica 2022.002 v1.02 - PAA",
@@ -2257,14 +2249,14 @@
     {
       "family": "BPe",
       "document_model": "63",
-      "package_sha256": "4268d1a3df379a923e2ddf38d2ce4caaa4314e866cc3d459f6df1381cecf1ca4",
+      "package_sha256": "91f23932d95b5477ce6e1df0044b8cf9736548fa552135ea897b6b63f0c79212",
       "discovered_normative_references": "BPe Layout 1.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.002 v2.00, NT 2025.001 v1.14a, NT 2024.001 v1.00, NT 2022.001 v1.01, NT 2020.002 v1.01, NT 2020.001 v1.01; 10 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=PL_BPe_100b_NT2026.004+RTC+1.01.zip\u0026sistema=BPE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:02Z",
-          "published_at": "2026-10-30",
-          "artifact_sha256": "4268d1a3df379a923e2ddf38d2ce4caaa4314e866cc3d459f6df1381cecf1ca4",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=PL_BPe_100b_NT2026.004+RTC+1.01_corr.zip\u0026sistema=BPE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:33Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "91f23932d95b5477ce6e1df0044b8cf9736548fa552135ea897b6b63f0c79212",
           "document_name": "Schemas NT 2026.004 v1.01",
           "document_type": "xsd_package",
           "version": "v1.01",
@@ -2272,7 +2264,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=BPe_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=BPE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:00Z",
+          "consulted_at": "2026-11-29T23:36:40Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "81bc605202f3d1b64b365aa9c5a0ccb0dc3d2ea9a7b7c1c7986cc83f9a7741d0",
           "document_name": "Nota Técnica 2026.004 RTC v1.01",
@@ -2430,7 +2422,7 @@
           "source_artifact_sha256": "81bc605202f3d1b64b365aa9c5a0ccb0dc3d2ea9a7b7c1c7986cc83f9a7741d0",
           "claim_id": "audited-81bc605202f3-19",
           "claim_type": "effective_date",
-          "subject": "produção 2026-11-16",
+          "subject": "produção 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -2439,22 +2431,22 @@
     {
       "family": "BPe",
       "document_model": "63",
-      "package_sha256": "f3037df108e278911f5361146ee475ae72d445849edba31df10993704e6c507b",
+      "package_sha256": "640d17430307295752ca87baabaf457204f2e7c16465bf92b072cc16643ad865",
       "discovered_normative_references": "BPe Layout 1.00 (NT 2026.005 v1.00, NT 2026.004 v1.01, NT 2026.002 v1.01, NT 2026.001 v1.01, NT 2025.002 v2.00, NT 2025.001 v1.14a, NT 2024.001 v1.00, NT 2022.001 v1.01, NT 2020.002 v1.01, NT 2020.001 v1.01; 10 documentos descobertos)",
       "reference_environment": "simples_nacional",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=PL_BPe_100b_NT2026.005+RTC+SN_1.00.zip\u0026sistema=BPE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:08:02Z",
-          "published_at": "2026-10-30",
-          "artifact_sha256": "f3037df108e278911f5361146ee475ae72d445849edba31df10993704e6c507b",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=PL_BPe_100b_NT2026.005+RTC+SN_1.00_corr.zip\u0026sistema=BPE\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:33Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "640d17430307295752ca87baabaf457204f2e7c16465bf92b072cc16643ad865",
           "document_name": "Schemas NT 2026.005 SN",
           "document_type": "xsd_package",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.00.pdf\u0026sistema=BPE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:01Z",
+          "consulted_at": "2026-11-29T23:36:40Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "3a6146773f3504cde615516d572a0ec1cffa47f33f60314ce5dab1cfeddd25e0",
           "document_name": "Nota Técnica 2026.005 - Simples Nacional",
@@ -2556,15 +2548,7 @@
           "source_artifact_sha256": "3a6146773f3504cde615516d572a0ec1cffa47f33f60314ce5dab1cfeddd25e0",
           "claim_id": "audited-3a6146773f35-12",
           "claim_type": "effective_date",
-          "subject": "campos 2026-11-16",
-          "verification_status": "verified",
-          "evidence_grade": "A"
-        },
-        {
-          "source_artifact_sha256": "3a6146773f3504cde615516d572a0ec1cffa47f33f60314ce5dab1cfeddd25e0",
-          "claim_id": "audited-3a6146773f35-13",
-          "claim_type": "effective_date",
-          "subject": "regras 2026-12-14",
+          "subject": "schemas e regras 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -2578,7 +2562,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?nomeArquivo=PL_NFCOM_1.00_NT2026.004+RTC_1.01.zip\u0026sistema=NFCOM\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:01Z",
+          "consulted_at": "2026-11-29T23:36:41Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "b2edf3435c0227eca4f86db71f88933eaca64b25fc1922ccf7d7bb6304baecd4",
           "document_name": "Nota Técnica 2026.004 RTC v1.01",
@@ -2588,7 +2572,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?nomeArquivo=NFCom_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=NFCOM\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:04Z",
+          "consulted_at": "2026-11-29T23:36:41Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "44df3269c835fa60fdb2ed1bfec5b9b3ea9123ace11cd942b610848089fd70fe",
           "document_name": "Nota Técnica 2026.004 v1.01",
@@ -2706,7 +2690,7 @@
           "source_artifact_sha256": "44df3269c835fa60fdb2ed1bfec5b9b3ea9123ace11cd942b610848089fd70fe",
           "claim_id": "audited-44df3269c835-14",
           "claim_type": "effective_date",
-          "subject": "produção 2026-11-16",
+          "subject": "produção 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -2721,7 +2705,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?nomeArquivo=PL_NFCOM_1.00_NT2026.005+RTC+SN+1.00.zip\u0026sistema=NFCOM\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:05Z",
+          "consulted_at": "2026-11-29T23:36:41Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "88b84bd46f0142a768149dc697c27a9dee0e9ab8d340933cfd0735f5ae93f891",
           "document_name": "Schemas NT 2026.005 SN",
@@ -2730,7 +2714,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?nomeArquivo=NFCom_Nota_Tecnica_2026_005_v1.00.pdf\u0026sistema=NFCOM\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:05Z",
+          "consulted_at": "2026-11-29T23:36:42Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "f8dd2b80bf16030599a827b06294492544ac34398bc5fdf0794b0740d8e6f681",
           "document_name": "Nota Técnica 2026.005 - Simples Nacional",
@@ -2832,15 +2816,7 @@
           "source_artifact_sha256": "f8dd2b80bf16030599a827b06294492544ac34398bc5fdf0794b0740d8e6f681",
           "claim_id": "audited-f8dd2b80bf16-12",
           "claim_type": "effective_date",
-          "subject": "campos 2026-11-16",
-          "verification_status": "verified",
-          "evidence_grade": "A"
-        },
-        {
-          "source_artifact_sha256": "f8dd2b80bf16030599a827b06294492544ac34398bc5fdf0794b0740d8e6f681",
-          "claim_id": "audited-f8dd2b80bf16-13",
-          "claim_type": "effective_date",
-          "subject": "regras 2026-12-14",
+          "subject": "schemas e regras 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -2854,7 +2830,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?nomeArquivo=PL_NF3E_1.00a_NT2026.004+RTC_1.01.zip\u0026sistema=NF3E\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:05Z",
+          "consulted_at": "2026-11-29T23:36:42Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "15f0c12d042bfa805bf4d8d697a633a79abe8a5db2a75e74f9d43bf360cd34f4",
           "document_name": "Schemas NT 2026.004 RTC v1.01",
@@ -2864,7 +2840,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?nomeArquivo=NF3e_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=NF3E\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:08Z",
+          "consulted_at": "2026-11-29T23:36:42Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "3da81975d95070e7331cde13b7d5f8fb516af5aca0d88f65c4b3f690f66b03c8",
           "document_name": "Nota Técnica 2026.004 v1.01",
@@ -2982,7 +2958,7 @@
           "source_artifact_sha256": "3da81975d95070e7331cde13b7d5f8fb516af5aca0d88f65c4b3f690f66b03c8",
           "claim_id": "audited-3da81975d950-14",
           "claim_type": "effective_date",
-          "subject": "produção geral 2026-11-16",
+          "subject": "produção geral 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         },
@@ -3003,17 +2979,17 @@
       "discovered_normative_references": "NFSe Layout 1.01 (NT 009 v1.01; 1 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/nfse-esquemas_xsd-v1-01-20260209.zip",
-          "consulted_at": "2026-11-09T13:09:09Z",
+          "official_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip",
+          "consulted_at": "2026-11-29T23:36:43Z",
           "artifact_sha256": "e7935cbd9470527c6cc32984c1b2263e614183bf0139ce2733eaaed2de9a8072",
-          "document_name": "NFSe-ESQUEMAS_XSD-v1.01-20260209",
+          "document_name": "NFSe-ESQUEMAS_XSD-v1.01",
           "document_type": "xsd_package",
           "version": "v1.01",
           "role": "primary_layout"
         },
         {
           "official_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf",
-          "consulted_at": "2026-11-09T13:09:09Z",
+          "consulted_at": "2026-11-29T23:36:43Z",
           "published_at": "2026-10-01",
           "artifact_sha256": "cc86c9402e317e84eb3a9f48bbd5e0b8e3dcd84f2645700190c84d45bf1ea58e",
           "document_name": "Nota Técnica SE/CGNFS-e nº 009 versão 1.01 (01/10/2026)",
@@ -3201,7 +3177,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/DCE/DownloadArquivoEstatico/?nomeArquivo=PL_DCe_v1.00a_NT2024.001v1.00.zip\u0026sistema=DCE\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:10Z",
+          "consulted_at": "2026-11-29T23:36:44Z",
           "published_at": "2024-10-08",
           "artifact_sha256": "9530d6c15f44de07cf4acc18566196a381f11051b59af3c2e36e3c8473701a6a",
           "document_name": "Schemas NT 2024.001",
@@ -3210,7 +3186,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/DCE/DownloadArquivoEstatico/?nomeArquivo=NT2024.001_v1.30+-+Altera%C3%A7%C3%A3o+de+Leiaute+e+Corre%C3%A7%C3%B5es.pdf\u0026sistema=DCE\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:10Z",
+          "consulted_at": "2026-11-29T23:36:44Z",
           "published_at": "2026-08-17",
           "artifact_sha256": "1ed26fc4035a339abf757afbf4da351c1348e15e417c7a6525a10ca40eab92aa",
           "document_name": "NT 2024.001 v1.30",
@@ -3310,7 +3286,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFAG/DownloadArquivoEstatico/?nomeArquivo=PL_NFAg_NT2026.004+RTC_1.01.zip\u0026sistema=NFAG\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:11Z",
+          "consulted_at": "2026-11-29T23:36:44Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "b2a6d77da9ce288d5b16e38ab84071f61fa344dc988bc5f3f7cb3a7f67b703cc",
           "document_name": "Nota Técnica 2026.004 RTC v1.01",
@@ -3320,7 +3296,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFAG/DownloadArquivoEstatico/?nomeArquivo=NFAg_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=NFAG\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:13Z",
+          "consulted_at": "2026-11-29T23:36:45Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "2fee7823f80b731f9dae7cd7bb66b2c8a532f387f7b48d1364492a15af41b154",
           "document_name": "Nota Técnica 2026.004 v1.01",
@@ -3438,7 +3414,7 @@
           "source_artifact_sha256": "2fee7823f80b731f9dae7cd7bb66b2c8a532f387f7b48d1364492a15af41b154",
           "claim_id": "audited-2fee7823f80b-14",
           "claim_type": "effective_date",
-          "subject": "produção 2026-11-16",
+          "subject": "produção 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -3452,7 +3428,7 @@
       "sources": [
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFGAS/DownloadArquivoEstatico/?nomeArquivo=PL_NFGas_NT2026.004+RTC_1.01.zip\u0026sistema=NFGAS\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:14Z",
+          "consulted_at": "2026-11-29T23:36:45Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "bc2e83ea5c9021177ab6156404bbbfcffab5ce49bc0486487fbbadeae86dd0b1",
           "document_name": "Nota Técnica 2026.004 RTC v1.01",
@@ -3462,7 +3438,7 @@
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFGAS/DownloadArquivoEstatico/?nomeArquivo=NFGas_Nota_Tecnica_2026_004_v1.01.pdf\u0026sistema=NFGAS\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:16Z",
+          "consulted_at": "2026-11-29T23:36:45Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "be8f7ea6621381b2eed3e017f52d2c42050320824c78ae7a1ca59df45168d62a",
           "document_name": "Nota Técnica 2026.004 v1.01",
@@ -3596,7 +3572,7 @@
           "source_artifact_sha256": "be8f7ea6621381b2eed3e017f52d2c42050320824c78ae7a1ca59df45168d62a",
           "claim_id": "audited-be8f7ea66213-16",
           "claim_type": "effective_date",
-          "subject": "produção 2026-11-16",
+          "subject": "produção 2026-12-14",
           "verification_status": "verified",
           "evidence_grade": "A"
         }
@@ -3605,21 +3581,22 @@
     {
       "family": "NFeABI",
       "document_model": "77",
-      "package_sha256": "8c1a33ef15b353b2a552f3da99fc9d4acbea1ff01029a9452e118e75847e4e26",
+      "package_sha256": "1318a04d671150233e0b3b01efaf235a9edc79f33f18cd2ace96b8e60dd208e6",
       "discovered_normative_references": "NFeABI Layout 1.00 (NT 2026.001 v1.00; 1 documentos descobertos)",
       "sources": [
         {
-          "official_url": "https://dfe-portal.svrs.rs.gov.br/NFABI/DownloadArquivoEstatico/?nomeArquivo=PL_NFeABI_1.00.zip\u0026sistema=NFABI\u0026tipoArquivo=2",
-          "consulted_at": "2026-11-09T13:09:16Z",
-          "published_at": "2026-09-01",
-          "artifact_sha256": "8c1a33ef15b353b2a552f3da99fc9d4acbea1ff01029a9452e118e75847e4e26",
-          "document_name": "Pacote de Schemas NFeABI 1.00",
+          "official_url": "https://dfe-portal.svrs.rs.gov.br/NFABI/DownloadArquivoEstatico/?nomeArquivo=PL_NFeABI_1.00_NT2026.001_v1.06.zip\u0026sistema=NFABI\u0026tipoArquivo=2",
+          "consulted_at": "2026-11-29T23:36:45Z",
+          "published_at": "2026-11-18",
+          "artifact_sha256": "1318a04d671150233e0b3b01efaf235a9edc79f33f18cd2ace96b8e60dd208e6",
+          "document_name": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
           "document_type": "xsd_package",
+          "version": "v1.06",
           "role": "primary_layout"
         },
         {
           "official_url": "https://dfe-portal.svrs.rs.gov.br/NFABI/DownloadArquivoEstatico/?nomeArquivo=NFeABI_NT+2026.001_Ajustes+no+Leiaute+e+nas+Regras+de+Valida%C3%A7%C3%A3o_v1.00.pdf\u0026sistema=NFABI\u0026tipoArquivo=3",
-          "consulted_at": "2026-11-09T13:09:17Z",
+          "consulted_at": "2026-11-29T23:36:45Z",
           "published_at": "2026-10-30",
           "artifact_sha256": "98cae11e3efd288a5ead4e6b455eca3ed75998ec27450c0507d9873228355d4c",
           "document_name": "Nota Técnica 2026.001 Ajustes no Leiaute e RVs",
@@ -3759,7 +3736,7 @@
       "sources": [
         {
           "official_url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/arquivos-dos-esquemas-xsd/schemas_v1-01_atualizado.zip",
-          "consulted_at": "2026-11-09T13:09:19Z",
+          "consulted_at": "2026-11-29T23:36:46Z",
           "artifact_sha256": "e17ffb5eb05ecd7e7affe770fc6c88feb4e921adc7efd9ee58b4e40865f0a296",
           "document_name": "Esquemas XSD versão 1.01 - atualizado",
           "document_type": "xsd_package",
@@ -3768,7 +3745,7 @@
         },
         {
           "official_url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-006-se-cgnfse-leiaute-nfse-via-v-1.00.pdf",
-          "consulted_at": "2026-11-09T13:09:19Z",
+          "consulted_at": "2026-11-29T23:36:46Z",
           "artifact_sha256": "1a09fbc420958f519f5476eb773c5d5f7e87ff99cbace08a9f7ed7b18221aa2f",
           "document_name": "Nota Técnica SE/CGNFS-e nº 006 - Leiaute da NFS-e Via - versão 1.00",
           "document_type": "technical_reference",
@@ -3777,7 +3754,7 @@
         },
         {
           "official_url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf",
-          "consulted_at": "2026-11-09T13:09:19Z",
+          "consulted_at": "2026-11-29T23:36:46Z",
           "artifact_sha256": "18cd169f76f7f94975f031d7d14d39baa67c42714d2f031c2b62d791589af104",
           "document_name": "Nota Técnica SE/CGNFS-e nº 010 - Leiaute da NFS-e Via e Evento de Manifestação do Adquirente - versão 1.00",
           "document_type": "technical_reference",
@@ -3988,7 +3965,7 @@
       "sources": [
         {
           "official_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/nf-e-ouro/pacote-de-esquemas-xsd_nfeouro-snnfeouro_v1-00-01.zip",
-          "consulted_at": "2026-11-09T13:09:19Z",
+          "consulted_at": "2026-11-29T23:36:46Z",
           "artifact_sha256": "13546654c8730bb5f6a794dba47e98fa57874561f7eead4595add2ae97502f9b",
           "document_name": "Pacote de Esquemas XSD da NF-e Ouro",
           "document_type": "xsd_package",
@@ -3996,7 +3973,7 @@
         },
         {
           "official_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/nf-e-ouro/manual-nf-e-ouro-v11.pdf",
-          "consulted_at": "2026-11-09T13:09:20Z",
+          "consulted_at": "2026-11-29T23:36:47Z",
           "artifact_sha256": "13821fe8228c72f67036f2f71ae52e1d8c9666dfcd395a3720de7b461a3ddabe",
           "document_name": "Manual Técnico de Orientação",
           "document_type": "technical_reference",
@@ -4110,7 +4087,7 @@
       "sources": [
         {
           "official_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/nf-e-ouro/pacote-de-esquemas-xsd_nfeouro-snnfeouro_v1-00-01.zip",
-          "consulted_at": "2026-11-09T13:09:19Z",
+          "consulted_at": "2026-11-29T23:36:46Z",
           "artifact_sha256": "13546654c8730bb5f6a794dba47e98fa57874561f7eead4595add2ae97502f9b",
           "document_name": "Pacote de Esquemas XSD da NF-e Ouro",
           "document_type": "xsd_package",
@@ -4118,7 +4095,7 @@
         },
         {
           "official_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/nf-e-ouro/manual-nf-e-ouro-v11.pdf",
-          "consulted_at": "2026-11-09T13:09:20Z",
+          "consulted_at": "2026-11-29T23:36:47Z",
           "artifact_sha256": "13821fe8228c72f67036f2f71ae52e1d8c9666dfcd395a3720de7b461a3ddabe",
           "document_name": "Manual Técnico de Orientação",
           "document_type": "technical_reference",
@@ -4232,8 +4209,8 @@
       "reference_environment": "technical_preview",
       "sources": [
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/06-arquivos-xsd-v-1-3-0.zip",
-          "consulted_at": "2026-11-09T13:09:24Z",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/06-arquivos-xsd-v-1-3-0.zip/@@download/file",
+          "consulted_at": "2026-11-29T23:36:47Z",
           "published_at": "2026-10-05",
           "artifact_sha256": "3d4de67215335e3b3186e92214ecbb8a55b501e846aba22eff59ca53e582dcdd",
           "document_name": "06-Arquivos XSD (v.1.3.0)",
@@ -4242,8 +4219,8 @@
           "role": "primary_layout"
         },
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/02-leiautes-da-dere-eventos-v-1-3-0.pdf",
-          "consulted_at": "2026-11-09T13:09:37Z",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/02-leiautes-da-dere-eventos-v-1-3-0.pdf/@@download/file",
+          "consulted_at": "2026-11-29T23:36:48Z",
           "published_at": "2026-09-05",
           "artifact_sha256": "68a889e5ab109805e660bd5ceb613a339a1d8a43749e26826f99822d480faebd",
           "document_name": "02-Leiautes da DeRE - Eventos (v.1.3.0)",
@@ -4252,8 +4229,8 @@
           "role": "validation_rules"
         },
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/03-leiautes-da-dere-anexo-i-tabelas-v-1-3-0.pdf",
-          "consulted_at": "2026-11-09T13:09:39Z",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/03-leiautes-da-dere-anexo-i-tabelas-v-1-3-0.pdf/@@download/file",
+          "consulted_at": "2026-11-29T23:36:53Z",
           "published_at": "2026-09-05",
           "artifact_sha256": "7296b225e15fb4b395a41a9413ada1190cc2229d64334bf78d7b69f0fb8019f9",
           "document_name": "03-Leiautes da DeRE - Anexo I - Tabelas (v.1.3.0)",
@@ -4262,8 +4239,8 @@
           "role": "validation_rules"
         },
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/04-leiautes-da-dere-anexo-ii-regras-de-validacao-v-1-3-0.pdf",
-          "consulted_at": "2026-11-09T13:10:31Z",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/04-leiautes-da-dere-anexo-ii-regras-de-validacao-v-1-3-0.pdf/@@download/file",
+          "consulted_at": "2026-11-29T23:37:10Z",
           "published_at": "2026-09-05",
           "artifact_sha256": "639643d2eee1282bd7a8f104c492f74342bd51293845011aae2fb0a64b742d04",
           "document_name": "04-Leiautes da DeRE - Anexo II - Regras de Validação (v.1.3.0)",
@@ -4272,8 +4249,8 @@
           "role": "validation_rules"
         },
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/05-leiautes-da-dere-historico-de-versoes-v-1-2-0.pdf",
-          "consulted_at": "2026-11-09T13:10:57Z",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/05-leiautes-da-dere-historico-de-versoes-v-1-2-0.pdf/@@download/file",
+          "consulted_at": "2026-11-29T23:37:12Z",
           "published_at": "2026-09-05",
           "artifact_sha256": "22498cbc4dd00eb0fd34ea4f74b5817e2d334451e8d88c770b7071f16d3c6bb9",
           "document_name": "05-Leiautes da DeRE - Histórico de Versões (v.1.2.0)",
@@ -4283,7 +4260,7 @@
         },
         {
           "official_url": "https://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd",
-          "consulted_at": "2026-11-09T13:11:09Z",
+          "consulted_at": "2026-11-29T23:37:12Z",
           "artifact_sha256": "d102ad3df7664c307e0c2c776ba4a90513b1969974d8a940bae1a77f9f21e15d",
           "document_name": "W3C XML Signature Core Schema",
           "document_type": "schema_dependency",
@@ -4608,22 +4585,22 @@
     {
       "family": "DeRE",
       "document_model": "DeRE",
-      "package_sha256": "d30a516b43e2e7ab640a16e59e1836ed4a6168b67eb52b2c5ba4681ca916178f",
+      "package_sha256": "b1d48cf0f9d8a7cea4173b29d7b3a01859f134e9be635f7088eaa84bd5e4e879",
       "discovered_normative_references": "Pacote oficial de produção; revisões dos eventos preservadas nos XSDs",
       "reference_environment": "production",
       "sources": [
         {
-          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/06-arquivos-xsd.zip",
-          "consulted_at": "2026-11-09T13:11:09Z",
-          "published_at": "2026-09-05",
-          "artifact_sha256": "d30a516b43e2e7ab640a16e59e1836ed4a6168b67eb52b2c5ba4681ca916178f",
+          "official_url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos/versao-atual-1/06-arquivos-xsd-producao.zip/@@download/file",
+          "consulted_at": "2026-11-29T23:37:12Z",
+          "published_at": "2026-11-11",
+          "artifact_sha256": "b1d48cf0f9d8a7cea4173b29d7b3a01859f134e9be635f7088eaa84bd5e4e879",
           "document_name": "06-Arquivos XSD (PRODUÇÃO)",
           "document_type": "xsd_package",
           "role": "primary_layout"
         },
         {
           "official_url": "https://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd",
-          "consulted_at": "2026-11-09T13:11:09Z",
+          "consulted_at": "2026-11-29T23:37:12Z",
           "artifact_sha256": "d102ad3df7664c307e0c2c776ba4a90513b1969974d8a940bae1a77f9f21e15d",
           "document_name": "W3C XML Signature Core Schema",
           "document_type": "schema_dependency",
@@ -4632,14 +4609,14 @@
       ]
     }
   ],
-  "profiles_hash": "37e339fe73c9a441c25151094909eb3806f85accc0689d6c8f969fc970eba109",
+  "profiles_hash": "7547166eb0ef3c559a6777b2b30ae92f65aef7471c4f4a8457df78dc1fa4e001",
   "schema_compatibility": null,
   "services": [
     {
       "family": "NFe",
       "model": "55",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110001_v1_00",
-      "schema": "PL_010g_v1.03/Evento/e110001_v1.00.xsd",
+      "schema": "PL_010h_v1.03/Evento/e110001_v1.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
       },
@@ -4650,7 +4627,7 @@
       "family": "NFe",
       "model": "55",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110300_v1_00",
-      "schema": "PL_010g_v1.03/Evento/e110300_v1.00.xsd",
+      "schema": "PL_010h_v1.03/Evento/e110300_v1.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
       },
@@ -4660,20 +4637,31 @@
     {
       "family": "NFe",
       "model": "55",
+      "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e412140_v1_00",
+      "schema": "PL_010h_v1.03/Evento/e412140_v1.00.xsd",
+      "roots": {
+        "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
+      },
+      "types": 64,
+      "fields": 23
+    },
+    {
+      "family": "NFe",
+      "model": "55",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/nfe_v4_00",
-      "schema": "PL_010g_v1.03/NFe/nfe_v4.00.xsd",
+      "schema": "PL_010h_v1.03/NFe/nfe_v4.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}NFe": "NFe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 253,
-      "fields": 818
+      "types": 257,
+      "fields": 831
     },
     {
       "family": "NFCe",
       "model": "65",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110001_v1_00",
-      "schema": "PL_010g_v1.03/Evento/e110001_v1.00.xsd",
+      "schema": "PL_010h_v1.03/Evento/e110001_v1.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
       },
@@ -4684,7 +4672,7 @@
       "family": "NFCe",
       "model": "65",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110300_v1_00",
-      "schema": "PL_010g_v1.03/Evento/e110300_v1.00.xsd",
+      "schema": "PL_010h_v1.03/Evento/e110300_v1.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
       },
@@ -4694,14 +4682,25 @@
     {
       "family": "NFCe",
       "model": "65",
+      "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e412140_v1_00",
+      "schema": "PL_010h_v1.03/Evento/e412140_v1.00.xsd",
+      "roots": {
+        "{http://www.portalfiscal.inf.br/nfe}detEvento": "DetEvento"
+      },
+      "types": 64,
+      "fields": 23
+    },
+    {
+      "family": "NFCe",
+      "model": "65",
       "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/nfe_v4_00",
-      "schema": "PL_010g_v1.03/NFe/nfe_v4.00.xsd",
+      "schema": "PL_010h_v1.03/NFe/nfe_v4.00.xsd",
       "roots": {
         "{http://www.portalfiscal.inf.br/nfe}NFe": "NFe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 253,
-      "fields": 818
+      "types": 257,
+      "fields": 831
     },
     {
       "family": "CTe",
@@ -8009,8 +8008,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPeTA": "BPeTA",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 231,
-      "fields": 684
+      "types": 230,
+      "fields": 682
     },
     {
       "family": "BPe",
@@ -8021,8 +8020,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPeTM": "BPeTM",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 231,
-      "fields": 684
+      "types": 230,
+      "fields": 682
     },
     {
       "family": "BPe",
@@ -8033,8 +8032,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPe": "BPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 231,
-      "fields": 684
+      "types": 230,
+      "fields": 682
     },
     {
       "family": "BPe",
@@ -8045,8 +8044,8 @@
         "{http://www.portalfiscal.inf.br/bpe}consSitBPe": "ConsSitBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 241,
-      "fields": 731
+      "types": 240,
+      "fields": 729
     },
     {
       "family": "BPe",
@@ -8152,8 +8151,8 @@
         "{http://www.portalfiscal.inf.br/bpe}bpeTMProc": "BPeTMProc",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 232,
-      "fields": 690
+      "types": 231,
+      "fields": 688
     },
     {
       "family": "BPe",
@@ -8164,8 +8163,8 @@
         "{http://www.portalfiscal.inf.br/bpe}bpeProc": "BPeProc",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 232,
-      "fields": 690
+      "types": 231,
+      "fields": 688
     },
     {
       "family": "BPe",
@@ -8188,8 +8187,8 @@
         "{http://www.portalfiscal.inf.br/bpe}retBPe": "RetBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 231,
-      "fields": 684
+      "types": 230,
+      "fields": 682
     },
     {
       "family": "BPe",
@@ -8200,8 +8199,8 @@
         "{http://www.portalfiscal.inf.br/bpe}retConsSitBPe": "RetConsSitBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 241,
-      "fields": 731
+      "types": 240,
+      "fields": 729
     },
     {
       "family": "BPe",
@@ -8235,8 +8234,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPeTA": "BPeTA",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 236,
-      "fields": 700
+      "types": 235,
+      "fields": 698
     },
     {
       "family": "BPe",
@@ -8247,8 +8246,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPeTM": "BPeTM",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 236,
-      "fields": 700
+      "types": 235,
+      "fields": 698
     },
     {
       "family": "BPe",
@@ -8259,8 +8258,8 @@
         "{http://www.portalfiscal.inf.br/bpe}BPe": "BPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 236,
-      "fields": 700
+      "types": 235,
+      "fields": 698
     },
     {
       "family": "BPe",
@@ -8271,8 +8270,8 @@
         "{http://www.portalfiscal.inf.br/bpe}consSitBPe": "ConsSitBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 246,
-      "fields": 747
+      "types": 245,
+      "fields": 745
     },
     {
       "family": "BPe",
@@ -8402,8 +8401,8 @@
         "{http://www.portalfiscal.inf.br/bpe}bpeTMProc": "BPeTMProc",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 237,
-      "fields": 706
+      "types": 236,
+      "fields": 704
     },
     {
       "family": "BPe",
@@ -8414,8 +8413,8 @@
         "{http://www.portalfiscal.inf.br/bpe}bpeProc": "BPeProc",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 237,
-      "fields": 706
+      "types": 236,
+      "fields": 704
     },
     {
       "family": "BPe",
@@ -8438,8 +8437,8 @@
         "{http://www.portalfiscal.inf.br/bpe}retBPe": "RetBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 236,
-      "fields": 700
+      "types": 235,
+      "fields": 698
     },
     {
       "family": "BPe",
@@ -8450,8 +8449,8 @@
         "{http://www.portalfiscal.inf.br/bpe}retConsSitBPe": "RetConsSitBPe",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 246,
-      "fields": 747
+      "types": 245,
+      "fields": 745
     },
     {
       "family": "BPe",
@@ -9668,8 +9667,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}NFeABI": "NFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 131,
-      "fields": 236
+      "types": 140,
+      "fields": 273
     },
     {
       "family": "NFeABI",
@@ -9680,8 +9679,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}consSitNFeABI": "ConsSitNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 109,
-      "fields": 114
+      "types": 116,
+      "fields": 140
     },
     {
       "family": "NFeABI",
@@ -9703,8 +9702,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}evApropCredIndNFeABI": "EvApropCredIndNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 119,
-      "fields": 149
+      "types": 126,
+      "fields": 175
     },
     {
       "family": "NFeABI",
@@ -9715,8 +9714,20 @@
         "{http://www.portalfiscal.inf.br/nfeabi}evCancNFeABI": "EvCancNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 119,
-      "fields": 150
+      "types": 126,
+      "fields": 176
+    },
+    {
+      "family": "NFeABI",
+      "model": "77",
+      "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/evdesfazimalienacnfeabi_v1_00",
+      "schema": "PL_NFeABI_1.00/evDesfazimAlienacNFeABI_v1.00.xsd",
+      "roots": {
+        "{http://www.portalfiscal.inf.br/nfeabi}evDesfazimAlienac": "EvDesfazimAlienac",
+        "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
+      },
+      "types": 126,
+      "fields": 177
     },
     {
       "family": "NFeABI",
@@ -9727,8 +9738,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}evPagParcelaNFeABI": "EvPagParcelaNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 119,
-      "fields": 158
+      "types": 126,
+      "fields": 184
     },
     {
       "family": "NFeABI",
@@ -9739,8 +9750,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}evento": "Evento",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 118,
-      "fields": 146
+      "types": 125,
+      "fields": 172
     },
     {
       "family": "NFeABI",
@@ -9751,8 +9762,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}procEventoNFeABI": "ProcEventoNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 118,
-      "fields": 146
+      "types": 125,
+      "fields": 172
     },
     {
       "family": "NFeABI",
@@ -9764,8 +9775,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}nfeabiProc": "NFeABIProc",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 133,
-      "fields": 242
+      "types": 142,
+      "fields": 279
     },
     {
       "family": "NFeABI",
@@ -9776,8 +9787,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}retConsSitNFeABI": "RetConsSitNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 109,
-      "fields": 114
+      "types": 116,
+      "fields": 140
     },
     {
       "family": "NFeABI",
@@ -9799,8 +9810,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}retEventoNFeABI": "RetEventoNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 118,
-      "fields": 146
+      "types": 125,
+      "fields": 172
     },
     {
       "family": "NFeABI",
@@ -9811,8 +9822,8 @@
         "{http://www.portalfiscal.inf.br/nfeabi}retNFeABI": "RetNFeABI",
         "{http://www.w3.org/2000/09/xmldsig#}Signature": "Signature"
       },
-      "types": 104,
-      "fields": 96
+      "types": 111,
+      "fields": 122
     },
     {
       "family": "NFSeVia",
@@ -11020,10 +11031,10 @@
     {
       "family": "DeRE",
       "model": "DeRE",
-      "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtpgcc_v1_0_3",
-      "schema": "evtPGCC-v1_0_3.xsd",
+      "import_path": "github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtpgcc_v1_0_4",
+      "schema": "evtPGCC-v1_0_4.xsd",
       "roots": {
-        "{http://www.dere.gov.br/schemas/evtPGCC/v1_0_3}DeRE": "DeRE",
+        "{http://www.dere.gov.br/schemas/evtPGCC/v1_0_4}DeRE": "DeRE",
         "{http://www.w3.org/2000/09/xmldsig#}CanonicalizationMethod": "CanonicalizationMethod",
         "{http://www.w3.org/2000/09/xmldsig#}DSAKeyValue": "DSAKeyValue",
         "{http://www.w3.org/2000/09/xmldsig#}DigestMethod": "DigestMethod",

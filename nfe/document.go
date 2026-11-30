@@ -718,8 +718,7 @@ type IBSCBS struct {
 }
 
 // GTribSN contém a tributação do IBS/CBS do item pelo Simples Nacional,
-// conforme a NT 2026.005 v1.00. O modelo é derivado da nota; o XSD 010g v1.03
-// ainda não declara este grupo.
+// conforme a NT 2026.005 v1.00 e o pacote oficial PL_010h v1.03.
 type GTribSN struct {
 	GIBSSN *GIBSSN `xml:"gIBSSN,omitempty" json:"gIBSSN,omitempty"`
 	GCBSSN *GCBSSN `xml:"gCBSSN" json:"gCBSSN"`

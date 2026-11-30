@@ -1,13 +1,11 @@
 // Package dere implementa os contratos e tipos normativos da Declaração de Regimes Específicos (DeRE).
 //
-// AVISO TÉCNICO NORMATIVO (Data de Referência: 24/10/2026):
+// REFERÊNCIA TÉCNICA NORMATIVA (Data de Referência: 16/11/2026):
 // A Declaração de Regimes Específicos (DeRE) foi instituída pela Reforma Tributária do Consumo (Lei Complementar nº 214/2025,
 // arts. 165 a 240) para apuração de regimes diferenciados, monofásicos e favorecidos (combustíveis, serviços financeiros,
 // bens imóveis, planos de saúde, hotelaria e parques temáticos).
-// O cronograma normativo publicado pela Receita Federal do Brasil (RFB) estabelece a entrega obrigatória a partir de Novembro/2026.
-// O pacote oficial de Schemas XML (XSDs) ainda não foi disponibilizado para download público no Portal da RFB até a presente data.
-// Este pacote implementa os tipos de dados fundamentais, estruturas canônicas e contratos normativos definidos na Lei Complementar,
-// permitindo a interoperabilidade e conformidade antecipada com as regras de apuração do IBS e da CBS.
+// Os bindings são vinculados aos XSDs oficiais de produção publicados pela RFB em 11/11/2026. O manifesto normativo registra
+// individualmente as revisões dos eventos e o SHA-256 exato do pacote oficial utilizado nesta geração.
 package dere
 
 import (

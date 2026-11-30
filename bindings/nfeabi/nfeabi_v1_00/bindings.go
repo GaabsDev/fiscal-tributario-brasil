@@ -39,9 +39,11 @@ type TCOrgaoIBGE string
 type TCadastroImovel struct {
 	CCIB     *string `xml:"http://www.portalfiscal.inf.br/nfeabi cCIB,omitempty" json:"cCIB,omitempty"`
 	IndIPTU  *string `xml:"http://www.portalfiscal.inf.br/nfeabi indIPTU,omitempty" json:"indIPTU,omitempty"`
-	NIptu    *string `xml:"http://www.portalfiscal.inf.br/nfeabi nIptu,omitempty" json:"nIptu,omitempty"`
-	IndIncra *string `xml:"http://www.portalfiscal.inf.br/nfeabi indIncra,omitempty" json:"indIncra,omitempty"`
-	NIncra   *string `xml:"http://www.portalfiscal.inf.br/nfeabi nIncra,omitempty" json:"nIncra,omitempty"`
+	NIPTU    *string `xml:"http://www.portalfiscal.inf.br/nfeabi nIPTU,omitempty" json:"nIPTU,omitempty"`
+	IndINCRA *string `xml:"http://www.portalfiscal.inf.br/nfeabi indINCRA,omitempty" json:"indINCRA,omitempty"`
+	NINCRA   *string `xml:"http://www.portalfiscal.inf.br/nfeabi nINCRA,omitempty" json:"nINCRA,omitempty"`
+	IndRIP   *string `xml:"http://www.portalfiscal.inf.br/nfeabi indRIP,omitempty" json:"indRIP,omitempty"`
+	NRIP     *string `xml:"http://www.portalfiscal.inf.br/nfeabi nRIP,omitempty" json:"nRIP,omitempty"`
 }
 
 type TChDFe string
@@ -181,6 +183,11 @@ type TGCBS struct {
 	VCBS TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vCBS" json:"vCBS"`
 }
 
+type TGCBSTransic struct {
+	PCBS TDec0304 `xml:"http://www.portalfiscal.inf.br/nfeabi pCBS" json:"pCBS"`
+	VCBS TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vCBS" json:"vCBS"`
+}
+
 type TGCompraGov struct {
 	TpEnteGov string     `xml:"http://www.portalfiscal.inf.br/nfeabi tpEnteGov" json:"tpEnteGov"`
 	PRedutor  TDec030204 `xml:"http://www.portalfiscal.inf.br/nfeabi pRedutor" json:"pRedutor"`
@@ -197,8 +204,14 @@ type TGEstornoCred struct {
 	VCBSEstCred TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vCBSEstCred" json:"vCBSEstCred"`
 }
 
+type TGExigSusp struct {
+	TpSusp    string `xml:"http://www.portalfiscal.inf.br/nfeabi tpSusp" json:"tpSusp"`
+	NProcesso string `xml:"http://www.portalfiscal.inf.br/nfeabi nProcesso" json:"nProcesso"`
+}
+
 type TGIBSCBS struct {
-	VOperacIndiv    TDec1302         `xml:"http://www.portalfiscal.inf.br/nfeabi vOperacIndiv" json:"vOperacIndiv"`
+	GInfPagAntecip  *TGInfPagAntecip `xml:"http://www.portalfiscal.inf.br/nfeabi gInfPagAntecip,omitempty" json:"gInfPagAntecip,omitempty"`
+	VOperacIndiv    *TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vOperacIndiv,omitempty" json:"vOperacIndiv,omitempty"`
 	VTornaIndiv     *TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vTornaIndiv,omitempty" json:"vTornaIndiv,omitempty"`
 	VRedAjusteIndiv *TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vRedAjusteIndiv,omitempty" json:"vRedAjusteIndiv,omitempty"`
 	VRedSocialIndiv *TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vRedSocialIndiv,omitempty" json:"vRedSocialIndiv,omitempty"`
@@ -209,9 +222,26 @@ type TGIBSCBS struct {
 	GTribCompraGov  *TGTribCompraGov `xml:"http://www.portalfiscal.inf.br/nfeabi gTribCompraGov,omitempty" json:"gTribCompraGov,omitempty"`
 }
 
+type TGIBSCBSTransic struct {
+	CNPJIncImob  TCNPJ           `xml:"http://www.portalfiscal.inf.br/nfeabi CNPJIncImob" json:"CNPJIncImob"`
+	DtRecUni     *TDate          `xml:"http://www.portalfiscal.inf.br/nfeabi dtRecUni,omitempty" json:"dtRecUni,omitempty"`
+	VRecRecebRET TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vRecRecebRET" json:"vRecRecebRET"`
+	VRecFinRET   TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vRecFinRET" json:"vRecFinRET"`
+	VRecTotal    TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vRecTotal" json:"vRecTotal"`
+	VBC          TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi vBC" json:"vBC"`
+	GIBSUF       TGIBSUFTransic  `xml:"http://www.portalfiscal.inf.br/nfeabi gIBSUF" json:"gIBSUF"`
+	GIBSMun      TGIBSMunTransic `xml:"http://www.portalfiscal.inf.br/nfeabi gIBSMun" json:"gIBSMun"`
+	GCBS         TGCBSTransic    `xml:"http://www.portalfiscal.inf.br/nfeabi gCBS" json:"gCBS"`
+}
+
 type TGIBSMun struct {
 	PIBSMun TDec0304 `xml:"http://www.portalfiscal.inf.br/nfeabi pIBSMun" json:"pIBSMun"`
 	GRed    TGRed    `xml:"http://www.portalfiscal.inf.br/nfeabi gRed" json:"gRed"`
+	VIBSMun TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vIBSMun" json:"vIBSMun"`
+}
+
+type TGIBSMunTransic struct {
+	PIBSMun TDec0304 `xml:"http://www.portalfiscal.inf.br/nfeabi pIBSMun" json:"pIBSMun"`
 	VIBSMun TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vIBSMun" json:"vIBSMun"`
 }
 
@@ -221,15 +251,35 @@ type TGIBSUF struct {
 	VIBSUF TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vIBSUF" json:"vIBSUF"`
 }
 
+type TGIBSUFTransic struct {
+	PIBSUF TDec0304 `xml:"http://www.portalfiscal.inf.br/nfeabi pIBSUF" json:"pIBSUF"`
+	VIBSUF TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vIBSUF" json:"vIBSUF"`
+}
+
 type TGIncorpLote struct {
 	IndIncorpLote string  `xml:"http://www.portalfiscal.inf.br/nfeabi indIncorpLote" json:"indIncorpLote"`
 	CNPJempImob   *TCNPJ  `xml:"http://www.portalfiscal.inf.br/nfeabi CNPJempImob,omitempty" json:"CNPJempImob,omitempty"`
 	CCIBObra      *string `xml:"http://www.portalfiscal.inf.br/nfeabi cCIBObra,omitempty" json:"cCIBObra,omitempty"`
+	CNO           *string `xml:"http://www.portalfiscal.inf.br/nfeabi CNO,omitempty" json:"CNO,omitempty"`
+}
+
+type TGInfPagAntecip struct {
+	VPagAntecip    TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vPagAntecip" json:"vPagAntecip"`
+	DtPagAntecip   TDate    `xml:"http://www.portalfiscal.inf.br/nfeabi dtPagAntecip" json:"dtPagAntecip"`
+	IndCNPJempImob string   `xml:"http://www.portalfiscal.inf.br/nfeabi indCNPJempImob" json:"indCNPJempImob"`
+	CNPJempImob    *TCNPJ   `xml:"http://www.portalfiscal.inf.br/nfeabi CNPJempImob,omitempty" json:"CNPJempImob,omitempty"`
 }
 
 type TGInfTrib struct {
 	GCompraGov *TGCompraGov `xml:"http://www.portalfiscal.inf.br/nfeabi gCompraGov,omitempty" json:"gCompraGov,omitempty"`
 	IBSCBS     TIBSCBS      `xml:"http://www.portalfiscal.inf.br/nfeabi IBSCBS" json:"IBSCBS"`
+}
+
+type TGInfTribTransic struct {
+	CNPJ   *TCNPJ         `xml:"http://www.portalfiscal.inf.br/nfeabi CNPJ,omitempty" json:"CNPJ,omitempty"`
+	CPF    *TCPF          `xml:"http://www.portalfiscal.inf.br/nfeabi CPF,omitempty" json:"CPF,omitempty"`
+	XNome  string         `xml:"http://www.portalfiscal.inf.br/nfeabi xNome" json:"xNome"`
+	IBSCBS TIBSCBSTransic `xml:"http://www.portalfiscal.inf.br/nfeabi IBSCBS" json:"IBSCBS"`
 }
 
 type TGIntermedCorret struct {
@@ -244,6 +294,10 @@ type TGModNat struct {
 	ModOper string  `xml:"http://www.portalfiscal.inf.br/nfeabi modOper" json:"modOper"`
 	NatOper string  `xml:"http://www.portalfiscal.inf.br/nfeabi natOper" json:"natOper"`
 	DetOper *string `xml:"http://www.portalfiscal.inf.br/nfeabi detOper,omitempty" json:"detOper,omitempty"`
+}
+
+type TGPagAntecipado struct {
+	ChNFePagAnt []TChNFeABI `xml:"http://www.portalfiscal.inf.br/nfeabi chNFePagAnt,omitempty" json:"chNFePagAnt,omitempty"`
 }
 
 type TGRed struct {
@@ -275,6 +329,13 @@ type TIBSCBS struct {
 	GEstornoCred *TGEstornoCred `xml:"http://www.portalfiscal.inf.br/nfeabi gEstornoCred,omitempty" json:"gEstornoCred,omitempty"`
 }
 
+type TIBSCBSTransic struct {
+	CST            string          `xml:"http://www.portalfiscal.inf.br/nfeabi CST" json:"CST"`
+	CClassTrib     string          `xml:"http://www.portalfiscal.inf.br/nfeabi cClassTrib" json:"cClassTrib"`
+	GExigSusp      *TGExigSusp     `xml:"http://www.portalfiscal.inf.br/nfeabi gExigSusp,omitempty" json:"gExigSusp,omitempty"`
+	GIBSCBSTransic TGIBSCBSTransic `xml:"http://www.portalfiscal.inf.br/nfeabi gIBSCBSTransic" json:"gIBSCBSTransic"`
+}
+
 type TIPv4 string
 
 type TIde struct {
@@ -286,12 +347,13 @@ type TIde struct {
 	DhEmi        TDateTimeUTC `xml:"http://www.portalfiscal.inf.br/nfeabi dhEmi" json:"dhEmi"`
 	TpNF         string       `xml:"http://www.portalfiscal.inf.br/nfeabi tpNF" json:"tpNF"`
 	TpImp        string       `xml:"http://www.portalfiscal.inf.br/nfeabi tpImp" json:"tpImp"`
-	GModNat      TGModNat     `xml:"http://www.portalfiscal.inf.br/nfeabi gModNat" json:"gModNat"`
+	GModNat      *TGModNat    `xml:"http://www.portalfiscal.inf.br/nfeabi gModNat,omitempty" json:"gModNat,omitempty"`
 	TpEmis       string       `xml:"http://www.portalfiscal.inf.br/nfeabi tpEmis" json:"tpEmis"`
 	NSiteAutoriz string       `xml:"http://www.portalfiscal.inf.br/nfeabi nSiteAutoriz" json:"nSiteAutoriz"`
 	CDV          string       `xml:"http://www.portalfiscal.inf.br/nfeabi cDV" json:"cDV"`
 	TpAmb        TAmb         `xml:"http://www.portalfiscal.inf.br/nfeabi tpAmb" json:"tpAmb"`
 	FinNFe       string       `xml:"http://www.portalfiscal.inf.br/nfeabi finNFe" json:"finNFe"`
+	TpPagAnt     *string      `xml:"http://www.portalfiscal.inf.br/nfeabi tpPagAnt,omitempty" json:"tpPagAnt,omitempty"`
 	ProcEmi      string       `xml:"http://www.portalfiscal.inf.br/nfeabi procEmi" json:"procEmi"`
 	VerProc      string       `xml:"http://www.portalfiscal.inf.br/nfeabi verProc" json:"verProc"`
 	GCont        *TGCont      `xml:"http://www.portalfiscal.inf.br/nfeabi gCont,omitempty" json:"gCont,omitempty"`
@@ -302,17 +364,17 @@ type TIe string
 type TIeDest string
 
 type TImovel struct {
-	Tipo             string           `xml:"http://www.portalfiscal.inf.br/nfeabi tipo" json:"tipo"`
-	Cadastro         *TCadastroImovel `xml:"http://www.portalfiscal.inf.br/nfeabi cadastro,omitempty" json:"cadastro,omitempty"`
-	EspImovel        string           `xml:"http://www.portalfiscal.inf.br/nfeabi espImovel" json:"espImovel"`
-	XOutrosEspecies  *string          `xml:"http://www.portalfiscal.inf.br/nfeabi xOutrosEspecies,omitempty" json:"xOutrosEspecies,omitempty"`
-	Enquadramento    *string          `xml:"http://www.portalfiscal.inf.br/nfeabi enquadramento,omitempty" json:"enquadramento,omitempty"`
-	EnderImovel      TEndereco        `xml:"http://www.portalfiscal.inf.br/nfeabi enderImovel" json:"enderImovel"`
-	ObsLocalImovel   *string          `xml:"http://www.portalfiscal.inf.br/nfeabi obsLocalImovel,omitempty" json:"obsLocalImovel,omitempty"`
-	AreaTotal        *TDec1302        `xml:"http://www.portalfiscal.inf.br/nfeabi areaTotal,omitempty" json:"areaTotal,omitempty"`
-	UAreaTotal       *string          `xml:"http://www.portalfiscal.inf.br/nfeabi uAreaTotal,omitempty" json:"uAreaTotal,omitempty"`
-	CartorioRegistro *string          `xml:"http://www.portalfiscal.inf.br/nfeabi cartorioRegistro,omitempty" json:"cartorioRegistro,omitempty"`
-	MatricTransc     *string          `xml:"http://www.portalfiscal.inf.br/nfeabi matricTransc,omitempty" json:"matricTransc,omitempty"`
+	Tipo             string          `xml:"http://www.portalfiscal.inf.br/nfeabi tipo" json:"tipo"`
+	Cadastro         TCadastroImovel `xml:"http://www.portalfiscal.inf.br/nfeabi cadastro" json:"cadastro"`
+	EspImovel        string          `xml:"http://www.portalfiscal.inf.br/nfeabi espImovel" json:"espImovel"`
+	XOutrosEspecies  *string         `xml:"http://www.portalfiscal.inf.br/nfeabi xOutrosEspecies,omitempty" json:"xOutrosEspecies,omitempty"`
+	Enquadramento    string          `xml:"http://www.portalfiscal.inf.br/nfeabi enquadramento" json:"enquadramento"`
+	EnderImovel      TEndereco       `xml:"http://www.portalfiscal.inf.br/nfeabi enderImovel" json:"enderImovel"`
+	ObsLocalImovel   *string         `xml:"http://www.portalfiscal.inf.br/nfeabi obsLocalImovel,omitempty" json:"obsLocalImovel,omitempty"`
+	AreaTotal        *TDec1302       `xml:"http://www.portalfiscal.inf.br/nfeabi areaTotal,omitempty" json:"areaTotal,omitempty"`
+	UAreaTotal       *string         `xml:"http://www.portalfiscal.inf.br/nfeabi uAreaTotal,omitempty" json:"uAreaTotal,omitempty"`
+	CartorioRegistro *string         `xml:"http://www.portalfiscal.inf.br/nfeabi cartorioRegistro,omitempty" json:"cartorioRegistro,omitempty"`
+	MatricTransc     *string         `xml:"http://www.portalfiscal.inf.br/nfeabi matricTransc,omitempty" json:"matricTransc,omitempty"`
 }
 
 type TInfAdic struct {
@@ -323,21 +385,23 @@ type TInfAdic struct {
 }
 
 type TInfNFeABI struct {
-	Versao     TVerNFeABI    `xml:"versao,attr" json:"versao"`
-	ID         ID            `xml:"Id,attr" json:"Id"`
-	Ide        TIde          `xml:"http://www.portalfiscal.inf.br/nfeabi ide" json:"ide"`
-	NFref      []TNFref      `xml:"http://www.portalfiscal.inf.br/nfeabi NFref,omitempty" json:"NFref,omitempty"`
-	Emit       TEmit         `xml:"http://www.portalfiscal.inf.br/nfeabi emit" json:"emit"`
-	Transmit   []TTransmit   `xml:"http://www.portalfiscal.inf.br/nfeabi transmit,omitempty" json:"transmit,omitempty"`
-	Adquirente []TAdquirente `xml:"http://www.portalfiscal.inf.br/nfeabi adquirente,omitempty" json:"adquirente,omitempty"`
-	Imovel     TImovel       `xml:"http://www.portalfiscal.inf.br/nfeabi imovel" json:"imovel"`
-	AutXML     []TAutXML     `xml:"http://www.portalfiscal.inf.br/nfeabi autXML,omitempty" json:"autXML,omitempty"`
-	InfOper    TInfOper      `xml:"http://www.portalfiscal.inf.br/nfeabi infOper" json:"infOper"`
-	GInfTrib   TGInfTrib     `xml:"http://www.portalfiscal.inf.br/nfeabi gInfTrib" json:"gInfTrib"`
-	Pag        *TPag         `xml:"http://www.portalfiscal.inf.br/nfeabi pag,omitempty" json:"pag,omitempty"`
-	Total      *TTotal       `xml:"http://www.portalfiscal.inf.br/nfeabi total,omitempty" json:"total,omitempty"`
-	InfAdic    *TInfAdic     `xml:"http://www.portalfiscal.inf.br/nfeabi infAdic,omitempty" json:"infAdic,omitempty"`
-	InfRespTec TInfRespTec   `xml:"http://www.portalfiscal.inf.br/nfeabi infRespTec" json:"infRespTec"`
+	Versao          TVerNFeABI        `xml:"versao,attr" json:"versao"`
+	ID              ID                `xml:"Id,attr" json:"Id"`
+	Ide             TIde              `xml:"http://www.portalfiscal.inf.br/nfeabi ide" json:"ide"`
+	NFref           []TNFref          `xml:"http://www.portalfiscal.inf.br/nfeabi NFref,omitempty" json:"NFref,omitempty"`
+	GPagAntecipado  *TGPagAntecipado  `xml:"http://www.portalfiscal.inf.br/nfeabi gPagAntecipado,omitempty" json:"gPagAntecipado,omitempty"`
+	Emit            TEmit             `xml:"http://www.portalfiscal.inf.br/nfeabi emit" json:"emit"`
+	Transmit        []TTransmit       `xml:"http://www.portalfiscal.inf.br/nfeabi transmit,omitempty" json:"transmit,omitempty"`
+	Adquirente      []TAdquirente     `xml:"http://www.portalfiscal.inf.br/nfeabi adquirente,omitempty" json:"adquirente,omitempty"`
+	Imovel          *TImovel          `xml:"http://www.portalfiscal.inf.br/nfeabi imovel,omitempty" json:"imovel,omitempty"`
+	AutXML          []TAutXML         `xml:"http://www.portalfiscal.inf.br/nfeabi autXML,omitempty" json:"autXML,omitempty"`
+	InfOper         *TInfOper         `xml:"http://www.portalfiscal.inf.br/nfeabi infOper,omitempty" json:"infOper,omitempty"`
+	GInfTrib        *TGInfTrib        `xml:"http://www.portalfiscal.inf.br/nfeabi gInfTrib,omitempty" json:"gInfTrib,omitempty"`
+	GInfTribTransic *TGInfTribTransic `xml:"http://www.portalfiscal.inf.br/nfeabi gInfTribTransic,omitempty" json:"gInfTribTransic,omitempty"`
+	Pag             *TPag             `xml:"http://www.portalfiscal.inf.br/nfeabi pag,omitempty" json:"pag,omitempty"`
+	Total           *TTotal           `xml:"http://www.portalfiscal.inf.br/nfeabi total,omitempty" json:"total,omitempty"`
+	InfAdic         *TInfAdic         `xml:"http://www.portalfiscal.inf.br/nfeabi infAdic,omitempty" json:"infAdic,omitempty"`
+	InfRespTec      TInfRespTec       `xml:"http://www.portalfiscal.inf.br/nfeabi infRespTec" json:"infRespTec"`
 }
 
 type TInfNFeSupl struct {
@@ -416,7 +480,7 @@ type TProtNFeABIInfProt struct {
 	VerAplic string           `xml:"http://www.portalfiscal.inf.br/nfeabi verAplic" json:"verAplic"`
 	ChNFeABI TChNFeABI        `xml:"http://www.portalfiscal.inf.br/nfeabi chNFeABI" json:"chNFeABI"`
 	DhRecbto TDateTimeUTC     `xml:"http://www.portalfiscal.inf.br/nfeabi dhRecbto" json:"dhRecbto"`
-	NProt    *string          `xml:"http://www.portalfiscal.inf.br/nfeabi nProt,omitempty" json:"nProt,omitempty"`
+	NProt    *TProt           `xml:"http://www.portalfiscal.inf.br/nfeabi nProt,omitempty" json:"nProt,omitempty"`
 	DigVal   *DigestValueType `xml:"http://www.portalfiscal.inf.br/nfeabi digVal,omitempty" json:"digVal,omitempty"`
 	CStat    string           `xml:"http://www.portalfiscal.inf.br/nfeabi cStat" json:"cStat"`
 	XMotivo  string           `xml:"http://www.portalfiscal.inf.br/nfeabi xMotivo" json:"xMotivo"`
@@ -450,10 +514,10 @@ type TStat string
 type TString string
 
 type TTotal struct {
-	VTotalOperacao TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vTotalOperacao" json:"vTotalOperacao"`
-	VOperacIndiv   TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vOperacIndiv" json:"vOperacIndiv"`
-	TribTot        TTribTot `xml:"http://www.portalfiscal.inf.br/nfeabi tribTot" json:"tribTot"`
-	VNF            TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vNF" json:"vNF"`
+	VTotalOperacao *TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vTotalOperacao,omitempty" json:"vTotalOperacao,omitempty"`
+	VOperacIndiv   *TDec1302 `xml:"http://www.portalfiscal.inf.br/nfeabi vOperacIndiv,omitempty" json:"vOperacIndiv,omitempty"`
+	TribTot        TTribTot  `xml:"http://www.portalfiscal.inf.br/nfeabi tribTot" json:"tribTot"`
+	VNF            TDec1302  `xml:"http://www.portalfiscal.inf.br/nfeabi vNF" json:"vNF"`
 }
 
 type TTransmit struct {

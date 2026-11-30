@@ -733,7 +733,7 @@ type EvApropriaCredPresContent struct {
 	CCredPres    string                                 `xml:"http://www.portalfiscal.inf.br/cte cCredPres" json:"cCredPres"`
 	GIBSCredPres *EvApropriaCredPresContentGIBSCredPres `xml:"http://www.portalfiscal.inf.br/cte gIBSCredPres,omitempty" json:"gIBSCredPres,omitempty"`
 	GCBSCredPres *EvApropriaCredPresContentGCBSCredPres `xml:"http://www.portalfiscal.inf.br/cte gCBSCredPres,omitempty" json:"gCBSCredPres,omitempty"`
-	XDecPag      string                                 `xml:"http://www.portalfiscal.inf.br/cte xDecPag" json:"xDecPag"`
+	XDecPag      *string                                `xml:"http://www.portalfiscal.inf.br/cte xDecPag,omitempty" json:"xDecPag,omitempty"`
 }
 
 // EvApropriaCredPres represents the global element {http://www.portalfiscal.inf.br/cte}evApropriaCredPres.

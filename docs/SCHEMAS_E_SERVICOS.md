@@ -6,12 +6,14 @@ Requer `xmllint` (libxml2) para validação XSD. A validação estrutural não v
 
 | Família | Modelo | Schema | Importação Go |
 | --- | --- | --- | --- |
-| NFe | 55 | PL_010g_v1.03/Evento/e110001_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110001_v1_00` |
-| NFe | 55 | PL_010g_v1.03/Evento/e110300_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110300_v1_00` |
-| NFe | 55 | PL_010g_v1.03/NFe/nfe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/nfe_v4_00` |
-| NFCe | 65 | PL_010g_v1.03/Evento/e110001_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110001_v1_00` |
-| NFCe | 65 | PL_010g_v1.03/Evento/e110300_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110300_v1_00` |
-| NFCe | 65 | PL_010g_v1.03/NFe/nfe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/nfe_v4_00` |
+| NFe | 55 | PL_010h_v1.03/Evento/e110001_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110001_v1_00` |
+| NFe | 55 | PL_010h_v1.03/Evento/e110300_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e110300_v1_00` |
+| NFe | 55 | PL_010h_v1.03/Evento/e412140_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/e412140_v1_00` |
+| NFe | 55 | PL_010h_v1.03/NFe/nfe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfe/nfe_v4_00` |
+| NFCe | 65 | PL_010h_v1.03/Evento/e110001_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110001_v1_00` |
+| NFCe | 65 | PL_010h_v1.03/Evento/e110300_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e110300_v1_00` |
+| NFCe | 65 | PL_010h_v1.03/Evento/e412140_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/e412140_v1_00` |
+| NFCe | 65 | PL_010h_v1.03/NFe/nfe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfce/nfe_v4_00` |
 | CTe | 57 | PL_CTe_400_NT2026.004 RTC_1.01/GTVe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/cte/gtve_v4_00` |
 | CTe | 57 | PL_CTe_400_NT2026.004 RTC_1.01/consSitCTe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/cte/conssitcte_v4_00` |
 | CTe | 57 | PL_CTe_400_NT2026.004 RTC_1.01/consStatServCTe_v4.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/cte/consstatservcte_v4_00` |
@@ -424,6 +426,7 @@ Requer `xmllint` (libxml2) para validação XSD. A validação estrutural não v
 | NFeABI | 77 | PL_NFeABI_1.00/consStatServNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/consstatservnfeabi_v1_00` |
 | NFeABI | 77 | PL_NFeABI_1.00/evApropCredIndNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/evapropcredindnfeabi_v1_00` |
 | NFeABI | 77 | PL_NFeABI_1.00/evCancNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/evcancnfeabi_v1_00` |
+| NFeABI | 77 | PL_NFeABI_1.00/evDesfazimAlienacNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/evdesfazimalienacnfeabi_v1_00` |
 | NFeABI | 77 | PL_NFeABI_1.00/evPagParcelaNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/evpagparcelanfeabi_v1_00` |
 | NFeABI | 77 | PL_NFeABI_1.00/eventoNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/eventonfeabi_v1_00` |
 | NFeABI | 77 | PL_NFeABI_1.00/procEventoNFeABI_v1.00.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/nfeabi/proceventonfeabi_v1_00` |
@@ -473,7 +476,7 @@ Requer `xmllint` (libxml2) para validação XSD. A validação estrutural não v
 | DeRE | DeRE | retornoLoteDere-v1_0_1.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_previa/retornolotedere_v1_0_1` |
 | DeRE | DeRE | envioLoteDere-v1_0_1.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/enviolotedere_v1_0_1` |
 | DeRE | DeRE | evtInfoContrib-v1_0_1.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtinfocontrib_v1_0_1` |
-| DeRE | DeRE | evtPGCC-v1_0_3.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtpgcc_v1_0_3` |
+| DeRE | DeRE | evtPGCC-v1_0_4.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtpgcc_v1_0_4` |
 | DeRE | DeRE | evtRetornoTabela-v1_0_1.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/evtretornotabela_v1_0_1` |
 | DeRE | DeRE | retornoLoteDere-v1_0_1.xsd | `github.com/GaabsDev/fiscal-tributario-brasil/bindings/dere_producao/retornolotedere_v1_0_1` |
 

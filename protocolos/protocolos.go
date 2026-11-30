@@ -154,8 +154,8 @@ type DetEvento struct {
 
 // DetEventoTributacaoSimplesNacional representa somente a parte específica
 // do evento 412140, descrita pela NT 2026.005 v1.00. O evento será gerado pela
-// Administração Tributária; estes tipos servem para leitura e auditoria. A NT
-// informa implementação futura e o XSD e412140_v1.00 ainda não foi publicado.
+// Administração Tributária; estes tipos servem para leitura e auditoria e são
+// validados pelo e412140_v1.00.xsd incluído no PL_010h v1.03.
 type DetEventoTributacaoSimplesNacional struct {
 	XMLName     xml.Name      `xml:"http://www.portalfiscal.inf.br/nfe detEvento" json:"-"`
 	Versao      string        `xml:"versao,attr" json:"versao"`

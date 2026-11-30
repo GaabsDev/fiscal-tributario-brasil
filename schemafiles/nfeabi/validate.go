@@ -16,18 +16,19 @@ import (
 //go:embed all:data
 var schemas embed.FS
 var allowedSchemas = map[string]bool{"PL_NFeABI_1.00/NFeABI_v1.00.xsd": true,
-	"PL_NFeABI_1.00/consSitNFeABI_v1.00.xsd":         true,
-	"PL_NFeABI_1.00/consStatServNFeABI_v1.00.xsd":    true,
-	"PL_NFeABI_1.00/evApropCredIndNFeABI_v1.00.xsd":  true,
-	"PL_NFeABI_1.00/evCancNFeABI_v1.00.xsd":          true,
-	"PL_NFeABI_1.00/evPagParcelaNFeABI_v1.00.xsd":    true,
-	"PL_NFeABI_1.00/eventoNFeABI_v1.00.xsd":          true,
-	"PL_NFeABI_1.00/procEventoNFeABI_v1.00.xsd":      true,
-	"PL_NFeABI_1.00/procNFeABI_v1.00.xsd":            true,
-	"PL_NFeABI_1.00/retConsSitNFeABI_v1.00.xsd":      true,
-	"PL_NFeABI_1.00/retConsStatServNFeABI_v1.00.xsd": true,
-	"PL_NFeABI_1.00/retEventoNFeABI_v1.00.xsd":       true,
-	"PL_NFeABI_1.00/retNFeABI_v1.00.xsd":             true,
+	"PL_NFeABI_1.00/consSitNFeABI_v1.00.xsd":           true,
+	"PL_NFeABI_1.00/consStatServNFeABI_v1.00.xsd":      true,
+	"PL_NFeABI_1.00/evApropCredIndNFeABI_v1.00.xsd":    true,
+	"PL_NFeABI_1.00/evCancNFeABI_v1.00.xsd":            true,
+	"PL_NFeABI_1.00/evDesfazimAlienacNFeABI_v1.00.xsd": true,
+	"PL_NFeABI_1.00/evPagParcelaNFeABI_v1.00.xsd":      true,
+	"PL_NFeABI_1.00/eventoNFeABI_v1.00.xsd":            true,
+	"PL_NFeABI_1.00/procEventoNFeABI_v1.00.xsd":        true,
+	"PL_NFeABI_1.00/procNFeABI_v1.00.xsd":              true,
+	"PL_NFeABI_1.00/retConsSitNFeABI_v1.00.xsd":        true,
+	"PL_NFeABI_1.00/retConsStatServNFeABI_v1.00.xsd":   true,
+	"PL_NFeABI_1.00/retEventoNFeABI_v1.00.xsd":         true,
+	"PL_NFeABI_1.00/retNFeABI_v1.00.xsd":               true,
 }
 
 func digest(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }

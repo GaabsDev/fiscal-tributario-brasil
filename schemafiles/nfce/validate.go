@@ -15,9 +15,10 @@ import (
 
 //go:embed all:data
 var schemas embed.FS
-var allowedSchemas = map[string]bool{"PL_010g_v1.03/Evento/e110001_v1.00.xsd": true,
-	"PL_010g_v1.03/Evento/e110300_v1.00.xsd": true,
-	"PL_010g_v1.03/NFe/nfe_v4.00.xsd":        true,
+var allowedSchemas = map[string]bool{"PL_010h_v1.03/Evento/e110001_v1.00.xsd": true,
+	"PL_010h_v1.03/Evento/e110300_v1.00.xsd": true,
+	"PL_010h_v1.03/Evento/e412140_v1.00.xsd": true,
+	"PL_010h_v1.03/NFe/nfe_v4.00.xsd":        true,
 }
 
 func digest(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }

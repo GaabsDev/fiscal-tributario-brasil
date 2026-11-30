@@ -304,6 +304,31 @@ func (e TProcEmi) Validate() error {
 	}
 }
 
+// TRBSN representa a enumeração do tipo XSD TRBSN.
+// Tipo de Receita Bruta do SN
+type TRBSN string
+
+const (
+	TRBSN_V0 TRBSN = "0"
+	TRBSN_V1 TRBSN = "1"
+	TRBSN_V2 TRBSN = "2"
+	TRBSN_V3 TRBSN = "3"
+	TRBSN_V4 TRBSN = "4"
+	TRBSN_V5 TRBSN = "5"
+	TRBSN_V9 TRBSN = "9"
+)
+
+func (e TRBSN) String() string { return string(e) }
+
+func (e TRBSN) Validate() error {
+	switch e {
+	case TRBSN_V0, TRBSN_V1, TRBSN_V2, TRBSN_V3, TRBSN_V4, TRBSN_V5, TRBSN_V9:
+		return nil
+	default:
+		return fmt.Errorf("TRBSN inválido: '%s'", e)
+	}
+}
+
 // TTpCredPresIBSZFM representa a enumeração do tipo XSD TTpCredPresIBSZFM.
 // Tipo de classificação do Crédito Presumido IBS ZFM
 type TTpCredPresIBSZFM string

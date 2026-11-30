@@ -9,7 +9,7 @@ import (
 
 // ValidateXML uses the unmodified captured official schema.
 func ValidateXML(ctx context.Context, document []byte) error {
-	return nfe.Validate(ctx, "PL_010g_v1.03/NFe/nfe_v4.00.xsd", document)
+	return nfe.Validate(ctx, "PL_010h_v1.03/NFe/nfe_v4.00.xsd", document)
 }
 
 // Parse validates against the official schema before decoding XML.

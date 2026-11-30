@@ -26,6 +26,8 @@ if not token:
 actor = os.environ.get('GITHUB_ACTOR', 'GaabsDev')
 registry_name = repository.lower()
 artifact_type = 'application/vnd.gaabsdev.fiscal-tributario-brasil.sdk.v1'
+empty_config = b'{}'
+empty_config_digest = 'sha256:' + hashlib.sha256(empty_config).hexdigest()
 
 def request(url, method='GET', data=None, headers=None):
     req = urllib.request.Request(url, data=data, method=method, headers={'User-Agent': 'Fiscal-Tributario-Brasil-OCI', **(headers or {})})
@@ -77,7 +79,7 @@ manifest = {
     'schemaVersion': 2,
     'mediaType': 'application/vnd.oci.image.manifest.v1+json',
     'artifactType': artifact_type,
-    'config': {'mediaType': 'application/vnd.oci.empty.v1+json', 'digest': 'sha256:' + hashlib.sha256(b'{}').hexdigest(), 'size': 2},
+    'config': {'mediaType': 'application/vnd.oci.empty.v1+json', 'digest': empty_config_digest, 'size': len(empty_config)},
     'layers': [{'mediaType': 'application/gzip', 'digest': 'sha256:' + archive_hash, 'size': len(archive), 'annotations': {'org.opencontainers.image.title': filename}}],
     'annotations': {
         'org.opencontainers.image.title': 'fiscal-tributario-brasil',
@@ -92,13 +94,22 @@ accept = {'Accept': manifest['mediaType']}
 try:
     with request(root + '/manifests/' + version, headers={**headers, **accept}) as response:
         previous = json.load(response)
-    if previous.get('artifactType') != artifact_type or previous.get('layers', [{}])[0].get('digest') != 'sha256:' + archive_hash:
+    previous_layers = previous.get('layers', [])
+    previous_config = previous.get('config', {})
+    previous_annotations = previous.get('annotations', {})
+    if (previous.get('artifactType') != artifact_type or len(previous_layers) != 1 or
+            previous_layers[0].get('digest') != 'sha256:' + archive_hash or
+            previous_layers[0].get('size') != len(archive) or
+            previous_config.get('mediaType') != 'application/vnd.oci.empty.v1+json' or
+            previous_config.get('digest') != empty_config_digest or previous_config.get('size') != len(empty_config) or
+            previous_annotations.get('org.opencontainers.image.revision') != revision or
+            previous_annotations.get('org.opencontainers.image.licenses') != 'MIT'):
         raise SystemExit('A versão já existe com conteúdo diferente; não será sobrescrita.')
     print('Artefato já publicado com o mesmo conteúdo.')
 except urllib.error.HTTPError as error:
     if error.code != 404:
         raise
-    blob(b'{}')
+    blob(empty_config)
     blob(archive)
     body = json.dumps(manifest, sort_keys=True, separators=(',', ':')).encode()
     with request(root + '/manifests/' + version, method='PUT', data=body, headers={**headers, 'Content-Type': manifest['mediaType']}) as response:
@@ -107,5 +118,11 @@ with request(root + '/manifests/' + version, headers={**headers, **accept}) as r
     verified = json.load(response)
 assert verified['artifactType'] == artifact_type
 assert verified['config']['mediaType'] == 'application/vnd.oci.empty.v1+json'
+assert verified['config']['digest'] == empty_config_digest
+assert verified['config']['size'] == len(empty_config)
+assert len(verified['layers']) == 1
 assert verified['layers'][0]['digest'] == 'sha256:' + archive_hash
+assert verified['layers'][0]['size'] == len(archive)
+assert verified['annotations']['org.opencontainers.image.revision'] == revision
+assert verified['annotations']['org.opencontainers.image.licenses'] == 'MIT'
 print(json.dumps({'package': 'ghcr.io/' + registry_name + ':' + version, 'artifact_type': artifact_type, 'archive_sha256': archive_hash, 'runnable_image': False}, ensure_ascii=False))

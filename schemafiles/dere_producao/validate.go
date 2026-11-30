@@ -17,7 +17,7 @@ import (
 var schemas embed.FS
 var allowedSchemas = map[string]bool{"envioLoteDere-v1_0_1.xsd": true,
 	"evtInfoContrib-v1_0_1.xsd":   true,
-	"evtPGCC-v1_0_3.xsd":          true,
+	"evtPGCC-v1_0_4.xsd":          true,
 	"evtRetornoTabela-v1_0_1.xsd": true,
 	"retornoLoteDere-v1_0_1.xsd":  true,
 }

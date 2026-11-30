@@ -1,11 +1,11 @@
 {
   "cclasstrib_sha256": "d104ce4df4d2fd8ea6329ce794d8d8ce03855f3adc1692b99f5446d87c4c71f8",
-  "schema_profiles_hash": "37e339fe73c9a441c25151094909eb3806f85accc0689d6c8f969fc970eba109",
-  "build_id": "sdk_go_nfe_4.00_38cee700",
-  "fiscal_ir_id": "fir_nfe_55_4.00_2156e69d",
-  "generated_at": "2026-11-10T12:16:54.085041424Z",
+  "schema_profiles_hash": "7547166eb0ef3c559a6777b2b30ae92f65aef7471c4f4a8457df78dc1fa4e001",
+  "build_id": "sdk_go_nfe_4.00_2bebd2e5",
+  "fiscal_ir_id": "fir_nfe_55_4.00_c8c43320",
+  "generated_at": "2026-11-29T23:37:12.927926177Z",
   "quality_gate_status": "passed",
-  "coverage_percentage": 55.44204461097953,
+  "coverage_percentage": 55.433751449351746,
   "automated_rules": [
     "B25-40 (Rejeição 255)",
     "C17-42 (Rejeição 156)",
@@ -46,7 +46,7 @@
     "YC05-10"
   ],
   "regression_status": "not_evaluated_by_generator",
-  "test_summary": "972 testes de topo aprovados; 972 funções de teste geradas",
+  "test_summary": "978 testes de topo aprovados; 978 funções de teste geradas",
   "linter_summary": "gofmt e go vet 100% em conformidade sem advertências",
-  "duration_ms": 30937
+  "duration_ms": 21201
 }
