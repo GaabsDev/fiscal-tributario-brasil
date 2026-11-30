@@ -1,0 +1,160 @@
+name: Publish language SDKs
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Tag da release pública
+        required: true
+        type: string
+      dry_run:
+        description: Empacotar e validar sem publicar
+        type: boolean
+        default: true
+
+concurrency:
+  group: language-sdks-${{ github.event.release.tag_name || inputs.version }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [typescript, dotnet, python, rust]
+    env:
+      SDK_TAG: ${{ github.event.release.tag_name || inputs.version }}
+      SDK_LANGUAGE: ${{ matrix.language }}
+      SDK_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    steps:
+      - name: Confirmar versão e release pública
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$SDK_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh release view "$SDK_TAG" --repo "$GITHUB_REPOSITORY" --json isDraft,tagName |
+            jq -e --arg tag "$SDK_TAG" '.tagName == $tag and (.isDraft | not)'
+          echo "SDK_VERSION=${SDK_TAG#v}" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ env.SDK_TAG }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        if: matrix.language == 'typescript'
+        with:
+          node-version: '24'
+
+      - uses: actions/setup-dotnet@v4
+        if: matrix.language == 'dotnet'
+        with:
+          dotnet-version: '8.0.x'
+
+      - uses: actions/setup-python@v5
+        if: matrix.language == 'python'
+        with:
+          python-version: '3.12'
+
+      - name: Preparar os pacotes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          source_dir="sdks/$SDK_LANGUAGE"
+          mkdir -p "$RUNNER_TEMP/sdk-dist"
+          dist="$RUNNER_TEMP/sdk-dist"
+          if [[ ! -d "$source_dir" ]]; then
+            # v0.3.0 publicou os arquivos nativos nos anexos da release.
+            [[ "$SDK_TAG" == v0.3.0 ]]
+            gh release download "$SDK_TAG" --repo "$GITHUB_REPOSITORY" --dir "$dist" \
+              --pattern 'multisdk-SHA256SUMS.txt' --pattern '*.nupkg' --pattern '*.crate' \
+              --pattern '*.whl' --pattern 'fiscal_tributario_brasil-*.tar.gz' --pattern '*.tgz'
+            (cd "$dist" && sha256sum --check multisdk-SHA256SUMS.txt)
+            if [[ "$SDK_LANGUAGE" == rust ]]; then
+              tar -xzf "$dist/fiscal-tributario-brasil-$SDK_VERSION.crate" -C "$dist"
+              echo "CRATE_DIR=$dist/fiscal-tributario-brasil-$SDK_VERSION" >> "$GITHUB_ENV"
+            elif [[ "$SDK_LANGUAGE" == python ]]; then
+              mkdir -p "$dist/pypi"
+              mv "$dist"/*.whl "$dist"/fiscal_tributario_brasil-*.tar.gz "$dist/pypi/"
+            fi
+            exit 0
+          fi
+
+          cd "$source_dir"
+          case "$SDK_LANGUAGE" in
+            typescript)
+              npm version "$SDK_VERSION" --no-git-tag-version
+              npm install --ignore-scripts --no-audit --no-fund
+              npm test
+              npm pack --pack-destination "$dist"
+              ;;
+            dotnet)
+              dotnet build examples/Basic/Basic.csproj
+              dotnet pack FiscalTributarioBrasil.csproj -p:PackageVersion="$SDK_VERSION" -o "$dist"
+              ;;
+            python)
+              sed -i "s/^version = \"0\.0\.0\"$/version = \"$SDK_VERSION\"/" pyproject.toml
+              python -m pip install build twine
+              python -m build --outdir "$dist/pypi"
+              python -m twine check "$dist"/pypi/*
+              ;;
+            rust)
+              sed -i "s/^version = \"0\.0\.0\"$/version = \"$SDK_VERSION\"/" Cargo.toml
+              cargo test
+              cargo package --allow-dirty
+              echo "CRATE_DIR=$PWD" >> "$GITHUB_ENV"
+              ;;
+          esac
+
+      - name: Validar crate para envio
+        if: matrix.language == 'rust'
+        run: cargo publish --dry-run --allow-dirty --manifest-path "$CRATE_DIR/Cargo.toml"
+
+      - name: Publicar no npm
+        if: matrix.language == 'typescript' && env.SDK_DRY_RUN != 'true'
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ -n "${NODE_AUTH_TOKEN:-}" ]]; then
+            export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/jailson.npmrc"
+            printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          fi
+          npm publish "$RUNNER_TEMP/sdk-dist/gaabsdev-fiscal-tributario-brasil-$SDK_VERSION.tgz" \
+            --access public --registry https://registry.npmjs.org/
+
+      - name: Publicar no NuGet
+        if: matrix.language == 'dotnet' && env.SDK_DRY_RUN != 'true'
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+        run: |
+          set -euo pipefail
+          : "${NUGET_API_KEY:?Configure o secret NUGET_API_KEY}"
+          dotnet nuget push "$RUNNER_TEMP/sdk-dist/FiscalTributarioBrasil.$SDK_VERSION.nupkg" \
+            --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json
+
+      - name: Publicar no PyPI
+        if: matrix.language == 'python' && env.SDK_DRY_RUN != 'true'
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: ${{ runner.temp }}/sdk-dist/pypi/
+
+      - name: Publicar no crates.io
+        if: matrix.language == 'rust' && env.SDK_DRY_RUN != 'true'
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
+        run: |
+          set -euo pipefail
+          : "${CARGO_REGISTRY_TOKEN:?Configure o secret CARGO_REGISTRY_TOKEN}"
+          cargo publish --allow-dirty --manifest-path "$CRATE_DIR/Cargo.toml"
